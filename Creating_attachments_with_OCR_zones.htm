@@ -1,0 +1,69 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Creación de datos adjuntos mediante zonas de OCR</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+
+<h4>Creación de datos adjuntos mediante zonas de OCR</h4>
+<p>La creación de <a class="expandspot" href="javascript:TextPopup(this)" id="a1"><span style="color: #800000;">adjuntos</span></a><span class="expandtext" id="POPUP336393765" style="display: none;">Cuando se digitaliza un documento de varias páginas, un adjunto se refiere a aquellas páginas adicionales a la primera página o página principal del documento. Por ejemplo, al digitalizar un documento de 3 páginas, las páginas 2 y 3 se consideran adjuntos.</span> <span style="color: #800000; font-style: italic;"></span>es útil en trabajos en los que, por norma general, cada <a href="javascript:TextPopup(this)" id="HotSpot20338" class="glossterm">página</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot20338', 'POPUP20338');
+//]]></script><span class="glosstext" id="POPUP20338" style="display: none;"> Una página siempre está en formato de papel y forma parte de un documento de papel. Tras la digitalización, una página puede generar una imagen (página de una sola cara), dos imágenes (página a doble cara) o cuatro imágenes (tanto en color como en blanco y negro).</span> es un documento (por ejemplo, documentos de transacciones como cheques, billetes de avión, facturas, etc.), pero en los que ocasionalmente puede haber una página (como una nota correspondiente) que debe adjuntarse a un documento.</p>
+<p>Puede adjuntar manualmente datos adjuntos a un documento. Si desea más información, <a href="Attaching_a_page_to_a_document.htm">haga clic aquí</a>.</p>
+<p>Para crear adjuntos con una zona de <a href="javascript:TextPopup(this)" id="HotSpot39346" class="glossterm">OCR</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot39346', 'POPUP39346');
+//]]></script><span class="glosstext" id="POPUP39346" style="display: none;"> (Optical Character Recognition, reconocimiento óptico de caracteres): proceso de reconocimiento de caracteres impresos mediante una aplicación de software.</span>:</p>
+<ol style="list-style: decimal;">
+<li class="p">
+<p>Seleccione <span class="hcp1">Archivo&gt;Configuración de trabajo</span>. Se mostrará el cuadro de diálogo <a href="Job_Setup_dialog_box.htm">Configuración del trabajo</a>.</p>
+</li>
+<li class="p">
+<p>Seleccione un nombre de trabajo de la lista desplegable Nombre del trabajo y abra la ficha Captura.</p>
+</li>
+<li class="p">
+<p>Seleccione la configuración <span class="hcp1">Separación&gt;Por zonas de OCR</span>. Se mostrará la ventana OCR.</p>
+</li>
+<li class="p">
+<p>Seleccione una <a href="javascript:TextPopup(this)" id="HotSpot24860">imagen</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot24860', 'POPUP24860');
+//]]></script><span class="glosstext" id="POPUP24860" style="display: none;"> El escáner convierte las caras en imágenes. Cada imagen pertenece a un documento con un número de documento único. El software asigna un número secuencial a cada imagen en el documento. Un documento puede contener hasta 999&#160;999&#160;999 imágenes. El software distingue las imágenes procedentes del anverso o el reverso de una página. Esto permite que el software lleve a cabo un procesamiento específico de las caras (p.&#160;ej., eliminación de los reversos en blanco) cuando sea necesario. El software también distingue entre imágenes en color, escala de grises y blanco y negro, y puede realizar un procesamiento diferente entre color/escala de grises y blanco y negro. Ejemplo: El documento 250 contiene dos páginas a doble cara y genera un documento electrónico con el número 250, que contiene cuatro imágenes (1-4).</span> de la lista desplegable Imagen. &#160;Si tiene que digitalizar la imagen, haga clic sobre el icono verde <span class="hcp1">Iniciar</span> de la ventana OCR.</p>
+</li>
+<li class="p">
+<p>Utilice el cursor para definir la zona de OCR de la imagen en la que espera encontrar el texto de OCR. El área definida para los datos adjuntos de OCR debe estar en blanco en todas las demás páginas del <a href="javascript:TextPopup(this)" id="HotSpot49441">lote</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot49441', 'POPUP49441');
+//]]></script><span class="glosstext" id="POPUP49441" style="display: none;"> Conjunto de documentos o imágenes que se indexan de forma exclusiva. Una configuración de trabajo puede contener varios lotes, con hasta 999&#160;999&#160;999 documentos cada uno. El procesamiento de un lote implica su conversión a un formato de salida específico (p.&#160;ej., TIFF de una sola página, PDF o LaserFiche) y su envío a una carpeta o subdirectorio de destino de lotes. Los lotes se pueden procesar juntos o por separado.</span>. Se mostrará el cuadro de diálogo <a href="OCR_Zone_Setup_dialog_box.htm">Configuración de zona OCR</a>.</p>
+</li>
+<li class="p">
+<p>En <span class="hcp1">Separación</span>, seleccione el botón radial <span class="hcp1">La página siguiente se mantiene en el documento actual</span>. La opción <span class="hcp1">La página siguiente se mantiene en el documento actual</span> sólo es válida para una página de datos adjuntos. Si es necesario agregar varios datos adjuntos, deberá aplicar una zona de OCR de datos adjuntos a cada uno de ellos. La zona de OCR de la página de datos adjuntos no está disponible para la indización.</p>
+</li>
+<li class="p">
+<p>Seleccione la opción <span class="hcp1">Eliminar página</span> para eliminar el reverso y anverso de la página que contiene la zona de OCR y para utilizar la siguiente página como datos adjuntos. Esto resulta útil para realizar inserciones indicando si la siguiente página es un archivo adjunto.</p>
+</li>
+<li class="p">
+<p>Haga clic en <span class="hcp1">Aceptar</span> para guardar los ajustes y salir del cuadro de diálogo.</p>
+</li>
+</ol>
+<p class="Seealso"><img src="horiz_shadow_blue_sm.jpg" alt="" style="border: none;" width="235" height="8" border="0"></p>
+<p class="Seealso" style="margin-top: 0pt;">Consulte también:</p>
+<p><a href="About_OCR_zones.htm">Acerca de las zonas OCR</a></p>
+<p><a href="Drawing_and_selecting_an_OCR_zone.htm">Dibujo y selección de una zona OCR</a></p>
+<p>&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( TextPopupInit ) != 'function' ) TextPopupInit = new Function();
+	TextPopupInit('a1','POPUP336393765');
+//]]></script>
+</body>
+</html>

@@ -1,0 +1,161 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Documento Keyfile</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { color:#000000;
+font-weight:bold;
+font-size:11pt; }
+p.hcp2 { color:#000000; }
+span.hcp3 { font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>&#160;Documento Keyfile</h4>
+<p class="hcp1">Formato</p>
+<p class="hcp2">Para automatizar el proceso de importación de un gran número de archivos, cree un archivo de importación por lotes que especifique lo que desea hacer. A continuación, abra el archivo, inicie la sesión en el servidor de documentos KeyFile e inicie el proceso de importación por lotes. Copie esta plantilla de un archivo de importación por lotes, sin incluir el texto informativo, e introduzca los valores que desee utilizar.</p>
+<p class="hcp2">Repita la sección [F_000x] para cada carpeta KeyFile que se crea. Si desea crear <span style="color: #000000;">una carpeta dentro de otra carpeta, establezca Folder=LastFolder o Folder=SERVER.xxxxxxx.xxxxxxx, donde:</span></p>
+<p class="hcp2">SERVER.xxxxxxx.xxxxxxx es el ID del objeto KeyFile de la carpeta que desea utilizar (por ejemplo: OFFICE.25K934H.10M7L44).</p>
+<p class="hcp2">[F_000x]</p>
+<p class="hcp2">&#160;Título=</p>
+<p class="hcp2">&#160;Tipo=</p>
+<p class="hcp2">&#160;Person=</p>
+<p class="hcp2">&#160;Fecha=</p>
+<p class="hcp2">&#160;Hora=</p>
+<p class="hcp2">&#160;Desc=</p>
+<p class="hcp2">UserKeywordFile=</p>
+<p class="hcp2">UserKeywordText=</p>
+<p class="hcp2">DocKeywordFile=</p>
+<p class="hcp2">&#160;Grupo=</p>
+<p class="hcp2">&#160;Protect=</p>
+<p class="hcp2">InBasket=</p>
+<p class="hcp2">FileCabinet=</p>
+<p class="hcp2">&#160;Carpeta=</p>
+<p class="hcp2">Repita la sección [F_000x] para cada documento KeyFile que se creará y la línea P_000x para cada página (archivo) que se importará a dicho documento KeyFile.</p>
+<p class="hcp2">Para crear y colocar un documento en la última carpeta que ha especificado, defina Folder=LastFolder.</p>
+<p class="hcp2">[D_000x]</p>
+<p class="hcp2">&#160;Título=</p>
+<p class="hcp2">&#160;Tipo=</p>
+<p class="hcp2">&#160;Person=</p>
+<p class="hcp2">&#160;Fecha=</p>
+<p class="hcp2">&#160;Hora=</p>
+<p class="hcp2">&#160;Desc=</p>
+<p class="hcp2">UserKeywordFile=</p>
+<p class="hcp2">UserKeywordText=</p>
+<p class="hcp2">DocKeywordFile=</p>
+<p class="hcp2">&#160;Grupo=</p>
+<p class="hcp2">&#160;Protect=</p>
+<p class="hcp2">InBasket=</p>
+<p class="hcp2">FileCabinet=</p>
+<p class="hcp2">&#160;Carpeta=</p>
+<p class="hcp2">P_0000=filename|ocr_filename|title|type|date|time|person|desc|group</p>
+<p class="NOTE">InBasket=, FileCabinet= y Folder= no se pueden utilizar al mismo tiempo. Utilice un parámetro cada vez; de lo contrario, el destino será indeterminado.</p>
+<p class="hcp2">Parámetro Len. Req . -</p>
+<p class="hcp1">Descripción</p>
+<p class="hcp2"><span class="hcp3">[D_000x] X</span>: identifica todos los documentos Keyfile que se crearán, empezando por el número 00000 hasta 59999. Puede especificar hasta 60.000 documentos o carpetas Keyfile (combinados) por archivo de importación por lotes en función de la memoria disponible.</p>
+<p class="hcp2"><span class="hcp3">[F_0000x] X</span>: identifica todas las carpetas KeyFile que se crearán, empezando por el número 00000 hasta 59.999. Puede especificar como máximo 60.000 documentos o carpetas KeyFile (combinados) por archivo de importación por lotes, según la memoria disponible.</p>
+<p class="hcp2"><span class="hcp3">&#160;Title= 30</span>: especifica el título del documento Keyfile.</p>
+<p class="hcp2"><span class="hcp3">&#160;Type= 16</span>: especifica el tipo de documento Keyfile.</p>
+<p class="hcp2"><span class="hcp3">&#160;Person= 30</span>: especifica el nombre del usuario que crea el documento Keyfile. Utilice el formato nombre, apellido.</p>
+<p class="hcp2"><span class="hcp3">&#160;Date= 8</span>: indica la fecha del documento Keyfile que se especificó en formato DDMMAAAA. El valor predeterminado es la hora de importación.</p>
+<p class="hcp2"><span class="hcp3">&#160;Time= 8</span>: indica la hora del documento Keyfile que se especificó en formato HHMMSS. El valor predeterminado es la hora de importación.</p>
+<p class="hcp2"><span class="hcp3">&#160;Desc= 40</span>: especifica una descripción del documento Keyfile.</p>
+<p class="hcp2"><span class="hcp3">UserKeywordFile= 64</span>: especifica el nombre del archivo de palabras clave del usuario que se combinará con el documento Keyfile. No se puede utilizar al mismo tiempo que el parámetro UserKeywordText.</p>
+<p class="hcp2"><span class="hcp3">UserKeywordText= 500</span>: especifica las palabras clave del usuario que se combinarán con el documento Keyfile. Se trata de una lista de palabras clave separadas por una barra vertical (|). No se puede utilizar al mismo tiempo que el parámetro UserKeywordFile.</p>
+<p class="hcp2"><span class="hcp3">DocKeywordFile= 64</span>: especifica el nombre del archivo de palabras clave de contenido que se combinará con el documento Keyfile.</p>
+<p class="hcp2">&#160;<span class="hcp3">Group=</span>: especifica el nombre del grupo de seguridad al que pertenecerá el documento Keyfile.</p>
+<p class="hcp2"><span class="hcp3">&#160;Protect= 2</span>: especifica el tipo de protección para el documento Keyfile. W especifica únicamente Protección de escritura para el documento KeyFile; P especifica únicamente Protección de propiedades para el documento KeyFile; WP especifica ambos tipos de protección. Un valor nulo indica que no existe protección para el documento KeyFile.</p>
+<p class="hcp2"><span class="hcp3">InBasket= 30</span>: especifica el nombre de la bandeja de entrada como contenedor de destino para todos los archivos importados. Utilice el formato apellido, nombre. Puede especificar una bandeja de entrada diferente para cada documento KeyFile. No obstante, sólo puede definir una bandeja de entrada o un archivador, pero no ambos. El valor predeterminado es aquel seleccionado en el cuadro de lista de tipo de contenedor de destino.</p>
+<p class="hcp2"><span class="hcp3">FileCabinet= 30</span>: especifica el nombre del archivador como contenedor de destino para todos los archivos importados. Utilice el título del archivador. Puede especificar un archivador diferente para cada documento KeyFile. El valor predeterminado es aquel seleccionado en el cuadro de lista de tipo de contenedor de destino.</p>
+<p class="hcp2"><span class="hcp3">&#160;Folder= 34</span>: especifica el ID del objeto Keyfile de la carpeta en la que desea colocar el documento o la carpeta actual durante la importación. Establezca Folder=LastFolder si desea colocar el documento en la última carpeta que ha creado con una entrada [F_0000x].</p>
+<p class="hcp2"><span class="hcp3">P_000x 500 X identifica la página (archivo) que se importará en el documento KeyFile, empezando por el número 0000 hasta 3.600. Puede especificar 3.600 archivos por documento KeyFile como máximo, según la memoria disponible.</span></p>
+<p class="hcp2"><span class="hcp3">filename 64 X</span>: especifica el nombre del archivo.</p>
+<p class="hcp2"><span class="hcp3">&#160;ocr_filename 64 X</span>: si se utiliza, especifica el nombre del archivo de los datos OCR para el archivo.</p>
+<p class="hcp2"><span class="hcp3">title 30</span>: especifica el título del archivo.</p>
+<p class="hcp2"><span class="hcp3">type 16</span>: especifica el tipo de página del archivo. El valor predeterminado es TIFF, que se escribirá en mayúsculas. El tipo de página distingue entre mayúsculas y minúsculas.</p>
+<p class="hcp2"><span class="hcp3">date 8</span>: especifica la fecha en la que se seleccionó el archivo para su importación.</p>
+<p class="hcp2"><span class="hcp3">time 8</span>: especifica la hora a la que se seleccionó el archivo para su importación.</p>
+<p class="hcp2"><span class="hcp3">person 30</span>: especifica el nombre del usuario que selecciona el archivo con el formato apellido , nombre.</p>
+<p class="hcp2"><span class="hcp3">&#160;desc 40</span>: especifica una descripción del archivo.</p>
+<p class="hcp2"><span class="hcp3">group</span>: especifica el nombre del grupo de seguridad al que pertenecerá el archivo.</p>
+<p class="hcp2"><span style="color: #0000ff;">Separe los elementos de página mediante una línea vertical (|). Una línea de página puede contener un máximo de 274 caracteres, incluidas las líneas verticales (|) y el número de página.</span></p>
+<p class="hcp1">Valores predeterminados</p>
+<p class="hcp2">Existen secciones predeterminadas que especifican valores predeterminados para los campos opcionales de una carpeta, documento y página. En este caso, la importación por lotes utiliza un valor nulo. Sin embargo, puede introducir un valor para que se utilice como valor predeterminado. Estos valores predeterminados se aplican para todos los archivos y documentos KeyFile siguientes. Para cambiar los valores predeterminados en el mismo archivo de importación por lotes, la sección [D_000x] o la línea P_000x debe estar precedida por la sección de valores predeterminados adecuada, y además deberá especificar los valores que desea utilizar.</p>
+<p class="hcp2">[Valores predeterminados de carpeta]</p>
+<p class="hcp2">DefaultTitle=</p>
+<p class="hcp2">DefaultPerson=</p>
+<p class="hcp2">DefaultType=</p>
+<p class="hcp2">DefaultDate=</p>
+<p class="hcp2">DefaultTime=</p>
+<p class="hcp2">DefaultDesc=</p>
+<p class="hcp2">DefaultSubclass=</p>
+<p class="hcp2">DefaultGroup=</p>
+<p class="hcp2">DefaultProtect=</p>
+<p class="hcp2">DefaultInBasket=</p>
+<p class="hcp2">DefaultFolder=</p>
+<p class="hcp2">DefaultFileCabinet=</p>
+<p class="hcp2">DefaultUserKeywordFile=</p>
+<p class="hcp2">DefaultUserKeywordText=</p>
+<p class="hcp2">[Valores predeterminados de documento]</p>
+<p class="hcp2">DefaultTitle=</p>
+<p class="hcp2">DefaultPerson=</p>
+<p class="hcp2">DefaultType=</p>
+<p class="hcp2">DefaultDate=</p>
+<p class="hcp2">DefaultTime=</p>
+<p class="hcp2">DefaultDesc=</p>
+<p class="hcp2">DefaultSubclass=</p>
+<p class="hcp2">DefaultGroup=</p>
+<p class="hcp2">DefaultProtect=</p>
+<p class="hcp2">DefaultInBasket=</p>
+<p class="hcp2">DefaultFolder=</p>
+<p class="hcp2">DefaultFileCabinet=</p>
+<p class="hcp2">DefaultUserKeywordFile=</p>
+<p class="hcp2">DefaultUserKeywordText=</p>
+<p class="hcp2">[Valores predeterminados de página]</p>
+<p class="hcp2">DefaultTitle=</p>
+<p class="hcp2">DefaultPerson=</p>
+<p class="hcp2">DefaultType=</p>
+<p class="hcp2">DefaultDate=</p>
+<p class="hcp2">DefaultTime=</p>
+<p class="hcp2">DefaultDesc=</p>
+<p class="hcp2">DefaultGroup=</p>
+<p style="color: #0000ff;">Los valores InBasket y FileCabinet son exclusivos. Sólo puede especificar uno como contenedor de destino, y todos los documentos KeyFile siguientes utilizarán dicho contenedor.</p>
+<p class="hcp1">Ejemplo</p>
+<p class="hcp2">[D_00000]</p>
+<p class="hcp2">Title=Título del documento</p>
+<p class="hcp2">Type=Tipo de usuario</p>
+<p class="hcp2">Person=Samuel Smith</p>
+<p class="hcp2">Date=21121993</p>
+<p class="hcp2">Time=140000</p>
+<p class="hcp2">Desc=Descripción de la prueba</p>
+<p class="hcp2">UserKeywordFile=c:\ test.ukw</p>
+<p class="hcp2">DocKeywordFile=c:\ test.ckw</p>
+<p class="hcp2">FileCabinet=Trabajo en curso</p>
+<p class="hcp2">P_0000=c:\test1.tif|c:\test1.ocr|title1|TIFF||||Página 1||</p>
+<p class="hcp2">P_0001=c:\test2.tif|c:\test2.ocr|title2|TIFF|29121993|142300|Samuel Smith|Página 2||</p>
+<p class="hcp2">[D_00001]</p>
+<p class="hcp2">Title=Título del documento</p>
+<p class="hcp2">Type=Tipo de usuario</p>
+<p class="hcp2">Person=Jane Doe</p>
+<p class="hcp2">Date=21121993</p>
+<p class="hcp2">Time=140000</p>
+<p class="hcp2">Desc=Descripción de la prueba</p>
+<p class="hcp2">UserKeywordText=Una palabra clave especial|Palabra clave2|Palabra clave3|Palabra clave4</p>
+<p class="hcp2">DocKeywordFile=c:\ test.ckw</p>
+<p class="hcp2">InBasket=Samuel Smith</p>
+<p class="hcp2">P_0000=c:\test1.tif|c:\test1.ocr|title1|TIFF|29121993|142300|Jane Doe|Página 1|*DOE</p>
+<p class="hcp2">P_0001=c:\test2.tif|c:\test2.ocr|title2|TIFF|29121993|142300|Jane Doe|Página 2|*DOE</p>
+<p class="hcp2">P_0002=c:\test3.tif||||||||</p>
+<p class="hcp2">[F_00002]</p>
+<p class="hcp2">Title=Pedidos del programador</p>
+<p class="hcp2">Person=Compra</p>
+</body>
+</html>

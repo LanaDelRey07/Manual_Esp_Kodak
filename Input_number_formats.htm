@@ -1,0 +1,250 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Formatos de número de entrada</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { font-weight:bold; }
+span.hcp2 { font-style:italic; }
+tr.hcp3 { vertical-align:top; }
+td.hcp4 { padding-right:10px;
+padding-left:10px; }
+span.hcp5 { font-weight:bold; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>Formatos de número de entrada</h4>
+<p>#(mín, máx)</p>
+<p>#(mín, máx]</p>
+<p>#[mín, máx}</p>
+<p>#[mín, máx]</p>
+<p># — se usa para representar uno de los siguientes tipos de números:</p>
+<p>i: número entero que puede ser positivo o negativo y que no tiene decimales.</p>
+<p>n: cualquier número, positivo o negativo y que puede tener decimales.</p>
+<p>El rango de valores o la precisión del número quedan limitados en función del sistema operativo.</p>
+<p>El rango de números válidos es normalmente:</p>
+<p>i: - De 2.147.483.648 a 2.147.483.647</p>
+<p>n: 1,7E +/- 308 (15 dígitos)</p>
+<p>Los valores mínimo y máximo definen el rango del valor del número.</p>
+<p>El valor de mínimo y máximo debe ser coherente con el tipo de número. Por ejemplo, si el tipo de número es i, tanto mín como máx deben ser números enteros válidos.</p>
+<p>El carácter * debe usarse en el lugar de mínimo o máximo y representa un valor infinito o sin límite.</p>
+<p>El valor máximo debe ser superior o igual al valor mínimo.</p>
+<p>( : El valor de entrada debe ser superior al mínimo.</p>
+<p>) : El valor de entrada debe ser inferior al máximo.</p>
+<p>[ : El valor de entrada debe ser superior o igual al mínimo.</p>
+<p>] : El valor de entrada debe ser inferior o igual al máximo.</p>
+<p class="hcp1">Ejemplos</p>
+<p class="hcp1">i</p>
+<p><span class="hcp2">Descripción</span>: cualquier número entero.</p>
+<p class="hcp1">Ejemplos de entrada válida</p>
+<p>123</p>
+<p>-456</p>
+<p class="hcp1">Ejemplos de entrada no válida</p>
+<table cellspacing="0" width="63.484%">
+<col style="width: 10.143%;">
+<col style="width: 84.023%;">
+<tr class="hcp3">
+<td style="width:10.143%;" class="hcp4">
+<p>123.456</p>
+</td>
+<td style="width:84.023%;" class="hcp4">
+<p>Debe ser entero; no se permiten valores decimales.</p>
+</td>
+</tr>
+<tr class="hcp3">
+<td style="width:10.143%;" class="hcp4">
+<p>-123.</p>
+</td>
+<td style="width:84.023%;" class="hcp4">
+<p>Los números enteros no pueden tener un separador decimal.</p>
+</td>
+</tr>
+</table>
+<p>&#160;</p>
+<p class="hcp1">n</p>
+<p><span class="hcp2">Descripción</span>: cualquier número entero o decimal.</p>
+<p class="hcp1">Ejemplos de entrada válida</p>
+<p>123</p>
+<p>123.456</p>
+<p>-123.</p>
+<p><span class="hcp5">#(mín, máx)</span>: se usa para especificar un valor que es superior al mínimo e inferior al máximo.</p>
+<p class="hcp1">Ejemplos</p>
+<p>i(-100, 100)</p>
+<p><span class="hcp2">Descripción:</span> cualquier número entero superior a –100 e inferior a 100.</p>
+<p class="hcp1">Ejemplos de entrada válida</p>
+<p>-99</p>
+<p>0</p>
+<p>99</p>
+<p class="hcp1">Ejemplos de entrada no válida</p>
+<table cellspacing="0" width="63.484%">
+<col style="width: 10.143%;">
+<col style="width: 84.023%;">
+<tr class="hcp3">
+<td style="width:10.143%;" class="hcp4">
+<p>-100</p>
+</td>
+<td style="width:84.023%;" class="hcp4">
+<p>Valor demasiado pequeño, debe ser superior a -100.</p>
+</td>
+</tr>
+<tr class="hcp3">
+<td style="width:10.143%;" class="hcp4">
+<p>-99.9</p>
+</td>
+<td style="width:84.023%;" class="hcp4">
+<p>Debe ser un número entero (no están permitidos los decimales).</p>
+</td>
+</tr>
+<tr class="hcp3">
+<td style="width:10.143%;" class="hcp4">
+<p>100</p>
+</td>
+<td style="width:84.023%;" class="hcp4">
+<p>Valor demasiado grande, debe ser inferior a 100.</p>
+</td>
+</tr>
+</table>
+<p>&#160;</p>
+<p><span class="hcp5">#(mín, máx]</span>: se usa para especificar un valor que es superior al mínimo e inferior o igual al máximo.</p>
+<p class="hcp1">Ejemplos</p>
+<p class="hcp1">i(-100, 100]</p>
+<p><span class="hcp2">Descripción</span>: cualquier número entero superior a –100 e inferior o igual a 100.</p>
+<p class="hcp1">Ejemplos de entrada válida</p>
+<p>-99</p>
+<p>0</p>
+<p>100</p>
+<p class="hcp1"><span class="hcp5">Ejemplos de entrada no válida</span></p>
+<table cellspacing="0" width="63.484%">
+<col style="width: 10.143%;">
+<col style="width: 84.023%;">
+<tr class="hcp3">
+<td style="width:10.143%;" class="hcp4">
+<p>-100</p>
+</td>
+<td style="width:84.023%;" class="hcp4">
+<p>Valor demasiado pequeño, debe ser superior a -100.</p>
+</td>
+</tr>
+<tr class="hcp3">
+<td style="width:10.143%;" class="hcp4">
+<p>-99.9</p>
+</td>
+<td style="width:84.023%;" class="hcp4">
+<p>Debe ser un número entero (no están permitidos los decimales).</p>
+</td>
+</tr>
+<tr class="hcp3">
+<td style="width:10.143%;" class="hcp4">
+<p>100</p>
+</td>
+<td style="width:84.023%;" class="hcp4">
+<p>Valor demasiado grande, debe ser inferior a 100.</p>
+</td>
+</tr>
+</table>
+<p>&#160;</p>
+<p><span class="hcp5">#[mín, máx)</span>: se usa para especificar un valor superior o igual al mínimo e inferior al máximo.</p>
+<p class="hcp1">Ejemplos</p>
+<p class="hcp1">n[-100, 100)</p>
+<p><span class="hcp2">Descripción</span>: cualquier número superior o igual a -100 e inferior a 100.</p>
+<p class="hcp1">Ejemplos de entrada válida</p>
+<p>-100</p>
+<p>-99.9</p>
+<p>99.9999</p>
+<p class="hcp1">Ejemplos de entrada no válida</p>
+<table cellspacing="0" width="63.484%">
+<col style="width: 12.463%;">
+<col style="width: 87.537%;">
+<tr class="hcp3">
+<td style="width:12.463%;" class="hcp4">
+<p>-100.1</p>
+</td>
+<td style="width:87.537%;" class="hcp4">
+<p>Valor demasiado pequeño, debe ser superior a -100.</p>
+</td>
+</tr>
+<tr class="hcp3">
+<td style="width:12.463%;" class="hcp4">
+<p>100</p>
+</td>
+<td style="width:87.537%;" class="hcp4">
+<p>Valor demasiado grande, debe ser inferior a 100.</p>
+</td>
+</tr>
+</table>
+<p>&#160;</p>
+<p><span class="hcp5">#[mín, máx]</span>: se usa para especificar un valor que es superior o igual al mínimo e inferior o igual al máximo.</p>
+<p class="hcp1">Ejemplos</p>
+<p>n[-100, 100]</p>
+<p><span class="hcp2">Descripción</span>: cualquier número entero superior o igual a -100 e inferior o igual a 100.</p>
+<p class="hcp1">Ejemplos de entrada válida</p>
+<p>-100</p>
+<p>0</p>
+<p>100</p>
+<p class="hcp1">Ejemplos de entrada no válida</p>
+<table cellspacing="0" width="63.484%">
+<col style="width: 12.463%;">
+<col style="width: 87.537%;">
+<tr class="hcp3">
+<td style="width:12.463%;" class="hcp4">
+<p>-100.1</p>
+</td>
+<td style="width:87.537%;" class="hcp4">
+<p>Valor demasiado pequeño, debe ser superior a -100.</p>
+</td>
+</tr>
+<tr class="hcp3">
+<td style="width:12.463%;" class="hcp4">
+<p>100.001</p>
+</td>
+<td style="width:87.537%;" class="hcp4">
+<p>Valor demasiado grande, debe ser inferior o igual a 100.</p>
+</td>
+</tr>
+</table>
+<p>&#160;</p>
+<p class="hcp1">i[100, *)</p>
+<p><span class="hcp2">Descripción:</span> cualquier número entero superior o igual a 100.</p>
+<p class="hcp1">Ejemplos de entrada válida</p>
+<p>100</p>
+<p>1000</p>
+<p class="hcp1">Ejemplos de entrada no válida</p>
+<table cellspacing="0" width="63.484%">
+<col style="width: 12.463%;">
+<col style="width: 87.537%;">
+<tr class="hcp3">
+<td style="width:12.463%;" class="hcp4">
+<p>99</p>
+</td>
+<td style="width:87.537%;" class="hcp4">
+<p>Valor demasiado pequeño, debe ser superior o igual a 100.</p>
+</td>
+</tr>
+<tr class="hcp3">
+<td style="width:12.463%;" class="hcp4">
+<p>100.5</p>
+</td>
+<td style="width:87.537%;" class="hcp4">
+<p>Los números enteros no pueden tener un separador decimal.</p>
+</td>
+</tr>
+</table>
+<p>&#160;</p>
+<p class="hcp1">i(-1,0, +1,0)</p>
+<p><span class="hcp2">Descripción:</span> no es un formato de entrada válido porque el mínimo y el máximo no es un número entero como especifica “i”.</p>
+<p class="hcp1">n(+1,0, -1,0)</p>
+<p><span class="hcp2">Descripción</span>: no es un formato de entrada no válido porque el máximo es inferior al mínimo.</p>
+<p class="Seealso"><img src="horiz_shadow_blue_sm.jpg" alt="" style="border: none;" width="235" height="8" border="0"></p>
+<p class="Seealso" style="margin-top: 0pt;">Consulte también:</p>
+<p class="Seealso" style="margin-top: 0pt;"><a href="Input_formats.htm"><span style="font-style: normal; font-weight: normal;">Formatos de entrada</span></a></p>
+<p>&#160;</p>
+<p class="hcp1">&#160;</p>
+</body>
+</html>

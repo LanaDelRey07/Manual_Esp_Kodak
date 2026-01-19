@@ -1,0 +1,71 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>EMC Captiva Formware</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>EMC Captiva Formware</h4>
+<p class="NOTE" style="font-size: 9pt;">Esta opción no está disponible con Capture Pro Limited Edition.</p>
+<p class="NOTE">Si en “Ubicación del archivo BDF”, el usuario no especifica una ruta completa (la ruta completa sería = “C:/CaptivaBDF”; mientras que una ruta parcial sería = “CaptivaBDF”) el archivo BDF se guardará en la ruta de Archivos de programa del software.</p>
+<p class="NOTE" style="color: #000000;">Estructura de archivos BDF</p>
+<p class="NOTE" style="color: #000000;">FormWare requiere que se creen archivos BDF (Batch Definition File) cuando se realiza el procesamiento de imágenes. Este archivo tiene una extensión BDF, y puede existir en cualquier ubicación del directorio raíz FORMWARE, aunque el directorio FORMWARE\FILES es la ubicación predeterminada. Los BDF son archivos de texto con la siguiente estructura:</p>
+<p class="NOTE" style="color: #000000;">JOBNAME=HCFA1500</p>
+<p class="NOTE" style="color: #000000;">&#160;F:\FORMWARE\IMAGES\TEST0001.TIF</p>
+<p class="NOTE" style="color: #000000;">&#160;F:\FORMWARE\IMAGES\TEST0002.TIF</p>
+<p class="NOTE" style="color: #000000;">&#160;F:\FORMWARE\IMAGES\TEST0003.TIF</p>
+<p class="NOTE" style="color: #000000;">.</p>
+<p class="NOTE" style="color: #000000;">.</p>
+<p class="NOTE" style="color: #000000;">.</p>
+<p class="NOTE" style="color: #000000;">&#160;F:\FORMWARE\IMAGES\TEST1000.TIF</p>
+<p class="NOTE" style="color: #000000;">Puede sustituir la ruta completa por el parámetro % FORMWARE%. Cuando utilice este parámetro el software utilizará la ruta especificada por la variable del entorno FormWare. Esto le permite trasladar imágenes de servidor a servidor sin tener que cambiar la información de directorio en el archivo BDF.</p>
+<p class="NOTE" style="color: #000000;">Número de formulario</p>
+<p class="NOTE" style="color: #000000;">Otra opción para el archivo BDF es sustituir el número de formulario antes del nombre de la imagen. El número de formulario es el número que se especifica en el vínculo de formulario del archivo de definición de trabajo. Si desea más información, consulte la sección de la página de propiedades de vínculos en el Capítulo 6: Diseñador. Este número tiene un valor de entre 00 y 99. El número de formulario se extrae del nombre de la imagen con dos puntos (:) como se muestra a continuación:</p>
+<p class="NOTE" style="color: #000000;">JOBNAME=HCFA1500</p>
+<p class="NOTE" style="color: #000000;">01:%FORMWARE%\TEST0001.TIF</p>
+<p class="NOTE" style="color: #000000;">02:%FORMWARE%\TEST0002.TIF</p>
+<p class="NOTE" style="color: #000000;">04:%FORMWARE%\TEST0003.TIF</p>
+<p class="NOTE" style="color: #000000;">.</p>
+<p class="NOTE" style="color: #000000;">.</p>
+<p class="NOTE" style="color: #000000;">.</p>
+<p class="NOTE" style="color: #000000;">02:%FORMWARE%\TEST1000.TIF</p>
+<p class="NOTE" style="color: #000000;">Datos de OCR</p>
+<p class="NOTE" style="color: #000000;">Es posible colocar datos de OCR en el archivo BDF pero, como se trata de texto, no es posible realizar modificaciones de rechazo por contexto. Puede insertar hasta 1024 caracteres de datos tras el nombre de la imagen. Estos datos deben leerse en el formulario. A continuación se muestra un ejemplo:</p>
+<p class="NOTE" style="color: #000000;">JOBNAME=HCFA1500</p>
+<p class="NOTE" style="color: #000000;">&#160;F:\FORMWARE\IMAGES\TEST0001.TIF 12351515JOHN T. THOMAS &#160;&#160;2324234234234324</p>
+<p class="NOTE" style="color: #000000;">&#160;F:\FORMWARE\IMAGES\TEST0002.TIF 23423434JOANNE S. ANDERSON 3434242343242342</p>
+<p class="NOTE" style="color: #000000;">&#160;F:\FORMWARE\IMAGES\TEST0003.TIF 23423190SUSAN SMITH &#160;&#160;&#160;3251094853948579</p>
+<p class="NOTE" style="color: #000000;">.</p>
+<p class="NOTE" style="color: #000000;">.</p>
+<p class="NOTE" style="color: #000000;">.</p>
+<p class="NOTE" style="color: #000000;">&#160;F:\FORMWARE\IMAGES\TEST1000.TIF 23525453JANE EYRE &#160;&#160;&#160;&#160;252523525390434</p>
+<p class="NOTE" style="color: #000000;">Parámetro de imágenes</p>
+<p class="NOTE" style="color: #000000;">Otra forma de dar formato al archivo BDF es utilizar el parámetro IMAGES. Esto permite que las imágenes se enumeren en el archivo BDF sin tener el nombre de ruta exacto. Si los archivos de resultado del reconocimiento no se ubican en la misma carpeta que las imágenes, utilice el parámetro OCRDATA para especificar el lugar en que se ubican estos archivos. A continuación se muestra un ejemplo:</p>
+<p class="NOTE" style="color: #000000;">JOBNAME=HCFA1500</p>
+<p class="NOTE" style="color: #000000;">&#160;IMAGES=F:\HCFA\243</p>
+<p class="NOTE" style="color: #000000;">&#160;OCRDATA=J:\HCFA\243</p>
+<p class="NOTE" style="color: #000000;">TEST0001.TIF</p>
+<p class="NOTE" style="color: #000000;">TEST0002.TIF</p>
+<p class="NOTE" style="color: #000000;">TEST0003.TIF</p>
+<p class="NOTE" style="color: #000000;">.</p>
+<p class="NOTE" style="color: #000000;">.</p>
+<p class="NOTE" style="color: #000000;">.</p>
+<p class="NOTE" style="color: #000000;">TEST1000.TIF</p>
+<p class="NOTE" style="color: #000000;">TIFF de varias páginas</p>
+<p class="NOTE" style="color: #000000;">El módulo Completion permite al usuario utilizar imágenes TIFF de múltiples páginas. Si va a utilizar imágenes paginadas, especifique las páginas que se procesarán mediante un signo de almohadilla (#) seguido del número de página. Si desea utilizar todas las imágenes, especifique el signo de almohadilla (#) seguido de un asterisco (*).</p>
+<p class="NOTE" style="color: #000000;">JOBNAME=HCFA1500</p>
+<p class="NOTE" style="color: #000000;">&#160;F:\FORMWARE\IMAGES\TEST0001.TIF#1</p>
+<p class="NOTE" style="color: #000000;">&#160;F:\FORMWARE\IMAGES\TEST0002.TIF#1</p>
+<p class="NOTE" style="color: #000000;">&#160;F:\FORMWARE\IMAGES\TEST0003.TIF#1</p>
+<p class="NOTE" style="color: #000000;">.</p>
+<p class="NOTE" style="color: #000000;">.</p>
+<p class="NOTE" style="color: #000000;">.</p>
+<p class="NOTE" style="color: #000000;">&#160;F:\FORMWARE\IMAGES\TEST1000.TIF#1</p>
+<p class="NOTE" style="color: #000000;">&#160;</p>
+</body>
+</html>

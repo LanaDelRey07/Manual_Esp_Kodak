@@ -1,0 +1,46 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>FTP o FTP seguro</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { color:#0000ff; }
+li.hcp2 { font-size:10pt; }
+p.hcp3 { margin-left:0px; }
+span.hcp4 { font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h1 style="color: #000080; font-size: 12pt;">FTP o FTP seguro</h1>
+<p>Este destino de salida del sistema se utiliza para enviar archivos de imágenes y la información de índice relacionada con un servidor de FTP (protocolo de transferencia de archivos) o FTP seguro.</p>
+<p>Los archivos de imagen que se enviarán se crean con las salidas Archivo 1 y Archivo 2. Los archivos pueden enviarse a un servidor de FTP o FTP seguro con la autenticación de contraseña o clave pública. Los archivos pueden comprimirse antes del envío, y el archivo zip puede estar protegido con contraseña para mayor seguridad. El FTP seguro utiliza Secure Shell (SSH) para transferir los archivos, al cifrar comandos y datos, y al evitar que las contraseñas y los datos se transmitan abiertamente entre las redes. Se admiten los cifrados AES 128, AES 192, AES 256, Triple DES, Blowfish y CAST 128.</p>
+<p style="font-weight: bold;">Configuración</p>
+<p>Configure Archivo 1, Archivo 2 o ambos para crear los tipos de archivo deseados y la estructura de archivo deseada.</p>
+<p class="hcp1">La ruta de ubicación de la salida Archivo 1/Archivo 2 debe tener el parámetro &lt;BATCH_NAME&gt; que se incluirá en la transmisión de FTP. Por ejemplo:</p>
+<p class="hcp1">si el Archivo 1 produce archivos TIFF en la ubicación &lt;EXPORT_PATH&gt;\&lt;BATCH_NAME&gt;\ y</p>
+<p class="hcp1">el Archivo 2 produce archivos de PDF en la ubicación &lt;EXPORT_PATH&gt;\&lt;DATE_DDMMYY&gt;,</p>
+<p class="hcp1">solo los archivos TIFF del Archivo 1 se transmitirán al sitio de FTP.</p>
+<p class="hcp1">Si el Archivo 1 produce archivos TIFF en la ubicación &lt;EXPORT_PATH&gt;\&lt;BATCH_NAME&gt;\ y</p>
+<p class="hcp1">el Archivo 2 produce archivos de PDF en la ubicación &lt;EXPORT_PATH&gt;\&lt;BATCH_NAME&gt;\&lt;DATE_DDMMYY&gt;,</p>
+<p class="hcp1">los archivos TIFF del Archivo 1 y los PDF del Archivo 2 PDF se transmitirán al sitio de FTP.</p>
+<p>&#160;</p>
+<ol style="list-style: decimal;">
+<li class="hcp2">
+<p class="hcp3">Seleccione <span class="hcp4">Sistema 1</span> o <span class="hcp4">Sistema 2</span>.</p>
+</li>
+<li class="hcp2">
+<p class="hcp3">Seleccione el destino <span class="hcp4">FTP seguro</span>. &#160;</p>
+</li>
+<li class="hcp2">
+<p class="hcp3">Seleccione <span class="hcp4">Configuración</span> para configurar el proceso de FTP. Se mostrará el <a href="FTP_or_Secure_FTP_Setup_dialog_box.htm">cuadro de diálogo Configuración de FTP seguro</a>.</p>
+</li>
+</ol>
+</body>
+</html>

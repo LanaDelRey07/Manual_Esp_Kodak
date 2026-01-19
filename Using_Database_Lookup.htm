@@ -1,0 +1,39 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Uso de Búsqueda en la base de datos</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>Uso de Búsqueda en la base de datos</h4>
+<p>Después de configurar un trabajo para hacer una Búsqueda en la base de datos, es importante comprender cuándo se realizará la búsqueda. Los siguientes son los escenarios habituales:</p>
+<p class="hcp1">Durante la digitalización - Completar campos de índice</p>
+<p>Cuando no se haya activado Deshabilitar búsqueda durante la captura, las búsquedas se realizarán sobre la marcha durante la digitalización.</p>
+<p>La búsqueda sólo tendrá lugar cuando el campo de índice que se esté utilizando para la búsqueda tenga un valor que se complete durante la digitalización (es decir, como resultado de un código de barras o de la lectura de una zona OCR).</p>
+<p class="hcp1">Durante la digitalización - Validar campos de índice</p>
+<p>Cuando no se haya activado Deshabilitar búsqueda durante la captura, las búsquedas configuradas para la validación de campos de índice se realizarán sobre la marcha durante la digitalización.</p>
+<p>La validación de la búsqueda sólo tendrá lugar cuando el campo de índice que se esté validando tenga un valor que se complete durante la digitalización (es decir, como resultado de un código de barras o de la lectura de una zona OCR).</p>
+<p>Si no activa Deshabilitar búsqueda, las búsquedas en la base de datos siempre se realizarán durante la digitalización. Aunque la opción de configuración de campos de índice Comprobar campo durante digitalización está desactivada, la validación de la búsqueda en la base de datos se seguirá realizando.</p>
+<p class="hcp1">Modo Editar índice</p>
+<p>Después de haber realizar la digitalización y de que el usuario acceda al modo Índice (Índice&gt;Editar campos de índice), la búsqueda siempre se realizará en un documento cada vez que se navegue hasta el documento mientras se esté en modo de indexación.</p>
+<p>Si el campo de índice que se está utilizando para la búsqueda ya tiene un valor (por ejemplo, de un código de barras o de una zona de OCR), la búsqueda de un documento se realizará automáticamente cuando se navegue hasta el documento.</p>
+<p>Si los datos se están introduciendo manualmente en el campo de índice, la búsqueda se realizará cuando el usuario abandone el campo de índice. Si se usa el tabulador para salir del campo de índice que se acaba de introducir, los resultados de completar otros campos de índice se mostrarán para su verificación. Si se utiliza la tecla Intro o alguna de las demás teclas de función del modo Indexación (por ejemplo, F9, F10, F11) para navegar hasta otro documento, se realizará la búsqueda y se completarán el resto de campos de índice. Sin embargo, no verá los resultados de la búsqueda ya que el documento ha dejado de visualizarse en modo de indexación.</p>
+<p>Si el campo de búsqueda de índice se rellena utilizando OCR mediante la técnica de arrastrar y soltar o haciendo clic en OCR, la búsqueda se realizará inmediatamente y los resultados de completar el resto de campos de índice se mostrarán para su verificación.</p>
+<p>Si el valor que se utiliza para la búsqueda solo se conoce parcialmente, el carácter de asterisco ' * ' puede utilizarse para reemplazar los caracteres desconocidos. El carácter de asterisco debe ser el último carácter. Por ejemplo, si el valor de búsqueda es un número de teléfono, pero solo es posible leer los primeros cuatro dígitos, puede indicarse el valor "557-3*". Todos los números telefónicos que comienzan con "557-3xx..." se recuperarán de la base de datos y podrá seleccionar el valor correcto.</p>
+<p>Cuando una búsqueda se basa en dos valores y solo conoce un valor, el carácter de asterisco puede utilizarse en lugar del valor desconocido. Por ejemplo, la búsqueda se basa en Apellido Y Nombre, y se buscará la Dirección. Si solo conoce el apellido, lo indica en el campo índice "Apellido", y el carácter de asterisco se ingresa en el campo índice "Nombre". Si solo se halla un registro para el apellido indicado, se completarán el nombre y la dirección. Si se hallan varios registros para el apellido, el cuadro de diálogo Múltiples resultados se visualizará, y se podrá seleccionar la entrada correspondiente.</p>
+<p class="hcp1">Salida de lote</p>
+<p>Solo se realizan búsquedas en las bases de datos si la opción <span style="font-weight: bold;">Deshabilitar búsqueda durante salida</span> está desactivada. Si hace clic en la herramienta Salida, como parte de la validación de campos de índice, la búsqueda en la base de datos para completar y validar campos de índice se realiza inmediatamente antes de que el lote se ponga en cola para el procesamiento de salida. Si una búsqueda en la base de datos está completando los campos de índice, se ignorarán los errores. Si no se encuentra ningún registro o se encuentran varios, el valor actual del campo de índice no se modificará o se dejará vacío. Si la búsqueda en la base de datos está validando campos de índice, se generará un error si no se encuentra ningún registro coincidente. El lote no se enviará para su salida y se deberá corregir el error antes de poder enviar el lote correctamente.</p>
+<p>Si se envía un lote desde la pantalla Administrador de lotes o si se envía automáticamente desde Configuración de trabajo, la búsqueda en la base de datos se realiza enseguida como parte del procesamiento de lotes en segundo plano. Si una búsqueda falla, el lote pasará al estado Error de índice.</p>
+<p>Cuando se abre un lote para corregir el error, el documento que tenía el error de búsqueda se visualizará automáticamente y puede pasar al modo Índice para corregir el problema de indexación y reenviar el lote para su procesamiento de salida.</p>
+</body>
+</html>

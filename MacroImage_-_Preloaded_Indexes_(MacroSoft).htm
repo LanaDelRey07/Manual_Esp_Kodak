@@ -1,0 +1,106 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>MacroImage - Preloaded Indexes (MacroSoft)</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { color:#000000; }
+span.hcp2 { color:#000000; }
+span.hcp3 { font-weight:bold; }
+p.hcp4 { margin-bottom:0pt; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+
+<h4>MacroImage - Preloaded Indexes (MacroSoft)</h4>
+<p style="font-size: 9pt; color: #0000ff;">Esta opción no está disponible con Capture Pro Limited Edition.</p>
+<p class="hcp1">Utilice este formato de salida si desea crear lotes para utilizarlos con MacroImage Preloaded Indexes.</p>
+<p style="color: #ff0000;"><span class="hcp2">El formato de salida por</span> <span class="glossterm" style="color: #000000;">lotes</span> <span class="hcp2">de MacroImage está diseñado para utilizarse con la función</span> <span style="color: #000000; font-weight: bold;">Preloaded Indexes</span><span class="hcp2">, lo que elimina la necesidad de indexar manualmente documentos digitalizados en MacroImage que ya se han indexado mediante el software. El formato de salida por lotes de MacroImage genera imágenes <a href="javascript:TextPopup(this)" id="HotSpot42737" class="glossterm">TIFF</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot42737', 'POPUP42737');
+//]]></script><span class="glosstext" id="POPUP42737" style="display: none;"> (Tagged Image File Format, formato de archivo de imágenes con etiquetas): formato de archivo gráfico de mapa de bits que se puede utilizar para imágenes en color, escala de grises y blanco y negro.</span> de una sola página, un archivo de texto ASCII simple (archivo .PLX) que contiene los valores de índice, tipo y archivador para los documentos digitalizados, y un archivo .LST que contiene la especificación de ruta completa de cada <a href="javascript:TextPopup(this)" id="HotSpot43452" class="glossterm">imagen</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot43452', 'POPUP43452');
+//]]></script><span class="glosstext" id="POPUP43452" style="display: none;"> El escáner convierte las caras en imágenes. Cada imagen pertenece a un documento con un número de documento único. El software asigna un número secuencial a cada imagen en el documento. Un documento puede contener hasta 999&#160;999&#160;999 imágenes. El software distingue las imágenes procedentes del anverso o el reverso de una página. Esto permite que el software lleve a cabo un procesamiento específico de las caras (p.&#160;ej., eliminación de los reversos en blanco) cuando sea necesario. El software también distingue entre imágenes en color, escala de grises y blanco y negro, y puede realizar un procesamiento diferente entre color/escala de grises y blanco y negro. Ejemplo: El documento 250 contiene dos páginas a doble cara y genera un documento electrónico con el número 250, que contiene cuatro imágenes (1-4).</span> en el lote. Al recibir esta salida de lote, un operador de índice MacroImage puede ejecutar la actividad de archivos Process Preloaded Index respecto al archivo .PLX, con el fin de generar automáticamente todos los archivos de índice necesarios para archivar los documentos digitalizados en la base de datos MacroImage. A continuación, se describe el resultado generado por el software cuando se utiliza el formato de salida por lotes de MacroImage.</span></p>
+<p class="hcp1">El formato de salida de lote MacroImage creará un subdirectorio en el directorio raíz de exportación. Este directorio tiene el mismo nombre que el lote actual. Las imágenes TIFF se colocarán en este directorio, y se nombrarán empezando por 00000001.tif hasta 99999999.tif. Los archivos .PLX y .LST se crearán y se colocarán en el directorio raíz de exportación o en el subdirectorio de lotes. El usuario define el nombre del archivo .PLX (el nombre del archivo .LST será siempre idéntico al del archivo .PLX).</p>
+<p class="hcp1">El archivo .PLX es el archivo Preloaded Index y contiene el nombre del tipo de documento y del archivador, así como información de índice de documento de todos los documentos digitalizados en el lote de Esta información de índice de documento contiene el número de imágenes del documento, seguido del valor de campo de índice de cada campo de índice de documento definido en el software en el orden especificado.</p>
+<ul style="list-style: url(smallred.gif);">
+<li class="p">
+<p class="hcp1">Haga clic en <span class="hcp3">Configuración</span> para definir el nombre del archivador, el nombre del tipo de documento, el nombre del archivo .PLX y el delimitador de campos del archivo .PLX. Todos deben definirse antes de poder procesar un lote.</p>
+</li>
+</ul>
+<p style="font-weight: bold; color: #000000;">Archivador y tipo de documento</p>
+<p class="hcp1">Los nombres de archivador y de tipo de documento se pueden introducir desde el cuadro de diálogo Configuración o se pueden derivar de un <span class="hcp3">campo de índice a nivel de documento</span> o un valor de <span class="hcp3">campo de índice a nivel de lote</span>. Al introducir el archivador o el tipo de documento desde el cuadro de diálogo Configuración, desde un nivel de documento o desde los campos de índice de nivel de lote, todos los documentos digitalizados en el lote se indexarán en la base de datos MacroImage con el mismo archivador y tipo de documento.</p>
+<p class="hcp1">Al derivar el archivador o tipo de documento de un campo de índice de documento, estos valores pueden variar dentro del lote y, además, el proceso de digitalización se puede automatizar. Por ejemplo, es posible utilizar hojas de encabezado de código de barras para cambiar automáticamente el archivador o el tipo de documento sobre la marcha, sin necesidad de detener la digitalización para cambiar estos valores de forma manual. En caso de definir el archivador o el tipo de documento a partir de un campo de índice de documento, tiene la posibilidad de incluir estos campos como parte de la información de índice de documento que se escribe en el archivo .PLX para cada documento digitalizado. De forma predeterminada, la información de índice de documento del archivo .PLX no incluirá los campos de índice de archivador o tipo de documento.</p>
+<p>Es necesario definir el nombre y la ubicación del archivo .PLX antes de procesar un lote. La ubicación del archivo .PLX puede estar en el directorio raíz de exportación, tal y como se indica en la pestaña Salida del <a href="Destination_options_main_page.htm">cuadro de diálogo Configuración de trabajo</a>, o en el subdirectorio de lotes que contiene todas las imágenes del lote. Si la ubicación del archivo .PLX está establecida en el directorio raíz de exportación, el nombre del archivo no se puede configurar y siempre será el nombre de lote de Si la ubicación del archivo .PLX está establecida en el subdirectorio de lotes, el nombre del archivo se puede configurar con el nombre predeterminado del lote de El archivo .LST siempre tendrá el mismo nombre y la misma ubicación que el archivo .PLX.</p>
+<p>El delimitador de archivo .PLX tiene un <a class="glossterm">valor predeterminado de ',' (es decir, una coma) y se puede cambiar a otro valor de carácter.</a> El delimitador se utiliza para separar los campos de índice en las líneas que contienen la información de índice de documento.</p>
+<p>En el ejemplo siguiente, los archivos .PLX y .LST proporcionan los criterios de configuración:</p>
+<ul style="list-style: disc;">
+<li class="p" style="list-style: url(smallred.gif);">
+<p>El nombre del lote es BATCH001</p>
+</li>
+<li class="p" style="list-style: url(smallred.gif);">
+<p>El directorio raíz de exportación es C:\BATCHES</p>
+</li>
+<li class="p" style="list-style: url(smallred.gif);">
+<p>El lote contiene 3 documentos</p>
+</li>
+<li class="p" style="list-style: url(smallred.gif);">
+<p>El documento 1 tiene 3 páginas</p>
+</li>
+<li class="p" style="list-style: url(smallred.gif);">
+<p>El documento 2 tiene 5 páginas</p>
+</li>
+<li class="p" style="list-style: url(smallred.gif);">
+<p>El documento 3 tiene 2 páginas</p>
+</li>
+<li class="p" style="list-style: url(smallred.gif);">
+<p>El valor de CABINET es "LOANS"</p>
+</li>
+<li class="p" style="list-style: url(smallred.gif);">
+<p>El valor de TYPE para el documento es "APPLICATION"</p>
+</li>
+<li class="p" style="list-style: url(smallred.gif);">
+<p>El delimitador de archivo .PLX es "!" (es decir, signo de exclamación)</p>
+</li>
+<li class="p" style="list-style: url(smallred.gif);">
+<p>La configuración de trabajo definida incluye 2 campos de índice de documento, "ID de préstamo" y "Nombre del cliente" con los valores siguientes:</p>
+</li>
+<li class="p-OrangeBullet" style="list-style: url(smallplumb.gif);">
+<p class="OrangeBullet" style="margin-left: 24px;">Documento 1: ID de préstamo=999; Nombre del cliente=Jones</p>
+</li>
+<li class="p-OrangeBullet" style="list-style: url(smallplumb.gif);">
+<p class="OrangeBullet" style="margin-left: 24px;">Documento 2: ID de préstamo=111; Nombre del cliente=Smith</p>
+</li>
+<li class="p-OrangeBullet" style="list-style: url(smallplumb.gif);">
+<p class="OrangeBullet" style="margin-left: 24px;">Documento 3: ID de préstamo=333; Nombre del cliente=Moons</p>
+</li>
+</ul>
+<p>&#160;</p>
+<p>Ejemplo de archivo .PLX:</p>
+<p class="hcp4">CABINET=LOANS</p>
+<p class="hcp4">TYPE=APPLICATION</p>
+<p class="hcp4">MULTI_PAGE=N</p>
+<p class="hcp4">DELIMITER=!</p>
+<p class="hcp4">FORMAT=_NUMPAGES,Loan ID,Customer Name</p>
+<p class="hcp4">3!999!Jones</p>
+<p class="hcp4">5!111!Smith</p>
+<p class="hcp4">2!333!Moons</p>
+<p class="hcp4">Ejemplo de archivo .LST:</p>
+<p class="hcp4">&gt;C:\Batches\Batch001\00000001.TIF</p>
+<p class="hcp4">-C:\Batches\Batch001\00000002.TIF</p>
+<p class="hcp4">-C:\Batches\Batch001\00000003.TIF</p>
+<p class="hcp4">&gt;C:\Batches\Batch001\00000004.TIF</p>
+<p class="hcp4">-C:\Batches\Batch001\00000005.TIF</p>
+<p class="hcp4">-C:\Batches\Batch001\00000006.TIF</p>
+<p class="hcp4">-C:\Batches\Batch001\00000007.TIF</p>
+<p class="hcp4">-C:\Batches\Batch001\00000008.TIF</p>
+<p class="hcp4">&gt;C:\Batches\Batch001\00000009.TIF</p>
+<p>-C:\Batches\Batch001\00000010.TIF</p>
+</body>
+</html>

@@ -1,0 +1,222 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Formatos de texto de entrada</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { font-weight:bold; }
+span.hcp2 { font-weight:bold; }
+span.hcp3 { font-style:italic; }
+tr.hcp4 { vertical-align:top; }
+td.hcp5 { padding-right:10px;
+padding-left:10px; }
+ul.hcp6 { list-style:disc; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>Formatos de texto de entrada</h4>
+<p class="hcp1">#</p>
+<p class="hcp1">#&lt;longitudmáx&gt;</p>
+<p class="hcp1">#&lt;longitudmín, longitudmáx&gt;</p>
+<p><span class="hcp2">#</span>: se usa para representar un solo carácter del tipo especificado. # puede ser uno de los siguientes tipos de caracteres:</p>
+<p>9: los caracteres válidos de entrada incluyen '0', '1', ..., '9'.</p>
+<p>Z: el conjunto válido de caracteres de entrada incluye 'A', 'B', ..., 'Z'.</p>
+<p>z: el conjunto válido de caracteres de entrada incluye 'a', 'b', ..., 'z'.</p>
+<p>A: el conjunto válido de caracteres de entrada incluye todos los caracteres de tipo Z y z.</p>
+<p>C: el conjunto válido de caracteres de entrada incluye todos los caracteres de tipo Z y 9.</p>
+<p>c: el conjunto válido de caracteres de entrada incluye todos los caracteres de tipo z y 9.</p>
+<p>X: el conjunto válido de caracteres de entrada incluye todos los caracteres de tipo Z, z y 9.</p>
+<p>?: el conjunto válido de caracteres de entrada incluye todos los caracteres.</p>
+<p class="hcp1">Ejemplos</p>
+<p class="hcp1">999999</p>
+<p><span class="hcp3">Descripción</span>: 6 caracteres numéricos.</p>
+<p class="hcp1">Ejemplos de entrada válida</p>
+<p>123456</p>
+<p>888888</p>
+<p class="hcp1">Ejemplos de entrada no válida</p>
+<table cellspacing="0" width="63.484%">
+<col style="width: 10.143%;">
+<col style="width: 84.023%;">
+<tr class="hcp4">
+<td style="width:10.143%;" class="hcp5">
+<p>ABCDEF</p>
+</td>
+<td style="width:84.023%;" class="hcp5">
+<p>tipo de carácter erróneo</p>
+</td>
+</tr>
+<tr class="hcp4">
+<td style="width:10.143%;" class="hcp5">
+<p>1234567</p>
+</td>
+<td style="width:84.023%;" class="hcp5">
+<p>longitud excesiva</p>
+</td>
+</tr>
+<tr class="hcp4">
+<td style="width:10.143%;" class="hcp5">
+<p>12345</p>
+</td>
+<td style="width:84.023%;" class="hcp5">
+<p>longitud excesivamente corta</p>
+</td>
+</tr>
+</table>
+<p>&#160;</p>
+<p class="hcp1">ZZZ999?</p>
+<p><span class="hcp2">Descripción</span>: 7 caracteres, de los cuales los tres primeros son letras alfabéticas; los tres siguientes, números; y los tres últimos, cualquier carácter.</p>
+<p class="hcp1">Ejemplos de entrada válida</p>
+<p>BAT001%</p>
+<p>BOX123a</p>
+<p class="hcp1">Ejemplos de entrada no válida</p>
+<table cellspacing="0" width="63.484%">
+<col style="width: 10.143%;">
+<col style="width: 84.023%;">
+<tr class="hcp4">
+<td style="width:10.143%;" class="hcp5">
+<p>BAT12b3</p>
+</td>
+<td style="width:84.023%;" class="hcp5">
+<p>el sexto carácter debe ser numérico</p>
+</td>
+</tr>
+<tr class="hcp4">
+<td style="width:10.143%;" class="hcp5">
+<p>Bat123a</p>
+</td>
+<td style="width:84.023%;" class="hcp5">
+<p>las letras segunda y tercera deben ser caracteres alfabéticos en mayúsculas</p>
+</td>
+</tr>
+<tr class="hcp4">
+<td style="width:10.143%;" class="hcp5">
+<p>BAT12345</p>
+</td>
+<td style="width:84.023%;" class="hcp5">
+<p>longitud excesiva</p>
+</td>
+</tr>
+</table>
+<p>&#160;</p>
+<p><span class="hcp2">#&lt;longitudmáx&gt;</span>: se usa para representar un valor textual de longitud variable (con longitud máxima pero no mínima).</p>
+<ul class="hcp6">
+<li class="p">
+<p>Si <span class="hcp2">longitudmáx</span> es 0, no habrá limitación a la longitud del valor de entrada.</p>
+</li>
+<li class="p">
+<p>Si <span class="hcp2">longitudmáx</span> es mayor que 0, la longitud del valor de entrada debe ser inferior o igual a longitudmáx.</p>
+</li>
+<li class="p">
+<p>El valor de longitudmáx no puede ser inferior a 0.</p>
+</li>
+</ul>
+<p class="hcp1">Ejemplos</p>
+<p class="hcp1">A&lt;6&gt;</p>
+<p><span class="hcp3">Descripción</span>: una cadena que puede contener, a lo sumo, 6 caracteres alfabéticos.</p>
+<p class="hcp1">Ejemplos de entrada válida</p>
+<p>A</p>
+<p>ABCDEF</p>
+<p class="hcp1">Ejemplos de entrada no válida</p>
+<table cellspacing="0" width="63.484%">
+<col style="width: 10.143%;">
+<col style="width: 84.023%;">
+<tr class="hcp4">
+<td style="width:10.143%;" class="hcp5">
+<p>ABC123</p>
+</td>
+<td style="width:84.023%;" class="hcp5">
+<p>los últimos tres caracteres deben ser alfabéticos</p>
+</td>
+</tr>
+<tr class="hcp4">
+<td style="width:10.143%;" class="hcp5">
+<p>ABCDEFG</p>
+</td>
+<td style="width:84.023%;" class="hcp5">
+<p>longitud excesiva</p>
+</td>
+</tr>
+</table>
+<p>&#160;</p>
+<p class="hcp1">?&lt;0&gt;</p>
+<p><span class="hcp3">Descripción</span>: cualquier valor textual.</p>
+<p><span class="hcp2">#&lt;longitudmín, longitudmáx&gt;</span>: se usa para representar un valor de entrada de longitud fija o variable (que puede tener una longitud máxima y mínima).</p>
+<ul class="hcp6">
+<li class="p">
+<p>Si <span class="hcp2">longitudmín</span> es 0, la cadena de entrada puede estar vacía.</p>
+</li>
+<li class="p">
+<p>Si, por el contrario, <span class="hcp2">longitudmín</span> es mayor que 0, la longitud del valor de entrada debe ser superior o igual a longitudmín.</p>
+</li>
+<li class="p">
+<p>El valor de <span class="hcp2">longitudmín</span> no puede ser inferior a 0.</p>
+</li>
+<li class="p">
+<p>Si <span class="hcp2">longitudmín</span> es igual que longitudmáx, el valor de entrada debe tener el número de caracteres especificados.</p>
+</li>
+</ul>
+<p class="hcp1">Ejemplos</p>
+<p class="hcp1">X&lt;2,10&gt;</p>
+<p><span class="hcp3">Descripción</span>: un valor de entrada que contiene de 2 a 10 caracteres numéricos o alfabéticos, en mayúsculas o minúsculas.</p>
+<p class="hcp1">Ejemplos de entrada válida</p>
+<p>Batch0001</p>
+<p>1234abcABC</p>
+<p>A1</p>
+<p class="hcp1">Ejemplos de entrada no válida</p>
+<p>Batch-001 el carácter ‘-‘ no es un carácter ‘X’ válido</p>
+<table cellspacing="0" width="63.484%">
+<col style="width: 10.143%;">
+<col style="width: 84.023%;">
+<tr class="hcp4">
+<td style="width:10.143%;" class="hcp5">
+<p>A</p>
+</td>
+<td style="width:84.023%;" class="hcp5">
+<p>longitud excesivamente corta</p>
+</td>
+</tr>
+<tr class="hcp4">
+<td style="width:10.143%;" class="hcp5">
+<p>1234abcdABCD</p>
+</td>
+<td style="width:84.023%;" class="hcp5">
+<p>longitud excesiva</p>
+</td>
+</tr>
+<tr class="hcp4">
+<td style="width:10.143%;" class="hcp5">
+<p>AB Inc</p>
+</td>
+<td style="width:84.023%;" class="hcp5">
+<p>el carácter de espacio no es un carácter ‘X’ válido</p>
+</td>
+</tr>
+</table>
+<p>&#160;</p>
+<p class="hcp1">?&lt;3,0&gt;</p>
+<p><span class="hcp3">Descripción</span>: una cadena que contiene, como mínimo, 3 caracteres de cualquier tipo.</p>
+<p class="hcp1">Ejemplos de entrada válida</p>
+<p>ABC</p>
+<p>+%=</p>
+<p>ABC Company</p>
+<p>jsmith@ABC.com</p>
+<p class="hcp1">Ejemplos de entrada no válida</p>
+<p>A1 longitud excesivamente corta</p>
+<p class="hcp1">A&lt;4,4&gt;</p>
+<p><span class="hcp3">Descripción</span>: una cadena de exactamente 4 caracteres alfabéticos. El mismo formato que AAAA.</p>
+<p class="hcp1">9&lt;0,3&gt;</p>
+<p><span class="hcp3">Descripción</span>: una cadena de, a lo sumo, 3 caracteres numéricos. La cadena puede estar vacía.</p>
+<p class="hcp1">A&lt;3,2&gt;</p>
+<p><span class="hcp3">Descripción</span>: formato de entrada no válido; longitudmáx debe ser superior o igual a longitudmín si longitudmáx es mayor que 0.</p>
+<p class="Seealso"><img src="horiz_shadow_blue_sm.jpg" alt="" style="border: none;" width="235" height="8" border="0"></p>
+<p class="Seealso" style="margin-top: 0pt;">Consulte también:</p>
+<p class="Seealso" style="margin-top: 0pt;"><a href="Input_formats.htm"><span style="font-style: normal; font-weight: normal; text-decoration: underline;">Formatos de entrada</span></a></p>
+</body>
+</html>

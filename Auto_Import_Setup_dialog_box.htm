@@ -1,0 +1,46 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Cuadro de diálogo Configuración de importación automática</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { font-weight:bold; }
+span.hcp2 { font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+
+<h4>Cuadro de diálogo Configuración de importación automática</h4>
+<p>Este cuadro de diálogo le permite configurar <a href="javascript:void(0);" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('Watch_folders.htm');return false;">carpetas de inspección</a> para importación automática.</p>
+<p class="hcp1">Empezar importación automática al iniciar la aplicación<span style="font-weight: normal;">: marque esta casilla para que al iniciar el software se vean automáticamente las "carpetas de inspección" de imagen automática.</span></p>
+<p><span class="hcp2">Nombre de importación automática</span>: escriba el nombre que desee usar para la configuración de la carpeta de inspección. Este nombre es únicamente una referencia descriptiva y no hace referencia a ningún nombre de carpeta u otro tipo de referencia específica.</p>
+<p>Icono de <span class="hcp2">Añadir</span>: muestra el cuadro de diálogo Guardar como (configuración de nombre de importación automática), que permite añadir una configuración de nombre de importación con un nombre diferente.</p>
+<p>Icono de <span class="hcp2">Cambiar nombre</span>: muestra el cuadro de diálogo Cambiar nombre (configuración de nombre de importación automática), que permite cambiar el nombre de configuración de importación.</p>
+<p>Icono de <span class="hcp2">Eliminar</span>: muestra un cuadro de confirmación que permite eliminar la configuración de importación automática seleccionada.</p>
+<p><span class="hcp2">Ubicación de importación automática</span>: escriba la ruta de la "carpeta de inspección" desde que la que desee realizar la importación automática. El resto de la configuración especificada en este cuadro de diálogo que se aplicará a esta "carpeta de inspección". Cada vez que aparezca una nueva carpeta en la ruta especificada (una subcarpeta de la carpeta de inspección), se asigna un temporizador específicamente a esta nueva subcarpeta y se inicia. Cada vez que se agrega cualquier tipo de contenido a la subcarpeta (o a cualquier carpeta de la subcarpeta, en cualquier nivel), se restablece el temporizador de la subcarpeta. Si el contenido de la subcarpeta y su estructura de directorio subyacente no se modifican durante el intervalo de tiempo especificado, finalizará el temporizador. Cuando finaliza un temporizador (lo que indica que no se ha realizado ningún cambio en el contenido de la subcarpeta durante el intervalo), la subcarpeta llega al "tiempo de espera". Se bloqueará la subcarpeta (se desplazará a la cola de procesamiento) y el contenido de la subcarpeta se procesará de acuerdo con las especificaciones de configuración de importación automática.</p>
+<p><span class="hcp2">Tiempo de espera para la importación automática</span>: introduzca un valor de espera en segundos. Si no se agrega ningún archivo a la subcarpeta de la carpeta de inspección en el intervalo del tiempo de espera, se procesará la subcarpeta. Esta actividad incluye las adiciones a cualquier carpeta de la jerarquía de la subcarpeta con independencia de cómo esté anidada.</p>
+<p><span class="hcp2">Configuración de trabajo para la importación automática</span>: seleccione la configuración de trabajo que se utilizará para procesar las imágenes a medida que se importan.</p>
+<p><span class="hcp2">Configuración de página para la importación automática</span>:&#160;un cuadro de diálogo de configuración de página específico que se ha creado para la importación automática que limita las opciones de configuración de la página a las compatibles con los límites de importación automática. Sólo se incluyen las opciones de <a href="AutoDelete_tab.htm">eliminación automática</a> y <a href="Spliting_an_image.htm">división de imágenes</a>.</p>
+<p><span class="hcp2">Archivo</span></p>
+<p><span class="hcp2">Guardar una copia de seguridad en</span>: active esta casilla de verificación si desea que se copie todo el contenido de la carpeta de inspección, en su forma original sin procesar, en una ubicación de archivo especificada tras el procesamiento de importación automática.</p>
+<p>Introduzca la ubicación deseada ya sea escribiéndola o mediante el botón <span class="hcp2">Explorar</span>. El archivo debería encontrarse en la misma unidad que la carpeta de inspección, pero nunca debería encontrarse en la misma carpeta de inspección.</p>
+<p class="hcp1">Administración de errores</p>
+<p><span class="hcp2">Número máximo de intentos en caso de error de importación</span>: una vez que se haya producido la cantidad de errores especificada, se solicitará al usuario que decida cómo actuar.</p>
+<p><span class="hcp2">Guardar memoria caché de archivos y datos de errores en</span>: especifica un directorio en el que se copiarán todos los archivos de imagen corruptos. Mediante la importación automática, únicamente se importarán los archivos en la memoria caché de errores cuyo tipo de archivo sea compatible o que no se hayan abierto correctamente.</p>
+<p>&#160;</p>
+<p>Estas imágenes están dañadas. Se omitirán las imágenes cuyo tipo de archivo no sea compatible (por ejemplo, archivos .doc) y se anotarán en el registro, pero no se considerarán como errores.</p>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+        if( typeof( FilePopupInit ) != 'function' ) FilePopupInit = new Function();
+        FilePopupInit('a1');
+//]]>
+</script>
+</body>
+</html>

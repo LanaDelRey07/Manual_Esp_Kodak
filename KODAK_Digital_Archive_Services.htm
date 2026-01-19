@@ -1,0 +1,96 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>KODAK Digital Archive Services</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-style:italic; }
+p.hcp2 { color:#000000; }
+p.hcp3 { color:#000000;
+font-weight:bold; }
+span.hcp4 { font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>KODAK Digital Archive Services</h4>
+<p style="margin-left: 0px; color: #0000ff; font-size: 9pt;"><span style="color: #0000ff; font-size: 9pt;"><span class="hcp1">E</span>sta opción no está disponible con Capture Pro Limited Edition.</span></p>
+<p class="hcp2"><span class="hcp1">Kodak</span> Digital Archive Services ofrece ayuda para archivar y recuperar documentos y otros tipos de imágenes, incluyendo cheques. La forma más sencilla de archivar este tipo de información es crear archivos de imagen e índice que contengan los datos que van a almacenarse. Este documento define las especificaciones del campo de índice genérico de <span class="hcp1">Kodak</span> Digital Archive Services y la estructura de archivos de imagen recomendada. &#160;&#160;</p>
+<p class="hcp2">El indexador genérico de <span class="hcp1">Kodak</span> Digital Archive Services permite indexar archivos que no puede o no quiere indexar con las herramientas de indexación de ACIF o PDF. El indexador genérico obtiene información de datos de índice y de archivos de objeto desde un archivo de índice genérico. Con la información del archivo de índice genérico, <span class="hcp1">Kodak</span> Digital Archive Services crea una fila de índice para cada archivo de objeto (o porción de un archivo) identificado en el archivo de índice genérico. La fila de índice contiene los valores que los usuarios pueden emplear para crear consultas y recuperar imágenes de cheques. &#160;</p>
+<p class="hcp3">Ejemplos</p>
+<p class="hcp2">A continuación se muestran dos ejemplos. En el primer ejemplo, se muestra el uso más sencillo de GLP. El segundo ejemplo es más complejo.</p>
+<p class="hcp3">Problemas de implementación</p>
+<p class="hcp2">La siguiente información es necesaria para cargar los datos correctamente en <span class="hcp1">Kodak</span> Digital Archive Services:</p>
+<ul style="list-style: url(smallred.gif);">
+<li class="p">
+<p class="hcp2">Identificador de proveedor/cliente</p>
+</li>
+<li class="p">
+<p class="hcp2">Identificador de grupo de aplicaciones</p>
+</li>
+<li class="p">
+<p class="hcp2">Identificador de carga (o aplicación)</p>
+</li>
+</ul>
+<p class="hcp3">Limitaciones</p>
+<p class="hcp2"><span class="hcp4">Restricción de tamaño de archivo de objeto</span>: <span class="hcp1">Kodak</span> Digital Archive Services asigna un límite de 4&#160;GB (4,294,967,296&#160;bytes) al tamaño del archivo de objeto que se transmite. Este es el total acumulado, de manera que, si un archivo de índice hace referencia a varios objetos, las suma de los objetos no podrá superar este límite.</p>
+<p class="hcp2"><span class="hcp4">Restricción de tamaño de objeto</span>: <span class="hcp1">Kodak</span> Digital Archive Services Digital Archive Services asigna un límite de 64&#160;MB (67.108.864&#160;bytes) al tamaño de cualquier objeto. Puede haber varios objetos de 64&#160;MB en un mismo archivo de objeto. El archivo de objeto no puede superar el límite de 4&#160;GB. Para aumentar la eficiencia de procesamiento, deberá segregar imágenes o archivos de datos individuales de un tamaño igual o superior a 64&#160;MB. &#160;&#160;&#160;</p>
+<p class="hcp2"><span class="hcp4">Un archivo de objeto</span>: toda la información del objeto asociado se debe incluir en un archivo de objeto y ese archivo de objeto está asociado a un archivo de índice.</p>
+<p class="hcp2"><span class="hcp4">Espacios en el archivo de índice</span>: <span class="hcp4">debe</span> quitar todos los espacios que aparezcan antes y después de cada línea antes de que se escriba en el archivo de índice.</p>
+<p class="hcp2"><span class="hcp1">Kodak</span> Digital Archive Services es un formato de salida de lotes TIFF de varias páginas. Para cada documento del lote, se crea un archivo TIFF de varias páginas de la forma normal. En el último paso del procesamiento por lotes, todos los archivos TIFF de varias páginas se combinarán en un único archivo de objeto de gran tamaño. Cada archivo TIFF de varias páginas puede tener un máximo de 64&#160;MB. &#160;El archivo de objeto no puede superar los 4&#160;GB.</p>
+<p class="hcp2">Si se supera alguno de estos límites, se detendrá el procesamiento de salida por lotes y se mostrará un mensaje de error. Se eliminarán todos los archivos y los directorios de salida que se hayan creado.</p>
+<p class="hcp3">Nomenclatura de archivos</p>
+<p class="hcp2">Esta sección contiene información sobre cómo deben nombrarse los archivos GLP. El proceso GLP contiene tres archivos: el archivo indicador, el archivo de índice y el archivo de objeto. Solo <span class="hcp4">hay</span><span class="hcp4">un</span> archivo de índice por carga.</p>
+<p class="hcp2">La salida de BOF es de tres archivos por lote. Cada uno de ellos se ubica en el subdirectorio del lote (con un nombre igual al nombre de lote). Los nombres de archivo son idénticos y cumplen los requisitos que se indican a continuación.</p>
+<p class="hcp3">Nombre del archivo indicador</p>
+<p class="hcp2">El archivo indicador (.ard) es un archivo de cero bytes que se genera para indicar que las transmisiones de archivos se han completado. Un proceso de carga automático acelera la carga de archivos en <span class="hcp1">Kodak</span> Digital Archive Services. Para utilizar este proceso automático, los archivos se deben denominar de un modo específico. Los diferentes procesos del sistema analizan el archivo indicador para ver si hay trabajo por procesar. <span class="hcp4">El archivo indicador solo se debe crear después de que los archivos .out e .ind se hayan creado correctamente</span>.</p>
+<p class="hcp2">En el formato de salida por lotes, el archivo indicador incluirá el archivo BTC correspondiente para el lote (no un archivo de cero bytes). El archivo BTC se puede modificar exactamente de la misma forma que el formato de salida por lotes MBO, siempre que la opción <span class="hcp4">Incluir archivo de estadísticas de lote</span> esté activada.</p>
+<p class="hcp3">Formato del archivo indicador:</p>
+<p class="hcp3">IDCLIENTE-IDSITIO. IDAPLICACIÓN ORIGEN.IDCLIENTE-IDGRUPOAPLICACIONES.FECHA.HORA.ARD</p>
+<p class="hcp2"><span class="hcp4">IDCLIENTE</span>: número de identificación del cliente.</p>
+<p class="hcp2"><span class="hcp4">IDSITIO</span>: número de identificación del sitio.</p>
+<p class="hcp2"><span class="hcp4">IDAPLICACIÓN</span>: identificador de la aplicación.</p>
+<p class="hcp2"><span class="hcp4">ORIGEN</span>: identificador del sistema del cliente. Se utiliza para solucionar problemas del sistema.</p>
+<p class="hcp2"><span class="hcp4">IDGRUPOAPLICACIONES</span>: identificador del grupo de aplicaciones.</p>
+<p class="hcp2"><span class="hcp4">FECHA</span>: formato de fecha (AAAAJJJ) con el que se creó inicialmente el archivo GLP en el sitio del cliente. El formato corresponde a los 4 dígitos del año seguidos por la fecha del calendario juliano.</p>
+<p class="hcp2"><span class="hcp4">HORA</span>: formato de hora (HHMMSS) con el que se creó inicialmente el archivo GLP en el sitio del cliente. Es un formato de 24 horas.</p>
+<p class="hcp2">En el formato de salida por lotes del software, los siguientes campos son campos de entrada de datos clave del cuadro de diálogo Configuración del formato de salida por lotes de <span class="hcp1">Kodak</span> Digital Archive Services. &#160;Solo se permiten caracteres alfanuméricos en estos campos. &#160;Todos los campos son obligatorios.</p>
+<p class="hcp3">N.º máximo de caracteres del nombre de campo</p>
+<p class="hcp2"><span class="hcp4">IDCLIENTE</span> 10</p>
+<p class="hcp2"><span class="hcp4">IDISITIO</span>: 10</p>
+<p class="hcp2"><span class="hcp4">IDAPLICACIÓN</span>: 20</p>
+<p class="hcp2"><span class="hcp4">ORIGEN</span>: 20</p>
+<p class="hcp2"><span class="hcp4">IDGRUPOAPLICACIONES</span>: 20</p>
+<p class="hcp3">Ejemplo</p>
+<p class="hcp2">CUS123-CU1.CUST12301.CUST123APP.CUS123-WAUSAU.2002123.034500.ARD</p>
+<p class="hcp3">Nombre de archivo de índice</p>
+<p class="hcp2">El archivo de índice (.ard.ind) es el que contiene todos los nombres y valores del campo de índice y las referencias al archivo de objeto. Un proceso de carga automático acelera la carga de archivos en <span class="hcp1">Kodak</span> Digital Archive Services. Para utilizar este proceso automático, los archivos se deben denominar de un modo específico.</p>
+<p class="hcp2">Formato general del archivo de índice:</p>
+<p class="hcp3">IDCLIENTE-IDSITIO.IDAPLICACIÓN.ORIGEN.IDCLIENTE-IDGRUPOAPLICACIONES.FECHA.HORA.ARD.ind</p>
+<p class="hcp2"><span class="hcp4">IDCLIENTE</span>: número de identificación del cliente.</p>
+<p class="hcp2"><span class="hcp4">IDSITIO</span>: número de identificación del sitio.</p>
+<p class="hcp2"><span class="hcp4">IDAPLICACIÓN</span>: identificador de la aplicación.</p>
+<p class="hcp2"><span class="hcp4">ORIGEN</span>: identificador del sistema del cliente que se utiliza para solucionar los problemas del sistema.</p>
+<p class="hcp2"><span class="hcp4">IDGRUPOAPLICACIONES</span>: identificador del grupo de aplicaciones.</p>
+<p class="hcp2"><span class="hcp4">FECHA</span>: formato de fecha (AAAAJJJ) con el que se creó inicialmente el archivo GLP en el sitio del cliente. El formato corresponde a los 4 dígitos del año seguidos por la fecha del calendario juliano.</p>
+<p class="hcp2"><span class="hcp4">HORA</span>: formato de hora (HHMMSS) con el que se creó inicialmente el archivo GLP en el sitio del cliente. Es un formato de 24 horas</p>
+<p class="hcp3">Ejemplo</p>
+<p class="hcp2">CUS123-CU1.CUST12301.CUST123APP.CUS123-WAUSAU.2002123.034500.ARD.ind</p>
+<p class="hcp2">Nombre de archivo de objeto</p>
+<p class="hcp2">El nombre de archivo de objeto (.ard.out) sigue la misma nomenclatura que el archivo de índice:</p>
+<p class="hcp3">IDCLIENTE-IDSITIO.IDAPLICACIÓN. ORIGEN.IDCLIENTE-IDGRUPOAPLICACIONES.FECHA.HORA.ARD.out</p>
+<p class="hcp2"><span class="hcp4">IDCLIENTE</span>: número de identificación del cliente.</p>
+<p class="hcp2"><span class="hcp4">IDSITIO</span>: número de identificación del sitio.</p>
+<p class="hcp2"><span class="hcp4">IDAPLICACIÓN</span>: identificador de la aplicación.</p>
+<p class="hcp2"><span class="hcp4">ORIGEN</span>: identificador del sistema del cliente que se utiliza para solucionar los problemas del sistema.</p>
+<p class="hcp2"><span class="hcp4">IDGRUPOAPLICACIONES</span>: identificador del grupo de aplicaciones.</p>
+<p class="hcp2"><span class="hcp4">FECHA</span>: formato de fecha (AAAAJJJ) con el que se creó inicialmente el archivo GLP en el sitio del cliente. El formato corresponde a los 4 dígitos del año seguidos por la fecha del calendario juliano.</p>
+<p class="hcp2"><span class="hcp4">HORA</span>: formato de hora (HHMMSS) con el que se creó inicialmente el archivo GLP en el sitio del cliente. Es un formato de 24 horas.</p>
+</body>
+</html>

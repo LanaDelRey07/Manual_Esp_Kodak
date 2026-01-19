@@ -1,0 +1,75 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Varios registros por documento</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-size:10pt;
+font-weight:bold; }
+span.hcp2 { font-size:10pt; }
+span.hcp3 { font-style:italic; }
+ol.hcp4 { list-style:decimal; }
+li.hcp5 { font-size:10pt; }
+p.hcp6 { margin-left:48px; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>Varios registros por documento</h4>
+<p>Un documento puede contener varios elementos que se guardarán como un registro independiente en la base de datos. Por ejemplo, el siguiente documento contiene cuatro elementos.</p>
+<table style="border-collapse: separate; border-collapse: separate;" cellspacing="0" width="30.814%" border="1">
+<col style="width: 51.364%;">
+<col style="width: 25.575%;">
+<col style="width: 23.061%;">
+<tr>
+<td>
+<p style="font-weight: bold;">Descripción</p>
+</td>
+<td><span class="hcp1">Cantidad</span></td>
+<td><span class="hcp1">Precio</span></td>
+</tr>
+<tr>
+<td><span class="hcp2">Elemento de producto 1</span></td>
+<td><span class="hcp2">2</span></td>
+<td><span class="hcp2">28,44</span></td>
+</tr>
+<tr>
+<td><span class="hcp2">Elemento de producto 2</span></td>
+<td><span class="hcp2">1</span></td>
+<td><span class="hcp2">43,12</span></td>
+</tr>
+<tr>
+<td><span class="hcp2">Elemento de producto 3</span></td>
+<td><span class="hcp2">5</span></td>
+<td><span class="hcp2">122,50</span></td>
+</tr>
+<tr>
+<td><span class="hcp2">Elemento de producto 4</span></td>
+<td><span class="hcp2">2</span></td>
+<td><span class="hcp2">12,80</span></td>
+</tr>
+</table>
+<p>&#160;</p>
+<p>Si desea guardar cuatro registros en la base de datos y cada uno de esos registros contiene tres campos <span class="hcp3">Descripción</span>, <span class="hcp3">Cantidad</span> y <span class="hcp3">Precio</span>:</p>
+<ol class="hcp4">
+<li class="hcp5">
+<p>Cree un campo de índice para cada campo de base de datos que se debe rellenar. Por ejemplo, <span class="hcp3">Descripción</span>, <span class="hcp3">Cantidad</span> y <span class="hcp3">Precio</span>. Estos campos de índice se utilizarán para guardar los datos del primer conjunto de elementos.</p>
+</li>
+<li class="hcp5">
+<p><span>Cree campos de índice para el resto de conjuntos de elementos. Los nombres de los campos de índice deben ser iguales a los del primer conjunto de elementos e ir seguidos de un número. Dichos números deben empezar en 1 y ser secuenciales. Por ejemplo,</span></p>
+</li>
+</ol>
+<p class="hcp6">Elemento de producto 2: "Descripción1", "Cantidad1" y "Precio1".</p>
+<p class="hcp6">Elemento de producto 3: "Descripción2", "Cantidad2" y "Precio2".</p>
+<p class="hcp6">Elemento de producto 4: "Descripción3", "Cantidad3" y "Precio3".</p>
+<ol start="3" class="hcp4">
+<li class="hcp5">Utilice el Asistente de búsqueda de bases de datos para asignar los nombres de los campos del primer conjunto de elementos a los nombres de los campos de la base de datos. En el Asistente de búsqueda de bases de datos solo se utilizan los nombres de los campos del primer conjunto de elementos.</li>
+</ol>
+</body>
+</html>

@@ -1,0 +1,54 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Minolta MI3MS 3000 Doc-X Import</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-style:italic; }
+span.hcp2 { font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+
+<h4>Minolta MI3MS 3000 Doc-X Import</h4>
+<p style="font-weight: normal; color: #0000ff; font-size: 9pt;">Esta opción no está disponible con Capture Pro Limited Edition.</p>
+<p>Utilice este <a class="expandspot" href="javascript:TextPopup(this)" id="a1" style="color: #800000;">formato de salida</a><span class="expandtext" id="POPUP319630250" style="display: none;">Determina el formato de imagen (p.&#160;ej., TIFF, PDF o JPEG) y el destino de salida de un lote procesado. Para archivos de imagen y archivos de índice, se incluyen el nombre y la estructura del directorio de salida.</span> si desea crear lotes para su uso con Doc-X Import.</p>
+<p>El formato de salida del <a href="javascript:TextPopup(this)" id="HotSpot13654" class="glossterm">lote</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot13654', 'POPUP13654');
+//]]></script><span class="glosstext" id="POPUP13654" style="display: none;"> Conjunto de documentos o imágenes que se indexan de forma exclusiva. Una configuración de trabajo puede contener varios lotes, con hasta 999&#160;999&#160;999 documentos cada uno. El procesamiento de un lote implica su conversión a un formato de salida específico (p.&#160;ej., TIFF de una sola página, PDF o LaserFiche) y su envío a una carpeta o subdirectorio de destino de lotes. Los lotes se pueden procesar juntos o por separado.</span> Minolta MI³MS 3000 Doc-X Import exporta imágenes e indexa datos en el directorio de exportación raíz especificado en el campo <span class="hcp1">Ruta de acceso raíz de la salida</span> de la pestaña <span class="hcp2">Salida</span> del cuadro de diálogo Configuración de trabajo. Las imágenes se almacenan en formato <a href="javascript:TextPopup(this)" id="HotSpot44005" class="glossterm">TIFF</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot44005', 'POPUP44005');
+//]]></script><span class="glosstext" id="POPUP44005" style="display: none;"> (Tagged Image File Format, formato de archivo de imágenes con etiquetas): formato de archivo gráfico de mapa de bits que se puede utilizar para imágenes en color, escala de grises y blanco y negro.</span> de una sola página y se ubican en un subdirectorio de lotes con el mismo nombre del lote. Las imágenes se etiquetan como 1.TIF, 2.TIF, 3.TIF... N.TIF, donde "1.TIF" es la primera <a href="javascript:TextPopup(this)" id="HotSpot29687" class="glossterm">imagen</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot29687', 'POPUP29687');
+//]]></script><span class="glosstext" id="POPUP29687" style="display: none;"> El escáner convierte las caras en imágenes. Cada imagen pertenece a un documento con un número de documento único. El software asigna un número secuencial a cada imagen en el documento. Un documento puede contener hasta 999&#160;999&#160;999 imágenes. El software distingue las imágenes procedentes del anverso o el reverso de una página. Esto permite que el software lleve a cabo un procesamiento específico de las caras (p.&#160;ej., eliminación de los reversos en blanco) cuando sea necesario. El software también distingue entre imágenes en color, escala de grises y blanco y negro, y puede realizar un procesamiento diferente entre color/escala de grises y blanco y negro. Ejemplo: El documento 250 contiene dos páginas a doble cara y genera un documento electrónico con el número 250, que contiene cuatro imágenes (1-4).</span> del primer documento del lote y "N.TIF" es la última imagen del último documento del lote.</p>
+<p><span class="hcp2">Ubicación del archivo .CSV</span>: los datos de índice se introducen en un archivo .CSV. &#160;El archivo .CSV puede ubicarse en cualquiera de los directorios de exportación del subdirectorio del lote.</p>
+<ul style="list-style: url(smallred.gif);">
+<li class="p-Bullet">
+<p class="Bullet"><span class="hcp2">Directorio de exportación</span>: si el archivo está ubicado en el directorio de exportación, se denominará &lt;batchName&gt;.CSV, donde &lt;batchName&gt; es el nombre del lote. Este es el valor predeterminado.</p>
+</li>
+<li class="p-Bullet">
+<p class="Bullet"><span class="hcp2">Subdirectorio del lote</span>: si el archivo está ubicado en el subdirectorio del lote, se denominará &lt;name&gt;. CSV; puede introducir el nombre deseado en el campo <span class="hcp1">Nombre de archivo .CSV</span>.</p>
+</li>
+</ul>
+<p><span class="hcp2">Incluir encabezados de columnas de archivo .CSV</span>: la primera línea del archivo .CSV puede contener encabezados de columnas. La opción predeterminada es incluir encabezados de columnas. Si se incluyen encabezados de columnas, estos tendrán el siguiente formato: label1, label2, label3... labelN,file. "Label1" es la etiqueta que se asigna al primer campo de índice de documento, "label2" es la etiqueta que se asigna al segundo campo de índice de documento, y así sucesivamente hasta "labelN", que es la etiqueta que se asignará al último campo de índice de documento definido. El signo "," es el delimitador de campos configurable y "file" es un encabezado de columna constante que siempre se muestra si se está utilizando la opción de incluir encabezados de archivos. Si no se ha definido ningún campo de índice de documento, solo aparecerá el encabezado "file".</p>
+<p><span class="hcp2">Incluir campos de datos entre comillas dobles</span>: los valores de índice del archivo .CSV pueden incluirse entre comillas dobles. Si esta opción está seleccionada (que es la opción predeterminada), todos los valores de índice de documentos se limitarán mediante comillas dobles y se separarán mediante un delimitador de campos. Los nombres de ruta de imágenes y los encabezados de columnas no se delimitan nunca mediante comillas dobles.</p>
+<p><span class="hcp2">. Delimitador de campos del archivo .CSV</span>: todos los campos del archivo .CSV se separan con un delimitador. El delimitador predeterminado es la coma (,). El delimitador debe definirse siempre antes de empezar a procesar un lote. De lo contrario, se producirá un error.</p>
+<p>El resto del archivo .CSV contendrá una línea para cada imagen del lote. Cada línea tendrá la siguiente forma: value1, value2, value3... valueN, pathName. Cada instancia de "value" corresponde a un campo de índice de documentos. Los campos se escriben por orden y corresponden a las etiquetas del encabezado de columna. El signo "," es el delimitador de campos configurable y "pathName" corresponde al nombre completo de la ruta del archivo de imagen al que corresponden los valores de índice.</p>
+<p>Cada línea (incluida la línea de encabezado) del archivo .CSV finaliza con un carácter de línea nueva.</p>
+<p style="font-weight: bold;"><span class="hcp2">Cómo configurar la ruta raíz de salida</span></p>
+<p>Cuando seleccione el botón <span class="hcp2">Configuración</span> asociado a la ruta de acceso raíz de la salida, se mostrará el <a href="Location_-_Filename_Setup_dialog_box.htm">cuadro de diálogo Configuración de ubicación</a>.</p>
+<p>Para crear la <a class="glossterm"><span style="color: #000000;">fórmula de ubicación</span> </a>de la ruta, seleccione un elemento para lista que se muestra. Solo se puede seleccionar un elemento cada vez. Puede agregar o eliminar elementos según lo desee, o bien, eliminar toda la fórmula seleccionando los botones <span class="hcp2">Add Item, Delete Item</span> y <span class="hcp2">Delete Formula</span>. Una vez que obtenga la fórmula que desea, haga clic en <span class="hcp2">OK</span>.</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( TextPopupInit ) != 'function' ) TextPopupInit = new Function();
+	TextPopupInit('a1','POPUP319630250');
+//]]></script>
+</body>
+</html>

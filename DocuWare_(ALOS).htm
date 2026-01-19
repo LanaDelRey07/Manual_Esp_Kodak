@@ -1,0 +1,133 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>DocuWare (ALOS)</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { color:#000000; }
+span.hcp2 { mso-fareast-font-family:Times New Roman;
+mso-bidi-font-family:Calibri;
+mso-bidi-theme-font:minor-latin; }
+b.hcp3 { mso-bidi-font-weight:normal; }
+span.hcp4 { mso-bidi-font-family:Calibri;
+mso-bidi-theme-font:minor-latin; }
+p.hcp5 { margin-left:40px; }
+p.hcp6 { margin-left:40px;
+mso-bidi-font-size:12.0pt; }
+p.hcp7 { mso-bidi-font-size:11.0pt;
+line-height:107%;
+font-family:Arial, sans-serif;
+font-size:10pt; }
+p.hcp8 { font-family:Arial, sans-serif;
+margin-left:0px; }
+span.hcp9 { mso-bidi-font-size:11.0pt;
+line-height:107%; }
+p.hcp10 { mso-bidi-font-size:11.0pt;
+line-height:107%;
+font-family:Arial, sans-serif;
+margin-left:40px; }
+span.hcp11 { mso-bidi-font-size:11.0pt; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+
+<h4>DocuWare (ALOS)</h4>
+<p style="margin-left: 0px; color: #0000ff; font-size: 9pt;">Esta opción no está disponible con Capture Pro Limited Edition.</p>
+<p>Utilice este formato de salida si desea crear lotes para utilizarlos con DocuWare.</p>
+<p>El formato de lote de salida DocuWare genera imágenes <a href="javascript:TextPopup(this)" id="HotSpot27973" class="glossterm">TIFF</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot27973', 'POPUP27973');
+//]]></script><span class="glosstext" id="POPUP27973" style="display: none;"> (Tagged Image File Format, formato de archivo de imágenes con etiquetas): formato de archivo gráfico de mapa de bits que se puede utilizar para imágenes en color, escala de grises y blanco y negro.</span> y un archivo de texto de información de índices ASCII para su uso con el programa de importación de DocuWare. El programa de importación de DocuWare requiere que cree un archivo de plantilla en el que se almacenarán los ajustes del programa. A continuación se describe la salida generada por el software y los requisitos de un archivo de plantilla de importación de DocuWare para importar la salida de lote de DocuWare.</p>
+<p class="hcp1">Cuando se selecciona el formato de salida de lotes DocuWare (ALOS), se mostrará el cuadro de diálogo Configuración de DocuWare (ALOS).</p>
+<p class="hcp1"><span style="font-weight: bold;">Formato de nombre del archivo</span>: seleccione uno de los siguientes formatos.</p>
+<ul style="list-style: url(smallred.gif);">
+<li class="p">
+<p class="hcp1">&lt;&lt;a class="glossterm" href="javascript:kadovTextPopup(this)" id="HotSpot32154"&gt;page number&gt;,&lt;&lt;a class="glossterm" href="javascript:kadovTextPopup(this)" id="HotSpot8671"&gt;document number&gt;: seleccione esta opción si desea</p>
+</li>
+<li class="p">
+<p class="hcp1">&lt;document number&gt;,&lt;page number&gt;:</p>
+</li>
+</ul>
+<h1>Cómo configurar la ruta raíz de salida</h1>
+<p><span class="hcp2">Los SOD de DocuWare generarán un archivo de imagen de salida de varias páginas para cada documento del lote. Todas las imágenes del documento (color, escala de grises y bitonal) se incluirán en el archivo de salida. Marque la casilla <b class="hcp3">All</b> y seleccione el tipo de archivo de salida de la lista desplegable:</span></p>
+<p style="mso-fareast-font-family: 'Times New Roman'; mso-bidi-font-family: Calibri;"><span style="mso-bidi-theme-font: minor-latin;"><img src="image1.png" alt="" style="border: none;" border="0"></span></p>
+<p style="line-height: normal;"><span style="mso-margin-top-alt: auto; mso-margin-bottom-alt: auto; mso-fareast-font-family: 'Times New Roman'; mso-bidi-font-family: Calibri; mso-bidi-theme-font: minor-latin;">Haga clic en el botón <b class="hcp3">Opciones…</b> para obtener más opciones de configuración para el tipo de archivo seleccionado.</span></p>
+<p style="mso-fareast-font-family: 'Times New Roman';"><span class="hcp4">Los archivos de imagen de salida de varias páginas para un lote se ubicarán en un subdirectorio de la ruta raíz de salida con el mismo nombre que el nombre del lote de Capture&#160;Pro. Recibirán el siguiente nombre:</span></p>
+<p style="mso-bidi-font-size: 12.0pt;"><i style="mso-bidi-font-style: normal;"><span class="hcp2">&lt;Nombre de lote Capture Pro &gt;_&lt;Número de secuencia del documento&gt;.&lt;Extensión del archivo (TIF o PDF)&gt;</span></i></p>
+<p>El número de secuencia del documento se completa con ceros hasta alcanzar una longitud de 8&#160;caracteres. Tomando como ejemplo la ruta raíz de salida de la captura de pantalla anterior, si el lote llamado BATCH011 contiene 3&#160;documentos y la configuración establecida en Job&#160;Setup es PDF de salida, los archivos de imagen de salida se ubicarán en el siguiente subdirectorio:</p>
+<p class="hcp5"><span class="hcp4">C:\DW Import Folder\Batch011</span></p>
+<p><span class="hcp4">Y recibirán los siguientes nombres:</span></p>
+<p class="hcp5"><span class="hcp4">Batch011_00000001.PDF</span></p>
+<p class="hcp5"><span class="hcp4">Batch011_00000002.PDF</span></p>
+<p class="hcp5"><span class="hcp4">Batch011_00000003.PDF</span></p>
+<h1 style="mso-bidi-font-weight: normal; font-weight: normal;"><b>Archivos de índice XML de DWControl</b></h1>
+<p class="MsoNormal" style="mso-margin-top-alt: auto; mso-margin-bottom-alt: auto; line-height: normal;"><span class="hcp2">Para cada documento en un lote, los SOD de DocuWare generarán un archivo de índice XML de salida en el formato DWControl, en el mismo subdirectorio y con el mismo nombre que los archivos de imagen de salida. La extensión del archivo será <b class="hcp3">dwcontrol</b>. Tomando el ejemplo antes descrito para los archivos de imagen de salida, los siguientes archivos DWControl también serían archivos de salida en el siguiente directorio cuando se procese el lote BATCH011 en Capture Pro:</span></p>
+<p class="hcp5"><span class="hcp4">C:\DW Import Folder\Batch011</span></p>
+<p><span class="hcp4">Y recibirán los siguientes nombres:</span></p>
+<p class="hcp5"><span class="hcp4">Batch011_00000001.dwcontrol</span></p>
+<p class="hcp5"><span class="hcp4">Batch011_00000002.dwcontrol</span></p>
+<p class="hcp5"><span class="hcp4">Batch011_00000003.dwcontrol</span></p>
+<p><span class="hcp4">El siguiente es un ejemplo de un archivo de índice de salida XML en DWControl del software Capture&#160;Pro:</span></p>
+<p class="hcp6"><span style="font-size: 8.0pt; mso-fareast-font-family: 'Times New Roman'; mso-bidi-font-family: Calibri; mso-bidi-theme-font: minor-latin;">&lt;</span><span class="hcp2">ControlStatements xmlns="http://dev.docuware.com/Jobs/Control" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"&gt;</span></p>
+<p class="hcp6"><span class="hcp2">&lt;Document&gt;</span></p>
+<p class="hcp6"><span class="hcp2">&lt;InsertFile path='C:\DW Import Folder\Batch011\Batch011_00000001.pdf'/&gt;</span></p>
+<p class="hcp6"><span class="hcp2">&lt;/Document&gt;</span></p>
+<p class="hcp6"><span class="hcp2">&lt;Page&gt;</span></p>
+<p class="hcp6"><span class="hcp2">&lt;Field dbName="Barcode" type="Keyword" value="11111"/&gt;</span></p>
+<p class="hcp6"><span class="hcp2">&lt;Field dbName="Barcode" type="Keyword" value="22222"/&gt;</span></p>
+<p class="hcp6"><span class="hcp2">&lt;Field dbName="Barcode" type="Keyword" value="33333"/&gt;</span></p>
+<p class="hcp6"><span class="hcp2">&lt;Field dbName="Barcode" type="Keyword" value="44444"/&gt;</span></p>
+<p class="hcp6"><span class="hcp2">&lt;Field dbName="Barcode" type="Keyword" value=""/&gt;</span></p>
+<p class="hcp6"><span class="hcp2">&lt;Field dbName="Barcode" type="Keyword" value=""/&gt;</span></p>
+<p class="hcp6"><span class="hcp2">&lt;Field dbName="Barcode" type="Keyword" value=""/&gt;</span></p>
+<p class="hcp6"><span class="hcp2">&lt;Field dbName="Barcode" type="Keyword" value=""/&gt;</span></p>
+<p class="hcp6"><span class="hcp2">&lt;Field dbName="Barcode" type="Keyword" value=""/&gt;</span></p>
+<p class="hcp6"><span class="hcp2">&lt;Field dbName="Barcode" type="Keyword" value=""/&gt;</span></p>
+<p class="hcp6"><span class="hcp2">&lt;Field dbName="Vendor_ID" type="Text" value="1234567"/&gt;</span></p>
+<p class="hcp6"><span class="hcp2">&lt;Field dbName="Invoice_Number" type="Text" value="23456789"/&gt;</span></p>
+<p class="hcp6"><span class="hcp2">&lt;Field dbName="Invoice_Date" type="Date" value="12-12-2008"/&gt;</span></p>
+<p class="hcp6"><span class="hcp2">&lt;Field dbName="Amount" type="Decimal" value="134.67"/&gt;</span></p>
+<p class="hcp6"><span class="hcp2">&lt;/Page&gt;</span></p>
+<p class="hcp6"><span class="hcp2">&lt;/ControlStatements&gt;</span></p>
+<h1 style="font-weight: bold;">&#160;<b class="hcp3"><span style="mso-bidi-font-size: 11.0pt; line-height: 107%; font-weight: bold;">Asignación de campos entre Capture&#160;Pro y DocuWare</span></b></h1>
+<p class="hcp7">Para que Capture&#160;Pro genere los datos de índice de salida y el valor de campo de índice asociado en el campo de base de datos correcto del sistema DocuWare, los nombres de los campos de índice de documento de Capture&#160;Pro <u>deben tener</u> la siguiente estructura:</p>
+<p style="mso-bidi-font-size: 11.0pt; line-height: 107%; font-family: Arial, sans-serif; mso-bidi-font-weight: normal; margin-left: 0px;"><b>&lt;dbName&gt;-&lt;type&gt;-&lt;optional sequence number&gt;</b></p>
+<p style="mso-bidi-font-size: 11.0pt; line-height: 107%; font-family: Arial, sans-serif; font-style: italic; margin-left: 0px;">Teniendo en cuenta lo siguiente:</p>
+<p class="hcp8"><b class="hcp3"><span class="hcp9">dbName</span></b> <span class="hcp9">es el nombre del campo de índice de DocuWare</span>.</p>
+<p class="hcp8"><b class="hcp3"><span class="hcp9">type</span></b> es el tipo de datos del campo de índice de DocuWare.</p>
+<p style="font-family: Arial, sans-serif;"><b class="hcp3">optional sequence number</b> es un valor a partir de 1, de modo que se pueda crear un campo de índice de Capture Pro único para los tipos de campo <u>Palabra clave</u> que pueden tener más de un valor en la base de datos DocuWare.</p>
+<p class="hcp7">Usando el archivo XML de DWControl que se muestra como ejemplo más arriba, estos serían los nombres de los campos de índice del documento de Capture&#160;Pro definido en la configuración Job&#160;Setup para salida en DocuWare:</p>
+<p class="hcp10">Barcode-Keyword-1</p>
+<p class="hcp10">Barcode-Keyword-2</p>
+<p class="hcp10">Barcode-Keyword-3</p>
+<p class="hcp10">Barcode-Keyword-4</p>
+<p class="hcp10">Barcode-Keyword-5</p>
+<p class="hcp10">Barcode-Keyword-6</p>
+<p class="hcp10">Barcode-Keyword-7</p>
+<p class="hcp10">Barcode-Keyword-8</p>
+<p class="hcp10">Barcode-Keyword-9</p>
+<p class="hcp10">Barcode-Keyword-10</p>
+<p class="hcp10">Vendor_ID-Text</p>
+<p class="hcp10">Invoice_Number-Text</p>
+<p class="hcp10">Invoice_Date-Date</p>
+<p class="hcp10">Amount-Decimal</p>
+<p class="NOTE"><b>Notas:</b></p>
+<ul style="list-style: disc;">
+<li>
+<p class="NoteNum"><span class="hcp11">Los nombres de los campos en la base de datos en DocuWare (es decir, dbName) no pueden contener rayas ni guiones (es decir, “-”) debido a que SOD de DocuWare utiliza la raya para identificar <b class="hcp3">dbName</b> y <b class="hcp3">type</b> que se agregarán al archivo de índice XML DWControl para cada valor de campo de índice de documento Capture&#160;Pro.</span></p>
+</li>
+<li>
+<p class="NoteNum" style="line-height: 107%;"><span class="hcp11">Si no se captura ningún valor para el campo de índice de documento de Capture&#160;Pro, la entrada XML para ese campo de índice tendrá un valor nulo o <b class="hcp3">“”</b>.</span></p>
+</li>
+</ul>
+<p>&#160;</p>
+<p class="MsoNormal">&#160;</p>
+<p class="MsoNormal">&#160;</p>
+</body>
+</html>

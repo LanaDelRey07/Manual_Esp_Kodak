@@ -1,0 +1,133 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Formatos de número</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-weight:bold; }
+p.hcp2 { font-weight:bold; }
+span.hcp3 { font-style:italic; }
+img.hcp4 { border:none; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4><span class="rvts8">Formatos de número de salida (transformación)</span></h4>
+<p>#&lt;anchura, anchurafraccionaria&gt;</p>
+<p>#&lt;anchura, anchurafraccionaria, relleno&gt;</p>
+<p>#&lt;formatostexto, anchura, anchurafraccionaria&gt;</p>
+<p>#&lt;formatostexto, anchura, anchurafraccionaria, relleno&gt;</p>
+<p>0anchura</p>
+<p># puede ser uno de los caracteres siguientes para definir el tipo de número deseado.</p>
+<p>n: número genérico</p>
+<p>N: número genérico con signo</p>
+<p>p: número de porcentaje</p>
+<p>P: número de porcentaje con signo</p>
+<p>c: número de moneda</p>
+<p>C: número de moneda con signo</p>
+<p>El rango de valores o la precisión del número quedan limitados en función del sistema operativo. El rango de números válido es de 1,7E ±308 (15 dígitos).</p>
+<p><span class="hcp1">#&lt;anchura, anchurafraccionaria&gt;</span>: se usa para dar formato a un número que tiene, como máximo, el número de caracteres indicado por "anchura" y el número decimal de caracteres indicado por "anchurafraccionaria".</p>
+<p><span class="hcp1">anchura</span> define el número total de dígitos que se incluirá en la cadena de salida.</p>
+<p>Si "anchura" es un número positivo, el texto de salida se alineará a la derecha con caracteres de relleno (en su caso) a la izquierda.</p>
+<p>Si, por el contrario, "anchura" es un número negativo, el texto de salida se alineará a la izquierda con caracteres de relleno (en su caso) a la derecha.</p>
+<p>"anchurafraccionaria" define el número de dígitos que se mostrarán a la derecha del separador decimal.</p>
+<p>El número 0 se usa para que no se muestre ningún separador decimal.</p>
+<p>El carácter * se usa para mostrar un valor predeterminado de 6 dígitos a la derecha del separador decimal.</p>
+<p class="hcp2">Ejemplos</p>
+<p class="hcp2">n&lt;20,2&gt;</p>
+<p><span class="hcp3">Descripción</span>: un número genérico con una anchura máxima de 20 caracteres y 2 dígitos después del separador decimal. La cadena se alineará a la derecha.</p>
+<p class="hcp2">Ejemplos</p>
+<p>&#160;“324.5” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “ 324.50”</p>
+<p>“abcd” <span class="hcp1"><img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"></span> “ 0,00”</p>
+<p class="hcp2">p&lt;-20, 2&gt;</p>
+<p><span class="hcp3">Descripción</span>: un número expresado en forma de porcentaje con una anchura total de 20 caracteres y 2 dígitos después del separador decimal. La cadena se alineará a la izquierda.</p>
+<p class="hcp2">Ejemplos</p>
+<p>&#160;“0,12abc” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4">“12,00% “</p>
+<p>“-43” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4">”-4300.00% “</p>
+<p class="hcp2">c&lt;20, 0&gt;</p>
+<p><span class="hcp3">Descripción</span>: un número expresado en forma de moneda con una anchura total de 20 caracteres y sin separador decimal. La cadena se alineará a la derecha.</p>
+<p class="hcp2">Ejemplos</p>
+<p>&#160;“12345.6” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “ 12,346”</p>
+<p>“-12345.6” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “ –12,346”</p>
+<p class="hcp2">C&lt;20, 2&gt;</p>
+<p><span class="hcp3">Descripción</span>: un número expresado en forma de moneda con signo y con una anchura total de 20 caracteres y 2 dígitos después del separador decimal. La cadena se alineará a la derecha.</p>
+<p class="hcp2">Ejemplos</p>
+<p>&#160;“12345.6” <span class="hcp1"><img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"></span> “ +12,345.60”</p>
+<p>“-12345.6” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “ –12,345.60”</p>
+<p>“abc” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “ +0,00”</p>
+<p>“-0.001” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “ –0.00”</p>
+<p>“-0.00” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “ +0.00”</p>
+<p><span class="hcp1">#&lt;anchura, anchurafraccionaria, relleno&gt;</span>: se usa para dar formato a un número al que se le aplicará el carácter de relleno, en virtud de la anchura especificada y con el número de caracteres indicado por anchurafraccionaria tras el decimal.</p>
+<p><span class="hcp1">relleno</span> define el carácter que rellenará el espacio si el texto con formato es menor que la anchura definida.</p>
+<p class="hcp2">Ejemplo</p>
+<p class="hcp2">P&lt;20, 3, ‘#’&gt;</p>
+<p><span class="hcp3">Descripción</span>: un número expresado en forma de porcentaje con signo con una anchura total de 20 caracteres, 3 dígitos después del separador decimal y con el relleno del carácter ‘#’.</p>
+<p class="hcp2">Ejemplos</p>
+<p>&#160;“0,12abc” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “############+12,0000%”</p>
+<p>“-43” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “##########-4300.000%”</p>
+<p><span class="hcp1">#&lt;formatostexto, anchura, anchurafraccionaria&gt;</span>: se usa para dar formato a un número extraído de una cadena mediante la aplicación de formatostexto.</p>
+<p>formatostexto especifica el modo de extracción del número de la cadena de índice original. Consulte <a href="Text_formats.htm">Formatos de texto de salida.</a></p>
+<p class="hcp2">Ejemplo</p>
+<p class="hcp2">N&lt;[2], 20, 3&gt;</p>
+<p><span class="hcp3">Descripción</span>: un número con signo y con una anchura total de 20 caracteres y 3 dígitos después del separador decimal. La extracción del número se efectuará comenzando en el segundo carácter de la cadena original.</p>
+<p class="hcp2">Ejemplos</p>
+<p>“A12345,6” <span class="hcp1"><img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"></span> ” +12345,600”</p>
+<p>“-12345.6” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “ +12345.600”</p>
+<p>“TT9000” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “ +0,000”</p>
+<p>“—9999” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “ –9999.000”</p>
+<p class="hcp2">N&lt;[2, ‘^’], 20, 3&gt;</p>
+<p><span class="hcp3">Descripción</span>: un número con signo y con un total de 20 caracteres y 3 dígitos después del separador decimal. La extracción del número se efectuará comenzando en el segundo elemento de la cadena, con los elementos separados mediante el carácter ‘^’.</p>
+<p class="hcp2">Ejemplo</p>
+<p>“12345.6^45678.9” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “ +45678.900”</p>
+<p><span class="hcp1">#&lt;formatostexto, anchura, anchurafraccionaria, relleno&gt;</span>: se usa para dar formato a un número extraído de una cadena mediante la aplicación de formatostexto y rellenada con el carácter especificado.</p>
+<p>Este formato es una extensión del formato #&lt;formatostexto, anchura, anchurafraccionaria&gt;, con la diferencia de que la cadena de salida se rellenará con el carácter especificado.</p>
+<p><span class="hcp1">0anchura</span>: se usa para aplicar un relleno cero a un número hasta la anchura mínima especificada.</p>
+<p class="hcp2">Ejemplos</p>
+<p>&#160;010</p>
+<p><span class="hcp3">Descripción</span>: un número con relleno cero y con una anchura total de 10 caracteres.</p>
+<p class="hcp2">Ejemplos</p>
+<p>“123” <span class="hcp1"><img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"></span> “0000000123”</p>
+<p>“0” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “0000000000”</p>
+<p class="hcp2">03</p>
+<p><span class="hcp3">Descripción</span>: un número con relleno cero y con una anchura total de 3 caracteres.</p>
+<p class="hcp2">Ejemplo</p>
+<p>“1” <span class="hcp1"><img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"></span> “001”</p>
+<p>“1234” Ejemplo</p>
+<p class="hcp2">N&lt;[2], 20, 3&gt;</p>
+<p><span class="hcp3">Descripción</span>: un número con signo y con una anchura total de 20 caracteres y 3 dígitos después del separador decimal. La extracción del número se efectuará comenzando en el segundo carácter de la cadena original.</p>
+<p class="hcp2">Ejemplos</p>
+<p>“A12345,6” <span class="hcp1"><img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"></span> ” +12345,600”</p>
+<p>“-12345.6” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “ +12345.600”</p>
+<p>“TT9000” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “ +0,000”</p>
+<p>“—9999” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “ –9999.000”</p>
+<p class="hcp2">N&lt;[2, ‘^’], 20, 3&gt;</p>
+<p><span class="hcp3">Descripción</span>: un número con signo y con un total de 20 caracteres y 3 dígitos después del separador decimal. La extracción del número se efectuará comenzando en el segundo elemento de la cadena, con los elementos separados mediante el carácter ‘^’.</p>
+<p class="hcp2">Ejemplo</p>
+<p>“12345.6^45678.9” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “ +45678.900”</p>
+<p><span class="hcp1">#&lt;formatostexto, anchura, anchurafraccionaria, relleno&gt;</span>: se usa para dar formato a un número extraído de una cadena mediante la aplicación de formatostexto y rellenada con el carácter especificado.</p>
+<p>Este formato es una extensión del formato #&lt;formatostexto, anchura, anchurafraccionaria&gt;, con la diferencia de que la cadena de salida se rellenará con el carácter especificado.</p>
+<p><span class="hcp1">0anchura</span>: se usa para aplicar un relleno cero a un número hasta la anchura mínima especificada.</p>
+<p class="hcp2">Ejemplos</p>
+<p>&#160;<span class="hcp1">010</span></p>
+<p><span class="hcp3">Descripción</span>: un número con relleno cero y con una anchura total de 10 caracteres.</p>
+<p class="hcp2">Ejemplos</p>
+<p>“123” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “0000000123”</p>
+<p>“0” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “0000000000”</p>
+<p class="hcp2">03</p>
+<p><span class="hcp3">Descripción</span>: un número con relleno cero y con una anchura total de 3 caracteres.</p>
+<p class="hcp2">Ejemplo</p>
+<p>“1” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “001”</p>
+<p>“1234” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “1234”</p>
+<p class="Seealso"><img src="horiz_shadow_blue_sm.jpg" alt="" width="235" height="8" border="0" class="hcp4"></p>
+<p class="Seealso" style="margin-top: 0pt;">Consulte también:</p>
+<p class="Seealso" style="margin-top: 0pt; font-style: normal; font-weight: normal;"><a href="Output_formats.htm"><span style="font-style: normal; font-weight: normal;">Formatos de salida</span></a></p>
+<p>&#160;</p>
+<p>&#160;</p>
+</body>
+</html>

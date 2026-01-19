@@ -1,0 +1,103 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Configuración de importación automática</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+ol.hcp1 { list-style:decimal; }
+span.hcp2 { font-weight:bold; }
+ul.hcp3 { list-style:url(smallred.gif); }
+p.hcp4 { margin-left:36px; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>Configuración de importación automática</h4>
+<ol class="hcp1">
+<li class="p">
+<p>Seleccione <span class="hcp2">Configuración de importación automática</span> en el menú Captura. Aparecerá el <a href="Auto_Import_Setup_dialog_box.htm">cuadro de diálogo Configuración de importación automática</a>. La configuración realizada en este cuadro de diálogo se aplica a los lotes de importación automática creados en la ubicación de importación automática especificada (carpeta de inspección).</p>
+</li>
+<li class="p">
+<p>Seleccione <span class="hcp2">Empezar importación automática al iniciar la aplicación</span> para que al iniciar el software se vean automáticamente las "carpetas de inspección" de importación automática.</p>
+</li>
+<li class="p">
+<p>Especifique un nombre para esta configuración de importación automática. El nombre es únicamente una referencia descriptiva y no hace referencia a ningún nombre de carpeta u otro tipo de referencia específica.</p>
+</li>
+<li class="p">
+<p>Seleccione una ubicación para la “carpeta de inspección” de importación automática asociada a la configuración de importación automática. La importación automática supervisará la creación de nuevas carpetas de lotes de importación automática dentro de la carpeta de inspección y procesará el lote de importación automática después de que haya transcurrido el intervalo de tiempo de espera.</p>
+</li>
+</ol>
+<p style="margin-left: 48px;">Existen diversas condiciones que se aplican a la carpeta de inspección.</p>
+<ul class="hcp3">
+<li class="p">
+<p class="hcp4">La carpeta de inspección debe contar con acceso de lectura/escritura para cualquier usuario del software.</p>
+</li>
+<li class="p">
+<p class="hcp4">La carpeta de inspección debe poder editarse desde cualquier origen de imagen que desee. Si se va a acceder a ella desde una red, el administrador local debe confirmar que se ha configurado la opción de recursos de red compartidos para permitir el acceso de escritura de todos los usuarios, scanners de red y otros dispositivos de copia de archivos a la carpeta de inspección.</p>
+</li>
+<li class="p">
+<p class="hcp4">El software no intentará configurar ningún recurso compartido de archivos o establecer privilegios de acceso de usuario en la carpeta de inspección. El uso compartido de archivos y la configuración es responsabilidad del administrador local.</p>
+</li>
+<li class="p">
+<p class="hcp4">La carpeta de inspección debe encontrarse en una unidad local o asignada.</p>
+</li>
+</ul>
+<ol start="5" class="hcp1">
+<li class="p">
+<p>Seleccione un intervalo de tiempo de espera de importación automática. Este intervalo debe basarse en el retardo máximo esperado de cualquier origen que envíe archivos a la carpeta de inspección. El intervalo puede variar bastante según la operación. Por ejemplo:</p>
+</li>
+</ol>
+<ul class="hcp3">
+<li class="p">
+<p class="hcp4"><span class="hcp2">Scanner de red</span>: un usuario ha configurado Scan Station 500 para enviar imágenes directamente a la carpeta de inspección a través de la red. La operación consiste en escanear un montón de papeles, retirarlo del scanner, recoger el siguiente montón y escanearlo. Es necesario un retardo de 60 segundos para realizar la transición. La carpeta de inspección se ha configurado con un retardo de 120 segundos para permitir al usuario recoger el siguiente montón sin necesidad de tiempo de espera y sin que tenga que cerrarse el lote de importación automática.</p>
+</li>
+<li class="p">
+<p class="hcp4"><span class="hcp2">Copiar imágenes de la carpeta de red</span>: un usuario tiene un conjunto de archivos que se ha capturado con otro escáner (u otro origen de entrada). Para transferirlos a la estación de trabajo que está ejecutando el software y después importarlos de manera automática, es necesario realizar una “copia”. La red local proporciona imágenes en intervalos de un segundo. El intervalo de tiempo de espera se establece en 10 segundos.</p>
+</li>
+</ul>
+<ol start="6" class="hcp1">
+<li class="p">
+<p>Seleccione o cree una configuración de trabajo para asociarla a esta carpeta de inspección.</p>
+</li>
+<li class="p">
+<p>Seleccione o cree una configuración de página para asociarla a esta carpeta de inspección.</p>
+</li>
+<li class="p">
+<p>Seleccione <span class="hcp2">Guardar una copia de seguridad en</span> y especifique una ubicación de copia de seguridad si desea guardar el contenido del lote de importación automática cuando finalice la importación automática.</p>
+</li>
+</ol>
+<ul class="hcp3">
+<li class="p">
+<p class="hcp4">El archivo copiará todo el contenido de un lote de importación automática a la ubicación de archivos especificada incluidos los archivos sin procesar (como hojas de cálculo y documentos de procesamiento de texto) en su formato original junto con los archivos de imagen originales.</p>
+</li>
+<li class="p">
+<p class="hcp4">Puede usarse una única ubicación de archivos para varias carpetas de inspección.</p>
+</li>
+<li class="p">
+<p class="hcp4">No es necesario crear una única carpeta de archivos para cada configuración de importación automática.</p>
+</li>
+<li class="p">
+<p class="hcp4">La ubicación del archivo debe ser una unidad local o asignada.</p>
+</li>
+</ul>
+<ol start="9" class="hcp1">
+<li class="p">
+<p>Seleccione <span class="hcp2">Opciones de separación</span> para seleccionar opciones de separación de documentos y lotes para la carpeta de importación automática y cualquier subcarpeta que pueda contener. También puede crear un nuevo documento para cada archivo. Esta opción es útil si cada archivo contiene un documento de varias páginas.</p>
+</li>
+<li class="p">
+<p>Especifique el número de errores permitido antes de interrumpir el procesamiento de importación automática. Se producen errores cuando no puede leerse adecuadamente los archivos de imagen. Estos errores no se aplican a los errores de indexación o a otra cosa que no sea la capacidad de apertura y lectura del contenido de un archivo de imagen compatible. Si se ha excedido el valor en <span class="hcp2">Número máximo de errores permitidos</span>, se detendrá el procesamiento y aparecerá un cuadro de diálogo que permitirá al usuario recuperar la imagen dañada, ignorarla o anular la importación automática.</p>
+</li>
+<li class="p">
+<p>Especifique una ubicación en la que copiar los archivos que no puedan leerse. En el proceso de importación automática, si no puede abrirse un archivo compatible, se sustituirá la imagen "marcador" y la imagen errónea se copiará en la memoria caché de errores.</p>
+</li>
+</ol>
+<p style="color: #0000ff; margin-left: 60px;">La ubicación de la memoria caché de errores debe ser una unidad local o asignada.</p>
+<p>&#160;</p>
+</body>
+</html>

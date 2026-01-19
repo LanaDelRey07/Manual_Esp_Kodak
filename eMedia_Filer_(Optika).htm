@@ -1,0 +1,60 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>eMedia Filer (Optika)</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-weight:bold; }
+p.hcp2 { text-align:right;
+margin-left:0px; }
+span.hcp3 { font-weight:normal; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+
+<h4>eMedia Filer (Optika)</h4>
+<p style="margin-left: 0px; color: #0000ff; font-size: 9pt;">Esta opción no está disponible con Capture Pro Limited Edition.</p>
+<p>Utilice este formato de salida si desea crear lotes para utilizarlos con eMedia Filer.</p>
+<p>El formato de salida de <a href="javascript:TextPopup(this)" id="HotSpot2797" class="glossterm">lote</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot2797', 'POPUP2797');
+//]]></script><span class="glosstext" id="POPUP2797" style="display: none;"> Conjunto de documentos o imágenes que se indexan de forma exclusiva. Una configuración de trabajo puede contener varios lotes, con hasta 999&#160;999&#160;999 documentos cada uno. El procesamiento de un lote implica su conversión a un formato de salida específico (p.&#160;ej., TIFF de una sola página, PDF o LaserFiche) y su envío a una carpeta o subdirectorio de destino de lotes. Los lotes se pueden procesar juntos o por separado.</span> eMedia Filer genera imágenes <a href="javascript:TextPopup(this)" id="HotSpot21654" class="glossterm">TIFF</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot21654', 'POPUP21654');
+//]]></script><span class="glosstext" id="POPUP21654" style="display: none;"> (Tagged Image File Format, formato de archivo de imágenes con etiquetas): formato de archivo gráfico de mapa de bits que se puede utilizar para imágenes en color, escala de grises y blanco y negro.</span> de una sola página y un archivo de entrada ASCII que se puede importar a eMedia Filer de Optika. Durante el procesamiento de un lote, se crea un directorio con el mismo nombre que el lote en la ruta de salida de la pestaña <span class="hcp1">Salida</span> del cuadro de diálogo <a href="Job_Setup_dialog_box.htm">Configuración de trabajo</a>. El archivo de entrada también se crea y ubica en la ruta de salida. Los directorios de cada documento del lote se crean y ubican en el directorio de lotes. Estos directorios se nombran según el número de documento. Las imágenes TIFF se ubican en los directorios de documento y se numeran secuencialmente en los documentos empezando por 0. Todos los nombres de directorios de documentos e <a href="javascript:TextPopup(this)" id="HotSpot7694" class="glossterm">imagen</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot7694', 'POPUP7694');
+//]]></script><span class="glosstext" id="POPUP7694" style="display: none;"> El escáner convierte las caras en imágenes. Cada imagen pertenece a un documento con un número de documento único. El software asigna un número secuencial a cada imagen en el documento. Un documento puede contener hasta 999&#160;999&#160;999 imágenes. El software distingue las imágenes procedentes del anverso o el reverso de una página. Esto permite que el software lleve a cabo un procesamiento específico de las caras (p.&#160;ej., eliminación de los reversos en blanco) cuando sea necesario. El software también distingue entre imágenes en color, escala de grises y blanco y negro, y puede realizar un procesamiento diferente entre color/escala de grises y blanco y negro. Ejemplo: El documento 250 contiene dos páginas a doble cara y genera un documento electrónico con el número 250, que contiene cuatro imágenes (1-4).</span> admiten de cero a ocho caracteres como máximo.</p>
+<p>Por ejemplo, BATCH003 tiene 2 documentos y una ruta de salida definida como "c:\batches". El documento 1 tiene dos imágenes y el documento 2 tiene tres. En el momento del procesamiento, se creará el directorio "Batch003", que se ubicará en "c:\batches". En "Batch003", se crearán dos directorios: "00000001" y "00000002". Las imágenes "00000000.tif" y "00000001.tif" se ubicarán en el directorio "00000001", mientras que las imágenes "00000002.tif", "00000003.tif" y "00000004.tif" se ubicarán en "00000002". &#160;De este modo, BATCH003, que cuenta con 2 documentos (1 y 2), producirá la siguiente estructura de archivos y directorios durante el procesamiento:</p>
+<table cellspacing="0" width="37.681%">
+<col style="width: 100%;">
+<tr style="vertical-align: top;">
+<td style="border: Solid 1px #000000; width: 100%; padding-right: 10px; padding-left: 10px;">
+<p class="hcp2">c:\batches\Batch003\00000001\00000000.tif</p>
+<p class="hcp2">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;...\00000001.tif</p>
+<p class="hcp2">...\00000002\00000002.tif</p>
+<p class="hcp2">&#160;...\00000003.tif</p>
+<p class="hcp2">&#160;...\00000004.tif</p>
+</td>
+</tr>
+</table>
+<p class="hcp2">&#160;</p>
+<p><span class="hcp1">Nombre de archivo de entrada</span><span class="hcp1">:</span> el archivo de entrada se crea durante el procesamiento y contiene el nombre ruta de todas las imágenes del lote, así como cualquier información de índice a nivel de documento. Cada línea del archivo de entrada representa una imagen TIFF. El primer campo de cada línea es un nombre de ruta completa de la imagen TIFF y siempre va seguido del carácter '|'. El resto de la línea se utiliza para registrar los valores de cualquier campo de índice que se haya definido para el documento del que forma parte esa imagen en particular. Un delimitador de campos definido por el usuario separar los campos de índice.</p>
+<p>El archivo de entrada del ejemplo anterior se ubica en "c:\batches". Partiendo de que cada documento tiene dos campos de índice (nombre, inicial y número) y de que el delimitador de campos se ha definido como '~', el archivo de entrada tendría el siguiente contenido:</p>
+<p>c:\batches\Batch003\00000001\00000000.tif|Jack~A~123</p>
+<p>c:\batches\Batch003\00000001\00000001.tif|Jill~B~222</p>
+<p>c:\batches\Batch003\00000002\00000002.tif|Bill~G~334</p>
+<p>c:\batches\Batch003\00000002\00000003.tif|Mike~Z~456</p>
+<p>c:\batches\Batch003\00000002\00000004.tif|John~I~890</p>
+<p><span class="hcp1">Nombre de lote</span> o <span class="hcp1">Definido por el usuario</span>: seleccione el <span class="hcp1">Nombre de lote</span> actual o <span class="hcp1">Definido por el usuario</span> para introducir el nombre que desee. La opción predeterminada es nombrar el archivo de entrada en función del lote. Si el usuario define el nombre del archivo de entrada, este puede contener cualquier carácter, pero debe incluir un asterisco (*) o al menos un signo de interrogación (?) y tener un máximo de 8 caracteres de longitud. Los caracteres "*" y "?" se usan como caracteres comodín y se sustituyen por dígitos cuando se crea el archivo en sí. Cuando se utilizan caracteres diferentes de "*" o "?" en el nombre, DEBEN PRECEDER A TODOS LOS COMODINES. Los dígitos que sustituyen a los comodines aumentan en los lotes, por lo que los diferentes archivos de entrada reciben nombres únicos. &#160;</p>
+<p>Si se utiliza un asterisco (*) como comodín, solo se admitirá uno y el nombre del archivo de entrada se compondrá de caracteres constantes, además de los dígitos necesarios para que el nombre alcance los 8 caracteres. Si se utilizan uno o más signos de interrogación (?), el nombre del archivo de entrada se compondrá de caracteres constantes, además de tantos dígitos como signos "?" haya. Si utiliza más de un signo "?", se deben ubicar juntos.</p>
+<p style="font-weight: bold;">Extensión del archivo de entrada: <span class="hcp3">la extensión del archivo de entrada debe contener de 1 a 3 caracteres. La extensión predeterminada es "IDX". Es posible utilizar cualquier extensión, pero si utiliza la extensión "DAT" cuando se selecciona</span> Nombre del lote <span class="hcp3">como</span> nombre de archivo de entrada<span class="hcp3">, el nombre de archivo predeterminado y la extensión del archivo de índice de lote (archivo que crea el software para cada lote) pueden entrar en conflicto y deberán cambiarse. Para ello, acceda a la pestaña</span> Lote <span class="hcp3">de la pestaña</span> Indexación <span class="hcp3">del cuadro de diálogo</span> Configuración de trabajo <span class="hcp3">y cambie la extensión.</span></p>
+<p><span class="hcp1">Delimitador de archivo de entrada</span>: se debe definir el delimitador y solo puede ser un único carácter. El delimitador predeterminado es '|'. Si cualquier campo de índice queda en blanco, se imprimirán dos delimitadores juntos. El campo de índice final no va seguido de un delimitador. Cada línea finaliza con un carácter de retorno de carro o nueva línea.</p>
+<p>Haga clic aquí para obtener <a href="User_defined_input_file_name_examples.htm">Ejemplos de nombres de archivo de entrada definidos por el usuario</a>.</p>
+<p>Si el valor del contador del nombre de archivo de entrada supera el máximo que pueden expresar los dígitos del contador, el usuario tendrá la opción de detener el procesamiento o continuar con él (lo que posiblemente conlleve sobrescribir un archivo de entrada existente cuando el contador se restablezca a 1).</p>
+</body>
+</html>

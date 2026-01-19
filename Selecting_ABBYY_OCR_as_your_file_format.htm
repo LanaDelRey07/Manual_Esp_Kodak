@@ -1,0 +1,74 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Selección de ABBYY OCR como formato de archivo</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+ol.hcp1 { list-style:decimal; }
+li.hcp2 { font-size:10pt; }
+span.hcp3 { font-weight:bold; }
+span.hcp4 { margin-left:48px; }
+span.hcp5 { margin-left:48px;
+font-style:italic; }
+li.hcp6 { font-size:10pt;
+list-style:url(smallred.gif); }
+p.hcp7 { margin-left:24px;
+margin-bottom:6pt; }
+p.hcp8 { margin-left:36px; }
+p.hcp9 { margin-bottom:6pt; }
+-->
+</style>
+</head>
+<body page-style="x-size: Letter;">
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h1>Selección de ABBYY OCR como formato de archivo</h1>
+<p>Si tiene acceso a un Servidor de reconocimiento ABBYY en funcionamiento, este formato de archivo utilizará el Servidor de reconocimiento ABBYY para procesar los documentos del lote y emplear la tecnología OCR en ellos.&#160;Este formato no es un formato de archivo nuevo. Es una interfaz del Servidor de reconocimiento ABBYY que permite a Capture Pro Software enviar documentos a ABBYY para el procesamiento OCR. Tras el procesamiento OCR, los documentos se devuelven a Capture Pro.</p>
+<p><img src="ABBYY%20diagram.bmp" alt="" style="border: none;" width="489" height="324" border="0"></p>
+<p>Todo flujo de trabajo ABBYY definido por el usuario especificará una carpeta de entrada para los documentos que se van a procesar y una carpeta de salida para los documentos que ya se han procesado. Capture Pro Software creará vales XML ABBYY que definirán los documentos que se van a procesar por el flujo de trabajo ABBYY. Para que los lotes de distintas estaciones de trabajo se ejecuten de forma independiente en Capture Pro Software, cada estación de trabajo creará subcarpetas independientes en la carpeta de entrada adecuada.</p>
+<ol class="hcp1">
+<li class="hcp2">
+<p>Asegúrese de que las carpetas de entrada y salida ABBYY para cada flujo de trabajo definido están compartidas y accesibles para Capture Pro Software.</p>
+</li>
+<li class="hcp2">
+<p>Establezca las credenciales que Capture Pro Software utilizará para acceder a las carpetas de entrada y salida compartidas en el Servidor de reconocimiento ABBYY. Consulte: <a href="Credentials_Setup_dialog_box.htm">Cuadro de diálogo Configuración de credenciales</a></p>
+</li>
+<li class="hcp2">
+<p>Haga clic en <span class="hcp3">Opciones</span> para configurar los ajustes de salida de ABBYY. Se mostrará el cuadro de diálogo Configuración de ABBYY OCR. <span class="hcp4">Los campos</span> <span class="hcp5">Carpeta de entrada al servidor</span> <span class="hcp4">y</span> <span class="hcp5">Carpeta de salida del servidor</span> <span class="hcp4">mostrarán la ruta de las carpetas de entrada y salida al servidor de reconocimiento ABBYY, según se han definido en el flujo de trabajo ABBYY.</span></p>
+</li>
+<li class="hcp2">
+<p>Seleccione <span class="hcp3">Una página</span> o <span class="hcp3">Varias páginas</span> como el modo de agrupar los archivos de imagen en la salida. Cada archivo de imagen de entrada (digitalizado) será un archivo de salida independiente.</p>
+</li>
+</ol>
+<ul style="list-style: disc;">
+<li class="hcp6">
+<p class="hcp7">Si selecciona <span class="hcp3">Una página</span>, cada imagen que digitalice será un archivo de imagen independiente en la salida. Por tanto, si digitaliza una página, tendrá dos archivos de imagen independientes en la salida (una para el anverso y otra para el reverso). Si está digitalizando en doble secuencia, tendrá cuatro archivos de imagen en la salida.</p>
+</li>
+<li class="hcp6">
+<p class="hcp7">Si selecciona <span class="hcp3">Varias páginas</span>, la lista desplegable <span style="font-style: italic;">Para cada</span> pasará a estar disponible.</p>
+</li>
+<li class="p" style="list-style: url(smallplumb.gif);">
+<p class="hcp8">Para cada: <span class="hcp3">Página: cada imagen de cada página digitalizada se convertirá en un archivo. Cuando abra un archivo, habrá dos imágenes, una para el anverso y otra para el reverso. Si está digitalizando en doble secuencia, tendrá cuatro imágenes.</span></p>
+</li>
+<li class="p" style="list-style: url(smallplumb.gif);">
+<p class="hcp8"><span class="hcp3">Para cada: Documento</span>: cada página digitalizada en un documento se convertirá en el contenido de un archivo. Puede haber varias (o muchas) imágenes en un archivo.</p>
+</li>
+<li class="p" style="list-style: url(smallplumb.gif); font-weight: normal;">
+<p class="hcp8">Para cada: <span class="hcp3">Lote: todas las imágenes digitalizadas en el lote se convertirán en un archivo de salida. Puede haber muchas imágenes en el archivo de salida.</span></p>
+</li>
+</ul>
+<p class="hcp8">&#160;</p>
+<ol start="5" class="hcp1">
+<li class="hcp2">
+<p class="hcp9"><span class="hcp3">El OCR se realizará para permitir la búsqueda de texto específico en los archivos de salida. Seleccione el idioma de OCR que contendrán los documentos digitalizados, de modo que el reconocimiento de caracteres sea lo más preciso posible. Si dispone de un conjunto de documentos variados que puede contener varios idiomas, puede seleccionar uno o más idiomas secundarios.</span></p>
+</li>
+<li class="hcp2">
+<p class="hcp9"><span class="hcp3">El <span class="hcp3">Tiempo máximo para procesar el lote</span> es el tiempo en minutos que Capture Pro Software esperará a que ABBYY procese el lote de documentos. Si ABBYY no ha completado el OCR de los documentos en el periodo de tiempo especificado, la salida del lote producirá un error.</span></p>
+</li>
+</ol>
+</body>
+</html>

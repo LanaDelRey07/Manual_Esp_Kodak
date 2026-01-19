@@ -1,0 +1,72 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>EMC Documentum</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { font-weight:bold;
+font-size:11pt; }
+p.hcp2 { font-weight:normal; }
+span.hcp3 { font-weight:bold; }
+span.hcp4 { font-style:italic; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>EMC Documentum</h4>
+<p style="margin-left: 0px; color: #0000ff; font-size: 9pt;">Esta opción no está disponible con Capture Pro Limited Edition.</p>
+<p class="hcp1">Pestaña Servidor</p>
+<p class="hcp2"><span class="hcp3">Campo de entrada de nombre de host:</span> introduzca la dirección IP o el nombre de red del servidor DFS (incluido el número de puerto). Póngase en contacto con el administrador del servidor DFS para obtener un nombre de host válido.</p>
+<p class="hcp2">De forma interna, este valor se convertirá en una URL con el siguiente formato: <span style="font-weight: normal;">http://&lt;Host Name&gt;/services</span></p>
+<p class="hcp2"><span class="hcp3">Campo de entrada de inicio de sesión de usuario</span>: introduzca el nombre de inicio de sesión de usuario o el ID que tiene permiso para crear carpetas y archivos en el servidor DFS. Póngase en contacto con el administrador del servidor DFS para obtener una cuenta válida.</p>
+<p class="hcp2"><span class="hcp3">Campo de entrada de contraseña</span>: introduzca la contraseña asociada con el inicio de sesión del usuario.</p>
+<p class="hcp2"><span class="hcp3">Campo de entrada de nombre del repositorio</span>: se trata del nombre del repositorio de destino del servidor DFS. Póngase en contacto con el administrador del servidor DFS para obtener el nombre de repositorio adecuado para el que los credenciales de usuario (inicio de sesión/contraseña) son válidos.</p>
+<p class="hcp2"><span class="hcp3">Lista desplegable de nombre del contenedor</span>: esta lista se rellena seleccionando <span class="hcp3">Cargar</span>. Los campos <span class="hcp4">Nombre de host, Credenciales del usuario</span> y <span class="hcp4">Nombre del repositorio</span> se validan cuando se selecciona <span class="hcp3">Cargar</span>. Si la validación se realiza correctamente, la lista desplegable <span class="hcp4">Nombre del contenedor</span> contendrá una lista de los contenedores que se encuentran bajo Nombre del repositorio. Seleccione un <span class="hcp3">Nombre del contenedor</span> en el que los credenciales tienen permiso para crear carpetas y archivos.</p>
+<p class="hcp2"><span class="hcp3">Cargar</span>: cuando se seleccione, se cargará la lista desplegable <span class="hcp4">Nombre del contenedor</span>. Los campos <span class="hcp4">Nombre de host, Credenciales del usuario</span> y <span class="hcp4">Nombre del repositorio</span> se validan y, en el caso de que se realice correctamente, la lista desplegable <span class="hcp4">Nombre del contenedor</span> se rellena con las carpetas que se encuentran bajo Nombre del repositorio.</p>
+<p class="hcp1">Pestaña de la carpeta</p>
+<p class="hcp2"><span class="hcp3">Opciones de nombre de la carpeta:</span> &#160;las selecciones de esta lista se utilizan para crear un nombre de carpeta en función de los valores de índice. La lista siempre contiene “/”, nombre de lote, número de imagen y número de página. Si los valores de índice se añaden a Config. proyecto a través de la pestaña Índice, aparecerán en esta lista. El texto “DI:” se anexará a los índices de documento y el texto “BI:” se anexará a los índices de lote.</p>
+<p class="hcp2">Cuando se realicen las selecciones, el nombre de la selección se copia en el campo de entrada <span class="hcp4">Nombre de la carpeta</span> entre corchetes &lt;&gt;. Durante la salida estos valores entre corchetes se traducen a sus valores reales; por ejemplo, &lt;Batch name&gt; se cambiará por el nombre del lote actual.</p>
+<p class="hcp2"><span class="hcp3">Examinar carpeta</span>: si las credenciales de la pestaña del servidor son válidas, seleccionar <span class="hcp3">Examinar carpeta</span> recuperará todas las carpetas que se encuentran bajo el valor <span class="hcp4">Nombre del contenedor</span> de la pestaña del servidor. Las carpetas aparecen en una ventana de selección de carpetas que contiene un árbol de carpetas. Seleccione una carpeta y haga clic en <span class="hcp3">Aceptar</span>. La ruta de la carpeta seleccionada se copia en el campo de entrada <span class="hcp4">Nombre de la carpeta</span>. Si selecciona <span class="hcp3">Cancelar</span>, no se realiza ningún cambio en el campo de entrada <span class="hcp4">Nombre de la carpeta</span>.</p>
+<p class="hcp2"><span class="hcp3">Campo de entrada</span> de nombre de la carpeta: introduzca el nombre de una carpeta o la ruta de una carpeta, seleccione un nombre de carpeta en la lista desplegable <span class="hcp4">Opciones de nombre de la carpeta</span> o haga clic en <span class="hcp3">Examinar carpeta</span>. &#160;Los nombres de carpeta no válidos incluyen los siguientes caracteres &#160;&#160;\ * ? “ | &#160;. Cuando hace clic en <span class="hcp3">Aceptar</span> en el cuadro de diálogo de configuración de EMC Documentum 6.0, se comprobará el valor Nombre de la carpeta para que no contenga caracteres no válidos y secuencias de corchetes &lt;&gt; impares.</p>
+<p class="hcp2"><span class="hcp3">Atributo de Documentum/Valor de Capture Pro</span>: esta lista se utiliza para asignar los atributos de la carpeta de Documentum a los valores de índice.</p>
+<p class="hcp2">Bajo la columna <span class="hcp4">Documentum</span> hay una lista de atributos que se pueden asignar a la carpeta creada. Estos atributos pueden verse en el servidor Webtop configurando las “Preferencias de columna”; sin embargo, sólo pueden verse el título, el asunto, log_entry, a_category, a_effective_label, a_extended_properties y a_publish_formats. Todos los atributos pueden utilizarse en las consultas.</p>
+<p class="hcp2">En la columna <span class="hcp4">Valor de Capture Pro</span> hay listas desplegables de índices como las que se encuentran en la lista desplegable <span class="hcp4">Opciones de nombre de la carpeta</span> (excluido el carácter “/”).</p>
+<p class="hcp2">Para definir una asignación válida de <span class="hcp4">Atributo de Documentum / Valor de Capture Pro</span>, el usuario debe seleccionar la casilla de verificación de una fila de la columna <span class="hcp4">Atributo de Documentum</span> y seleccionar un valor que no sea <span class="hcp3">vacío</span> de la lista desplegable <span class="hcp4">Valor de Capture Pro</span> correspondiente.</p>
+<p class="hcp2">La lista desplegable <span class="hcp4">Valor de Capture Pro</span> aparece cuando se ha activado la casilla de verificación de una fila de la columna <span class="hcp4">Atributo de Documentum</span> o el usuario hace clic en una fila bajo la columna <span class="hcp4">Valor de Capture Pro</span>.</p>
+<p class="hcp1">Pestaña de archivo</p>
+<p class="hcp2"><span class="hcp3">Opciones de tipo de archivo</span>: contiene una lista de conversiones de tipos de archivo para los archivos creados. Esta lista incluye:</p>
+<ul style="list-style: url(smallred.gif);">
+<li class="p">
+<p class="hcp2"><span class="hcp3">TIFF</span> = todas las imágenes se almacenan como imagen de formato .tif estándar</p>
+</li>
+<li class="p">
+<p class="hcp2"><span class="hcp3">TIFF multipágina</span> = las imágenes se almacenan como páginas separadas en un archivo .tif.</p>
+</li>
+<li class="p">
+<p class="hcp2"><span class="hcp3">PDF</span> = todas las imágenes se almacenan en un archivo de formato .pdf</p>
+</li>
+<li class="p">
+<p class="hcp2"><span class="hcp3">PDF multipágina</span> = las imágenes se almacenan como páginas separadas en un archivo .pdf.</p>
+</li>
+</ul>
+<p class="hcp2"><span class="hcp3">Crear JPEG para imágenes en color:</span> esta casilla de verificación sólo está disponible cuando <span class="hcp3">Opción de tipo de archivo TIFF</span> está seleccionado. Cuando se seleccione esta opción, todas las imágenes de color del lote se convierten a imágenes JPEG con la extensión de archivo .jpg.</p>
+<p class="hcp2"><span class="hcp3">Utilizar nombre de archivo personalizado</span>: cuando se selecciona la lista desplegable <span class="hcp4">Opciones de nombre de archivo</span>, el campo de entrada <span class="hcp4">Nombre de archivo</span> y <span class="hcp4">Número de imagen continuo</span> <span class="hcp4">de</span> la casilla de verificación están disponibles. Sólo se utilizará el valor de <span class="hcp4">Nombre de archivo</span> y <span class="hcp4">Numeración continua</span> cuando se haya activado la casilla de verificación.</p>
+<p class="hcp2"><span class="hcp3">Opciones de nombre de archivo</span>: esta lista contiene índices que pueden utilizarse para crear el nombre de archivo. La lista siempre contiene nombre de lote, número de imagen y número de página. &#160;Si los valores de índice se agregan a la Configuración de trabajo a través de la pestaña Índice, aparecerán en esta lista. <span class="hcp3">DI:</span> se anexará a los índices de documento y <span class="hcp3">BI:</span> se anexará a los índices de lote. &#160;</p>
+<p class="hcp2">Cuando se realicen las selecciones, el nombre se copia en el campo de entrada <span class="hcp4">Nombre de archivo</span> entre corchetes &lt;&gt;. Durante la salida estos valores entre corchetes se traducen a sus valores reales; por ejemplo, &lt;Batch name&gt; se cambiará por el nombre del lote actual.</p>
+<p class="hcp2"><span class="hcp3">Campo de entrada de nombre de archivo</span>: el usuario puede introducir el nombre del archivo en combinación con la lista desplegable <span class="hcp4">Opciones de nombre de archivo</span>. Los nombres de carpeta no válidos incluyen los siguientes caracteres &#160;&#160;</p>
+<p class="hcp2">* “ / \ | &#160;&#160;. Cuando hace clic en <span class="hcp3">Aceptar</span> en el cuadro de diálogo de configuración de EMC Documentum 6.0, se comprobará el valor <span class="hcp4">Nombre de archivo</span> para que no contenga caracteres no válidos y secuencias de corchetes &lt;&gt; impares.</p>
+<p class="hcp2"><span class="hcp3">Numeración continua de imágenes de</span>: cuando se selecciona, se activa el campo de entrada asociado. Los números que se introduzcan en este campo se utilizarán en la numeración del nombre de archivo creado. Por ejemplo, si el nombre de archivo es “MiArchivo” y se introdujo un valor de 333 para la numeración continua de imágenes, los archivos resultantes serían MiArchivo333.tif, MiArchivo334.tif, etc.</p>
+<p class="hcp2">Lista desplegable <span class="hcp3">Tipo de documento de Documentum</span>: contiene todos los tipos de documentos que se encuentran en el nombre de contenedor seleccionado en la pestaña del servidor. Algunos tipos de documentos tienen atributos personalizados asociados a ellos. Según el tipo de documento que se seleccione, aparecerán atributos personalizados (en el caso de que los haya) en la parte superior de la lista Atributo de Documentum / Valor de Capture Pro.</p>
+<p class="hcp2"><span class="hcp3">Atributo de Documentum/Valor de Capture Pro</span>: esta lista se utiliza para asignar los atributos del archivo de Documentum a los valores de índice.</p>
+<p class="hcp2">Bajo la columna <span class="hcp4">Documentum</span> hay una lista de atributos que se pueden asignar al archivo creado. Estos atributos pueden verse en el servidor Webtop configurando las “Preferencias de columna”; sin embargo, sólo pueden verse el título, el asunto, log_entry, a_category, a_effective_label, a_extended_properties y a_publish_formats. Todos los atributos pueden utilizarse en las consultas.</p>
+<p class="hcp2">En la columna <span class="hcp4">Valor de Capture Pro</span> hay listas desplegables de índices como las que se encuentran en la lista desplegable <span class="hcp4">Opciones de nombre de archivo</span>.</p>
+<p class="hcp2">Para definir una asignación válida de <span class="hcp4">Atributo de Documentum / Valor de Capture Pro</span>, el usuario debe seleccionar la casilla de verificación de una fila de la columna <span class="hcp4">Atributo de Documentum</span> y seleccionar un valor que no sea vacío de la lista desplegable <span class="hcp4">Valor de Capture Pro</span> correspondiente.</p>
+<p class="hcp2">La lista desplegable <span class="hcp4">Valor de Capture Pro</span> aparece cuando se ha activado la casilla de verificación de una fila de la columna <span class="hcp4">Atributo de Documentum</span> o el usuario hace clic en una fila bajo la columna <span class="hcp4">Valor de Capture Pro</span>.</p>
+</body>
+</html>

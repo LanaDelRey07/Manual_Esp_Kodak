@@ -1,0 +1,49 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Clasificar por código de barras</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-weight:bold; }
+span.hcp2 { font-style:italic; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>Clasificar por código de barras</h4>
+<p>En el panel izquierdo de la pestaña <span class="hcp1">Captura</span>, seleccione <span class="hcp1">Clasificar por código de barras</span>. Las reglas de clasificación definen cómo tratar las páginas con códigos de barras. El cuadro de diálogo que se muestra variará en función de la compatibilidad del escáner conectado con la clasificación física (p.&#160;ej., el escáner <span class="hcp2">Kodak</span> i5x50S).</p>
+<h1>Si el escáner es compatible con la clasificación física:</h1>
+<p>Seleccione <span class="hcp1">Clasificar por código de barras</span>. Se mostrará la interfaz de usuario del controlador TWAIN, lo que le permitirá establecer las reglas de clasificación de códigos de barras.</p>
+<p>Si añade reglas de código de barras y selecciona Aceptar en el cuadro de diálogo TWAIN, la opción <span class="hcp1">Clasificar por tipo de código de barras</span> permanecerá activada y el texto que aparece junto al botón <span class="hcp1">Configuración</span> dirá <span class="hcp2">(configuración establecida)</span>. Si no guarda una regla de código de barras en el cuadro de diálogo TWAIN, el botón de opción <span class="hcp1">Apagado</span> se seleccionará automáticamente, ya que no se ha aplicado ninguna configuración. El botón <span class="hcp1">Configuración</span> se activa únicamente cuando se ha guardado una o más reglas de clasificación de código de barras. Utilice el botón <span class="hcp1">Configuración</span> para volver a entrar a la pestaña Clasificar por código de barras del controlador TWAIN.</p>
+<p>La clasificación de código de barras que configure en la interfaz de usuario de TWAIN se almacenará en la definición de Configuración de trabajo para el tipo de escáner.</p>
+<p>&#160;</p>
+<h1>Si el escáner no es compatible con la clasificación física:</h1>
+<p>Seleccione <span class="hcp1">Clasificar por zona de código de barras si</span> para establecer reglas de clasificación manual basadas en una o más zonas de código de barras predefinidas. Seleccione <span class="hcp1">Añadir</span> para configurar reglas de clasificación de código de barras. Las reglas se guardan en la definición de Configuración de trabajo para los escáneres que no son compatibles con la clasificación. En esta pantalla, cada fila de la tabla muestra a qué zona de código de barras se aplica la regla, la condición de clasificación y el mensaje que se mostrará.</p>
+<p><span class="hcp1">Añadir</span>: abre el cuadro de diálogo <span class="hcp1"><a href="Add_Bar_Code.htm">Añadir zona de código de barras</a></span>.</p>
+<p><span class="hcp1">Editar</span>: abre la regla que desea editar en el cuadro de diálogo <span class="hcp1"><a href="Add_Bar_Code.htm">Añadir zona de código de barras</a></span>.</p>
+<p><span class="hcp1">Eliminar</span>: elimina la regla seleccionada.</p>
+<p><span class="hcp1">Hacia arriba</span>/<span class="hcp1">Hacia abajo</span>: desplaza la regla seleccionada hacia arriba o hacia abajo en la lista. Se aplicará la primera regla que se cumpla.</p>
+<p>&#160;</p>
+<p><span style="font-weight: bold; text-decoration: underline;">Para todos los escáneres durante la digitalización</span>: cuando la opción Clasificar por código de barras está activada y el escáner detecta una regla de código de barras:</p>
+<ul style="list-style: disc;">
+<li>
+<p class="Bullet">En los escáneres compatibles con la clasificación física, la página se enviará a la bandeja de <span class="hcp1">Destino</span> definida para la clasificación física y la digitalización continuará.</p>
+</li>
+<li>
+<p class="Bullet">Para clasificación manual y opción de <span class="hcp1">Destino</span> <span class="hcp2">Pausar y continuar</span>, la digitalización se detendrá, el mensaje configurado se mostrará durante la cantidad de segundos establecida, después se cerrará y la digitalización se reanudará.</p>
+</li>
+<li>
+<p class="Bullet">Para clasificación manual y opción de <span class="hcp1">Destino</span> <span class="hcp2">Detener</span>, la digitalización se detendrá y el mensaje configurado se mostrará. Los botones de opción que se mostrarán son <span class="hcp2">Continuar digitalización</span> o <span class="hcp2">Detener</span>.</p>
+</li>
+</ul>
+<p class="Seealso"><img src="horiz_shadow_blue_sm.jpg" alt="" style="border: none;" width="235" height="8" border="0"></p>
+<p class="Seealso" style="margin-top: 0pt;">Consulte también:</p>
+<p class="Seealso" style="margin-top: 0pt; font-weight: normal; font-style: normal;"><a href="Sort_-_General.htm" style="font-weight: normal; font-style: normal;">Clasificación general</a></p>
+</body>
+</html>

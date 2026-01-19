@@ -1,0 +1,187 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Kofax Ascent</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+ul.hcp1 { list-style:url(smallred.gif); }
+span.hcp2 { font-weight:bold; }
+td.hcp3 { vertical-align:top;
+border-left-width:0px;
+border-right-width:0px;
+border-bottom-width:0px;
+border-top-width:0px; }
+table.hcp4 { border-collapse:separate; }
+td.hcp5 { vertical-align:top;
+border-left-width:0px;
+border-right-width:0px;
+border-bottom-width:1px;
+border-top-width:0px; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>Kofax Ascent</h4>
+<p class="PdfParaStyle05" style="margin-left: 0px; color: #0000ff; font-size: 9pt;"><span style="color: #0000ff; font-size: 9pt;">Esta opción no está disponible con Capture Pro Limited Edition.</span></p>
+<p class="PdfParaStyle05">La función de importación automática es una opción de línea de comandos que permite que otra aplicación pueda poner el módulo de digitalización Ascent Capture Scan en modo de importación automática. Esto permite que un programa de Visual Basic pueda, por ejemplo, sondear los faxes entrantes en un directorio y, a continuación, iniciar el módulo de digitalización para que los importe automáticamente. Una vez que se haya completado la operación de importación, el módulo de digitalización se apaga de forma automática.</p>
+<p class="PdfParaStyle05">Se admiten dos métodos de importación automática:</p>
+<ul class="hcp1">
+<li class="p-PdfParaStyle06">
+<p class="PdfParaStyle06"><span class="PdfCharStyle4">Importar archivos de imagen y datos de índice</span></p>
+</li>
+<li class="p-PdfParaStyle07">
+<p class="PdfParaStyle07"><span class="PdfCharStyle4">Importar sólo archivos de imagen</span></p>
+</li>
+</ul>
+<p class="PdfParaStyle10" style="font-weight: bold;">Importación de archivos de imagen y datos de índice</p>
+<p class="PdfParaStyle11">El módulo de digitalización se puede utilizar para crear lotes automáticamente e importar archivos de imagen de documento y los datos de índice asociados. Los datos de índice y la ruta a los archivos de imagen se incluyen en un archivo de texto ASCII. Si lo desea, puede especificar de forma opcional el nombre del lote, su descripción y la prioridad en un archivo INI.</p>
+<p class="PdfParaStyle12"><span class="hcp2">Especificación de los datos de índice y la ruta del archivo de imagen (archivo de texto)</span></p>
+<p class="PdfParaStyle11">El formato requerido para cada documento especificado en el archivo de texto de importación automática es el siguiente:</p>
+<p class="PdfParaStyle13">"nombre de clase del documento",</p>
+<p class="PdfParaStyle13">"nombre del campo de índice", "valor del campo de índice asociado", "nombre del campo de índice", "valor del campo de índice asociado",</p>
+<p class="PdfParaStyle13">...</p>
+<p class="PdfParaStyle13">"nombre del campo de índice", "valor del campo de índice asociado", "ruta y nombre del archivo de la imagen de documento"</p>
+<p class="PdfParaStyle11">A continuación, se muestra un ejemplo de archivo de texto importación automática:</p>
+<p class="PdfParaStyle14">"Formularios médicos","Número de control de plan","JM-3891-50916","Apellido","Peterson", "Fecha de nacimiento","07/10/44","Total de reclamación","647.28","x:\reldocs\5.TIF""Formularios médicos","Número de control de plan","PB-7929-12335","Apellido","Johnson", "Fecha de nacimiento","13/6/51","Total de reclamación","2319.21","x:\reldocs\6.TIF" "Formularios médicos","Número de control de plan","LR-4510-49173","Apellido","Powers", "Fecha de nacimiento","28/12/43","Total de reclamación","292.22","x:\reldocs\7.TIF"</p>
+<p class="PdfParaStyle16">El ejemplo anterior muestra valores de índice para tres documentos. (Debido a las limitaciones de tamaño de página, cada entrada se ajusta en dos líneas en el ejemplo. Todas las entradas del archivo de texto ASCII deben ajustarse en una sola línea.)</p>
+<p class="PdfParaStyle19" style="font-weight: bold;">Especificación del nombre del lote, su descripción y la prioridad (archivo INI)</p>
+<p class="PdfParaStyle20">Cuando se crea un lote para la función de importación automática, el nombre del lote es siempre la fecha y hora predeterminadas, la descripción del lote está en blanco y la prioridad es normal.</p>
+<p class="PdfParaStyle20"><span class="PdfCharStyle4">Si desea especificar cualquiera de estos parámetros de lote, debe crear un segundo archivo denominado</span> <span class="PdfCharStyle10">filename.ini</span><span class="PdfCharStyle4">, donde</span> <span class="PdfCharStyle10">filename</span> <span class="PdfCharStyle4">es el nombre del archivo de texto de importación automática. Por ejemplo, si el nombre del archivo de texto de importación automática es impfiles.txt, deberá crear un archivo denominado impfiles.ini y colocarlo en el mismo directorio que el archivo de texto antes de iniciar la operación de importación automática.</span></p>
+<p class="PdfParaStyle20">A continuación se muestra un ejemplo de formato de archivo INI.</p>
+<table style="border-left-style: Solid; border-top-style: Solid; border-right-style: Solid; border-bottom-style: Solid; border-left-width: 1px; border-right-width: 1px; border-top-width: 1px; border-bottom-width: 1px;" width="100%">
+<tr style="vertical-align: middle;">
+<td bgcolor="#FFFFFF" class="hcp3">
+<p class="PdfParaStyle21"><span class="PdfCharStyle7">[Opciones]<br>
+BatchName0=Import1-96/09/15</span> <span class="PdfCharStyle7"><br>
+Description0=Formularios médicos de paciente</span> <span class="PdfCharStyle7"><br>
+Priority0=Urgente</span> <span class="PdfCharStyle7"><br>
+BatchName1=Import2-96/09/15<br>
+Description1=Formularios médicos de paciente<br>
+Priority1=Urgente<br>
+...<br>
+BatchName</span><span class="PdfCharStyle11">n</span><span class="PdfCharStyle7">=Importar</span><span class="PdfCharStyle11">n</span><span class="PdfCharStyle7">-96/09/15</span></p>
+</td>
+<td bgcolor="#FFFFFF" class="hcp3">
+<p class="PdfParaStyle22"><span class="PdfCharStyle0">Nombre del lote</span> <span class="PdfCharStyle0"><br>
+Descripción del lote</span> <span class="PdfCharStyle0"><br>
+Prioridad del lote: Urgente, Normal o Baja</span></p>
+</td>
+</tr>
+</table>
+<p class="PdfParaStyle23">Si no se define un parámetro en el archivo INI, se utilizará el valor predeterminado.</p>
+<p class="PdfParaStyle24" style="font-weight: bold;">Ejecución de la importación automática</p>
+<p class="PdfParaStyle20">Para invocar la función de importación automática, utilice el comando siguiente:</p>
+<p class="PdfParaStyle25"><span class="PdfCharStyle7">ASCSCAN</span><span class="PdfCharStyle11">-i:Path\Filename -w:hWnd</span></p>
+<p class="PdfParaStyle20">donde:</p>
+<table width="100%" border="1" class="hcp4">
+<col width="113">
+<col width="490">
+<tr>
+<td width="113" bgcolor="#FFFFFF" class="hcp3">
+<p class="PdfParaStyle26"><span class="PdfCharStyle10">-i</span></p>
+</td>
+<td width="490" bgcolor="#FFFFFF" class="hcp3">
+<p class="PdfParaStyle27">Activa la importación automática para la operación de digitalización.</p>
+</td>
+</tr>
+<tr>
+<td width="113" bgcolor="#FFFFFF" class="hcp3">
+<p class="PdfParaStyle26"><span class="PdfCharStyle10">Path\Filename</span></p>
+</td>
+<td width="490" bgcolor="#FFFFFF" class="hcp3">
+<p class="PdfParaStyle27">La ruta y el nombre del archivo de texto que contiene<br>
+los datos de índice y los archivos de imagen que se van a importar.</p>
+</td>
+</tr>
+<tr>
+<td width="113" bgcolor="#FFFFFF" class="hcp5">
+<p class="PdfParaStyle26"><span class="PdfCharStyle10">hWnd</span></p>
+</td>
+<td width="490" bgcolor="#FFFFFF" class="hcp5">
+<p class="PdfParaStyle27">El identificador de ventana de la aplicación para recibir el mensaje<br>
+“La operación de importación automática se ha completado”.</p>
+</td>
+</tr>
+</table>
+<p class="PdfParaStyle28">&#160;</p>
+<p class="PdfParaStyle28"><span class="PdfCharStyle10" style="color: #0000ff;">Todos los archivos de imagen deben encontrarse en el mismo directorio que el archivo de texto.</span></p>
+<p class="PdfParaStyle30"><span class="PdfCharStyle4">Durante la operación de importación automática, el módulo de digitalización crea un nuevo lote para cada clase de documento</span> <span class="PdfCharStyle12">nueva</span> <span class="PdfCharStyle4">especificada en el archivo de texto. Es decir, el módulo de digitalización lee el archivo de texto de manera secuencial e importa todos los archivos de imagen al mismo lote hasta que se detecta un</span> <span class="PdfCharStyle10">nombre de clase de documento</span> <span class="PdfCharStyle4">diferente en el archivo de texto. Por ejemplo, si los primeros 50 archivos de imagen especificados en el archivo de texto tienen el mismo nombre de clase del documento, estos 50 archivos se colocan en el primer lote. A continuación, si los 25 archivos de imagen siguientes tienen una clase del documento distinta, estos archivos se colocan en el segundo lote, y así sucesivamente.</span></p>
+<p class="PdfParaStyle11">Cuando utilice la función de importación automática, asegúrese de no superar el tamaño de lote máximo (5.000 páginas por lote).</p>
+<p class="PdfParaStyle11">Si la aplicación utilizada para invocar la función de importación automática está escrita en Visual Basic, es necesario tener acceso a una utilidad o programa VBX (por ejemplo, MSGBLAST.VBX) que permita que Visual Basic pueda visualizar los mensajes de Windows. lParam del mensaje devuelto es el código de error, mientras que wParam es el índice del último archivo importado.</p>
+<p class="PdfParaStyle18" style="font-weight: bold; font-size: 11pt;">Importación automática de imágenes y datos de índice</p>
+<p class="PdfParaStyle32" style="font-weight: bold;">Importación de archivos de imagen únicamente</p>
+<p class="PdfParaStyle20">Si la aplicación no requiere la importación de datos de índice, puede utilizar el método de importación automática que se describe a continuación para importar sólo archivos de imagen de documento.</p>
+<p class="PdfParaStyle20">Para utilizar esta función, primero es necesario generar un archivo INI que contenga los nombres de los archivos que se deben importar, junto con otra información necesaria para la operación. Seguidamente, puede invocar el módulo de digitalización desde la aplicación a través del comando siguiente:</p>
+<p class="PdfParaStyle25"><span class="PdfCharStyle7">ASCSCAN</span><span class="PdfCharStyle11">-i</span><span class="PdfCharStyle7">:</span><span class="PdfCharStyle11">INI_Filename</span></p>
+<p class="PdfParaStyle20">donde:</p>
+<table width="100%" border="1" class="hcp4">
+<tr>
+<td bgcolor="#FFFFFF" class="hcp3">
+<p class="PdfParaStyle26"><span class="PdfCharStyle10">-i</span></p>
+</td>
+<td bgcolor="#FFFFFF" class="hcp3">
+<p class="PdfParaStyle27">Activa la importación automática para la operación de digitalización.</p>
+</td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" class="hcp3">
+<p class="PdfParaStyle26"><span class="PdfCharStyle10">INI_Filename</span></p>
+</td>
+<td bgcolor="#FFFFFF" class="hcp3">
+<p class="PdfParaStyle27">El nombre del archivo INI que contiene los nombres de los<br>
+archivos de imagen que se van a importar.</p>
+</td>
+</tr>
+</table>
+<p class="PdfParaStyle20">Durante la operación de digitalización, se crea un archivo de registro que contiene los resultados de la operación. El archivo INI de importación automática y el archivo de registro se describen en las secciones siguientes.</p>
+<p class="PdfParaStyle24" style="font-weight: bold;">Archivo INI de importación automática</p>
+<p class="PdfParaStyle20">Antes de poder invocar el módulo de digitalización para una operación de importación automática, primero es necesario generar un archivo INI que contenga una lista de los archivos para importar, junto con otra información necesaria para la operación. A continuación se muestra un ejemplo de archivo INI.</p>
+<p class="PdfParaStyle30"><span class="PdfCharStyle4">A excepción de</span> <span class="PdfCharStyle10">PagesPerDoc</span><span class="PdfCharStyle4">, todas las entradas que se muestran en el ejemplo anterior son necesarias.</span></p>
+<ul class="hcp1">
+<li class="p-PdfParaStyle06">
+<p class="PdfParaStyle06"><span class="PdfCharStyle4">La entrada</span> <span class="PdfCharStyle10">Priority</span> <span class="PdfCharStyle4">anula la prioridad predeterminada definida para la clase de documento. Por ejemplo, si la prioridad predeterminada para la clase de documento es Normal, puede reemplazar dicha prioridad por la operación de importación automática, estableciendo el valor Priority=Urgente en el archivo INI.</span></p>
+</li>
+<li class="p-PdfParaStyle06">
+<p class="PdfParaStyle06"><span class="PdfCharStyle4">La entrada</span> <span class="PdfCharStyle10">PagesPerDoc</span> <span class="PdfCharStyle4">anula el valor predeterminado definido para la clase de documento. Por ejemplo, si el número predeterminado de páginas por documento para la clase de documento es 2, puede reemplazar dicho número por la operación de importación automática, estableciendo el valor PagesPerDoc en otro número. Si establece PagesPerDoc en 1, el lote incluirá un documento diferente para cada página. Si establece PagesPerDoc en 0, el lote incluirá un documento para todas las páginas. (Si hay 15 archivos en la lista de archivos, cada uno de ellos con dos páginas, el lote constará de un documento con 30 páginas.)</span></p>
+</li>
+<li class="p-PdfParaStyle06">
+<p class="PdfParaStyle06"><span class="PdfCharStyle4">Si no introduce una entrada PagesPerDoc en el archivo INI, el lote incluirá el mismo número de documentos que los archivos de la lista (un documento por archivo). Todos los documentos incluirán el mismo número de páginas que su archivo asociado.</span></p>
+</li>
+<li class="p-PdfParaStyle06">
+<p class="PdfParaStyle06"><span class="PdfCharStyle4">La lista de archivos (File0=, File1= y así sucesivamente hasta File499=) debe ser una lista secuencial. Por ejemplo, si existen archivos para importar, estos deben aparecer en las entradas del archivo INI File0=, File1=, File2=, File3= y File4=. Si la lista de archivos omite un número (por ejemplo, la lista pasa de File2= a File4=), el procesamiento finalizará después de la importación de File2.</span></p>
+</li>
+<li class="p-PdfParaStyle06">
+<p class="PdfParaStyle06"><span class="PdfCharStyle4">Si la aplicación está escrita en Visual Basic, es necesario tener acceso a una utilidad o VBX (p.&#160;ej., MSGBLAST.VBX) que permita que Visual Basic pueda visualizar los mensajes de Windows. lParam del mensaje devuelto es el código de error, mientras que wParam es el índice del último archivo importado.</span></p>
+</li>
+</ul>
+<p class="PdfParaStyle18">&#160;</p>
+<p class="PdfParaStyle19"><span class="hcp2">Archivo de registro de importación automática</span></p>
+<p class="PdfParaStyle20">Durante la operación de importación automática, Ascent Capture escribe entradas en un archivo de registro de importación automática que contiene los resultados de la operación. El nombre del archivo de registro se especifica mediante la línea LogFile= en el archivo INI descrito en la sección anterior (p.&#160;ej., C:\ ASCENT\IMP_LOG.TXT). A continuación se muestra la información registrada en el archivo de registro de importación automática para cada lote importado:</p>
+<p class="PdfParaStyle37">START: nombre del lote, fecha de inicio, hora de inicio, nombre del primer archivo importado</p>
+<p class="PdfParaStyle37">Nombre del segundo archivo importado</p>
+<p class="PdfParaStyle37">...</p>
+<p class="PdfParaStyle37">Nombre del último archivo importado</p>
+<p class="PdfParaStyle37"><span class="PdfCharStyle7">END: fecha de finalización, hora de finalización, número de error (</span><span class="PdfCharStyle11">lParam</span><span class="PdfCharStyle7">), índice del último archivo importado (</span><span class="PdfCharStyle11">wParam</span><span class="PdfCharStyle7">)</span></p>
+<p class="PdfParaStyle20"><span class="PdfCharStyle4">El</span> <span class="PdfCharStyle10">lParam</span> <span class="PdfCharStyle4">es el número de error de Ascent Capture (0 si no hay errores) y</span> <span class="PdfCharStyle10">wParam</span> <span class="PdfCharStyle4">es el índice del último archivo procesado. Puede consultar el archivo KFXMSG.TXT ubicado en el directorio Ascent Capture para ver el texto del mensaje de error.</span></p>
+<p class="PdfParaStyle20">A continuación se muestra un ejemplo de archivo de registro con entradas para dos lotes:</p>
+<p class="PdfParaStyle37">START:Import-96/09/15,09/15/96,15:59:42</p>
+<p class="PdfParaStyle37">F:\FAX\001.TIF</p>
+<p class="PdfParaStyle37">F:\FAX\002.TIF</p>
+<p class="PdfParaStyle37">F:\FAX\003.TIF</p>
+<p class="PdfParaStyle37">F:\FAX\004.TIF</p>
+<p class="PdfParaStyle37">END:09/15/96,15:59:46,0x0,4</p>
+<p class="PdfParaStyle37">START:Import-96/09/19,09/19/96,17:00:15</p>
+<p class="PdfParaStyle37">F:\FAX\001.TIF</p>
+<p class="PdfParaStyle37">F:\FAX\002.TIF</p>
+<p class="PdfParaStyle37">F:\FAX\003.TIF</p>
+<p class="PdfParaStyle25">END:09/19/96,17:00:30,0x0,3</p>
+<p class="PdfParaStyle20">Como parte del mantenimiento normal del sistema, debería realizar una copia de seguridad o purgar los archivos de registro, según sus necesidades.</p>
+<p class="PdfParaStyle39">&#160;</p>
+</body>
+</html>

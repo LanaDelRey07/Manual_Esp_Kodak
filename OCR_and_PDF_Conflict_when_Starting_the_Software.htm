@@ -1,0 +1,35 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Conflicto OCR y PDF al iniciar el software</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { margin-bottom:0pt; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>Conflicto OCR y PDF al iniciar el software</h4>
+<p class="NOTE"><span style="font-size: 9pt;">Esta opción no está disponible con Capture Pro Limited Edition</span>.</p>
+<p>Si recibe el siguiente mensaje al iniciar el software: <span style="font-weight: bold; font-style: italic;">Se ha encontrado un conflicto que impedirá el funcionamiento de las funciones OCR y la salida PDF</span>, realice lo siguiente:</p>
+<p>Es posible que el conflicto haya sido causado por una versión más antigua, 12 o anterior, del kit OmniPage SDK (de Nuance/ScanSoft), instalada en su equipo. Si los siguientes archivos Nuance DLL se encuentran en el directorio Windows\System32 de su PC, la causa del conflicto es ésta:</p>
+<p class="hcp1">Formatter.dll</p>
+<p class="hcp1">Lecsomgr.dll</p>
+<p class="hcp1">Prerendering.dll</p>
+<p class="hcp1">RecDiag.dll</p>
+<p>Rnapi.dll</p>
+<p>&#160;</p>
+<ul style="list-style: url(smallred.gif);">
+<li class="p">
+<p>Elimine estos archivos DLL del directorio System32 y reinicie el software.</p>
+</li>
+</ul>
+<p>Las versiones más recientes de las aplicaciones ScanSoft\Nuance (tales como PaperPort y OmniPage) no instalan sus archivos DLL en el directorio System32. Por ello, eliminar estos archivos no debería causar ningún impacto en ninguna otra aplicación que esté en funcionamiento en su equipo.</p>
+</body>
+</html>

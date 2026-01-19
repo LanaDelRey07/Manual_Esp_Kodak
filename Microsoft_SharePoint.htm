@@ -1,0 +1,109 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Microsoft SharePoint</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { font-size:10pt;
+margin-bottom:6pt; }
+ul.hcp2 { list-style:url(smallred.gif); }
+p.hcp3 { font-size:10pt;
+margin-bottom:6pt;
+font-weight:bold; }
+ol.hcp4 { list-style:decimal; }
+span.hcp5 { font-weight:bold; }
+span.hcp6 { font-style:italic; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>Microsoft SharePoint</h4>
+<p class="hcp1"><span style="font-size: 10pt;">El destino de salida de este sistema crea lotes formados por archivos de imagen y su información de índice relacionada que pueden utilizarse con bibliotecas de documentos y otras listas de Microsoft Office SharePoint Server 2007, Windows SharePoint Services 3.0, Microsoft SharePoint Server 2010, Microsoft SharePoint Foundation 2010, Microsoft SharePoint Server 2013 o Microsoft SharePoint Foundation 2013.</span></p>
+<p style="font-size: 10pt; margin-bottom: 6pt; color: #0000ff;">Para este formato de salida, no es necesario instalar software en el servidor de SharePoint.</p>
+<p class="hcp1">El destino de salida del sistema Microsoft SharePoint produce imágenes TIFF de una o varias páginas e imágenes PDF y las agrega a una ubicación designada de la biblioteca de documentos de SharePoint. También ofrece la posibilidad de imprimir lotes definidos por el usuario y datos de índice a nivel de documento para cada imagen.</p>
+<p class="hcp1">La configuración de Microsoft SharePoint se divide en las siguientes áreas:</p>
+<ul class="hcp2">
+<li class="p">
+<p class="hcp1">configuración del servidor SharePoint</p>
+</li>
+<li class="p">
+<p class="hcp1"><span>Opciones de asignación de índices y de archivos de imagen</span></p>
+</li>
+</ul>
+<p class="hcp3">Configuración de Microsoft SharePoint</p>
+<p class="hcp1">Introduzca su destino de SharePoint, sus datos de inicio de sesión y su contraseña. Debe tener acceso al nivel de colaborador para cargar los archivos en SharePoint.</p>
+<p class="hcp3">Ficha del servidor</p>
+<ol class="hcp4">
+<li class="p" style="font-size: 10pt;">
+<p class="hcp1">Seleccione una de las opciones de inicio de sesión:</p>
+</li>
+</ol>
+<ul class="hcp2">
+<li class="p">
+<p class="hcp1">Seleccione <span class="hcp5">Utilizar</span> <span class="hcp5">Id. de inicio de sesión y contraseña de Windows</span> si desea acceder al servidor de SharePoint con el mismo Id. de inicio de sesión y contraseña que utiliza para iniciar sesión en Windows.</p>
+</li>
+<li class="p">
+<p class="hcp1">Seleccione <span class="hcp5">Utilizar cuenta de</span> <span class="hcp5">SharePoint</span> si desea acceder al servidor SharePoint con un inicio de sesión de usuario y una contraseña diferentes. Si marca esta opción, deberá crear una entrada en los campos <span class="hcp6">Inicio de sesión</span> y <span class="hcp6">Contraseña</span>.</p>
+</li>
+</ul>
+<p style="margin-bottom: 6pt; margin-left: 48px;">El nombre de inicio de sesión de usuario puede incluir un nombre de dominio. Si se incluye un nombre de dominio, el formato que requiere el usuario sería: dominio\nombre de usuario (el nombre del dominio seguido de una barra oblicua y después el nombre de inicio de sesión de usuario).</p>
+<ol start="2" class="hcp4">
+<li class="p">
+<p class="hcp1">Escriba la URL de <span class="hcp5">Nombre de host</span>. El formato del URL es http://sunombredehost/susitio y consta de lo siguiente:</p>
+</li>
+</ol>
+<ul class="hcp2">
+<li class="p">
+<p class="hcp1"><span class="hcp5">Esquema</span>: http o https.</p>
+</li>
+<li class="p">
+<p class="hcp1"><span class="hcp5">Nombre de host</span>: el nombre del servidor. Puede incluir un número de puerto.</p>
+</li>
+<li class="p">
+<p class="hcp1"><span class="hcp5">Sitio</span>: (opcional; también se puede introducir en el campo <span class="hcp6">Nombre de sitio</span>).</p>
+</li>
+</ul>
+<ol start="3" class="hcp4">
+<li class="p">
+<p class="hcp1">Introduzca o <span class="hcp5">busque</span> un <span class="hcp5">nombre de sitio</span>. Es posible que la búsqueda no funcione si el usuario no tiene permisos de acceso al sitio de nivel superior (el introducido en Nombre de host).</p>
+</li>
+<li class="p">
+<p class="hcp1">Introduzca o <span class="hcp5">busque</span> un <span class="hcp5">nombre de biblioteca</span>. Aquí se pueden introducir cualquier biblioteca de documentos o imágenes, así como cualquier otro lista de SharePoint. En las listas distintas a las bibliotecas de documentos e imágenes, la imagen se mostrará como datos adjuntos a una entrada de la lista. Para ver solo las bibliotecas de documentos mientras busca, seleccione la casilla de verificación <span class="hcp5">Mostrar solo bibliotecas de documentos</span> en la ventana Examinar.</p>
+</li>
+</ol>
+<p class="hcp1">&#160;</p>
+<p class="hcp3">Ficha Asignación de índices</p>
+<p class="hcp1">La ficha <span class="hcp5">Asignación de índices</span> permite crear carpetas en las bibliotecas de SharePoint y asignar valores a las columnas de la biblioteca de acuerdo con valores de índice. todos los índices de lotes y documentos definidos en el trabajo se pueden definir en fórmulas que describan cómo se generará el nombre de la carpeta o el valor de la columna.</p>
+<p class="hcp1">Estas fórmulas pueden contener una combinación de texto normal (entre comillas), y nombres de índices de lotes o documentos y valores predefinidos como, por ejemplo, número de imagen, nombre de lote y número de página. Los índices y los valores predefinidos se incluyen entre corchetes, y en los índices de lotes y documentos se antepone BI: y DI:, respectivamente. &#160;</p>
+<p class="hcp1">Por ejemplo: ”- scanned at” es una fórmula en la que se sustituirá por el nombre real del lote y por el valor de un índice de lote denominado batchtime.</p>
+<p class="hcp1">Para configurar la asignación de índices:</p>
+<ol class="hcp4">
+<li class="p" style="font-size: 10pt;">
+<p class="hcp1">Introduzca una fórmula en <span class="hcp5">Configuración de la ubicación de la carpeta</span> para crear una carpeta en una <span class="hcp5">biblioteca</span>. La fórmula puede incluir carpetas anidadas; se crearán carpetas intermedias cuando sea necesario. Seleccione <span class="hcp5">Configuración</span> para iniciar el editor de fórmulas. El editor de fórmulas contiene índices que se pueden agregar haciendo doble clic en el índice o mediante el botón <span class="hcp5">Agregar elemento</span>.</p>
+</li>
+<li class="p" style="font-size: 10pt;">
+<p class="hcp1">Seleccione el <span class="hcp5">tipo de documento que desee</span>. Una biblioteca o una lista de SharePoint puede tener más de un tipo de documento. Un tipo de documento está asociado a un conjunto de columnas que se muestra en la tabla.</p>
+</li>
+<li class="p" style="font-size: 10pt;">
+<p class="hcp1">Para introducir una fórmula, o crear una, abra el editor de fórmulas haciendo clic en el botón de puntos suspensivos (…) en todas las columnas para las que se necesite asignación. Todas las columnas requeridas deben tener un valor. Se pueden restringir las columnas de SharePoint para que sólo contengan enteros, fechas u otros tipos de datos. Asegúrese de que la fórmula evalúe el tipo correcto.</p>
+</li>
+</ol>
+<ol start="4" class="hcp4">
+<li class="p">
+<p class="hcp1">Cuando la biblioteca de SharePoint esté configurada para solicitar la desprotección de los archivos antes de editarlos, podrá seleccionar <span class="hcp5">Proteger tras la carga</span> y se podrá proporcionar o generar un <span class="hcp5">Comentario de protección</span> mediante el editor de fórmulas. Si no se marca la casilla <span class="hcp5">Proteger tras la carga</span>, el archivo seguirá desprotegido.</p>
+</li>
+<li class="p">
+<p class="hcp1">El índice predefinido denominado <span class="hcp6">Número de imagen</span> se puede iniciar en un número específico, si se activa la casilla de verificación <span class="hcp5">Numeración continua de imágenes desde</span> y se proporciona un valor inicial.</p>
+</li>
+<li class="p">
+<p class="hcp1">Haga clic en <span class="hcp5">Aceptar</span> cuando haya terminado.</p>
+</li>
+</ol>
+</body>
+</html>

@@ -1,0 +1,76 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Separación de documentos mediante zonas de código de barras</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-weight:bold; }
+span.hcp2 { margin-left:40px; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+
+<h4>Separación de documentos mediante zonas de código de barras</h4>
+<p>El software permite separar documentos con zonas de código de barras dentro de un <a href="javascript:TextPopup(this)" id="HotSpot37029" class="glossterm">Lote</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot37029', 'POPUP37029');
+//]]></script><span class="glosstext" id="POPUP37029" style="display: none;"> Conjunto de documentos o imágenes que se indexan de forma exclusiva. Una configuración de trabajo puede contener varios lotes, con hasta 999&#160;999&#160;999 documentos cada uno. El procesamiento de un lote implica su conversión a un formato de salida específico (p.&#160;ej., TIFF de una sola página, PDF o LaserFiche) y su envío a una carpeta o subdirectorio de destino de lotes. Los lotes se pueden procesar juntos o por separado.</span>.</p>
+<p>Para separar documentos con una <a href="javascript:TextPopup(this)" id="HotSpot56777" class="glossterm">Zona de código de barras</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot56777', 'POPUP56777');
+//]]></script><span class="glosstext" id="POPUP56777" style="display: none;"> Imagen de código de barras que el software reconoce como separador entre lotes o documentos en las imágenes que se están digitalizando. Antes de poder utilizar una imagen de código de barras como separador, el usuario debe definirla como una zona de código de barras en la pestaña Captura del cuadro de diálogo Configuración de trabajo.</span>:</p>
+<ol style="list-style: decimal;">
+<li class="p">
+<p>Seleccione <span class="hcp1">Archivo&gt;Configuración de trabajo</span> y elija un trabajo y un lote.</p>
+</li>
+<li class="p">
+<p>Abra la ficha Captura y seleccione los valores <span class="hcp1">Separación &gt; Por zonas de código de barras</span>. <span class="hcp1"></span>Se mostrará la <a href="Bar_code_zone_separation_setting.htm">ventana Código de barras</a>.</p>
+</li>
+<li class="p">
+<p>Seleccione una zona de código de barras existente o defina una zona nueva. Para obtener información adicional sobre cómo dibujar y seleccionar zonas de código de barras, <a href="Drawing_and_selecting_a_bar_code_zone.htm">haga clic aquí</a>.</p>
+</li>
+<li class="p">
+<p>Haga clic en <span class="hcp1">Propiedades de zona</span>. Se mostrará el cuadro de diálogo <a href="Bar_Code_Zone_Setup_dialog_box.htm">Configuración de zona de código de barras</a>.</p>
+</li>
+<li class="p">
+<p>En <span class="hcp1">Separación</span>, haga clic en el botón de opción <span class="hcp1">Crear nuevo documento</span>.</p>
+</li>
+<li class="p">
+<p>Active la opción <span class="hcp1">Eliminar página</span> para eliminar la página que contiene el código de barras con el que se ha iniciado el documento nuevo. Para obtener más información, <a class="expandspot" href="javascript:TextPopup(this)" id="a1">haga clic aquí</a><span class="expandtext" id="POPUP338877491" style="display: none;">Esto resulta importante cuando se emplean inserciones para la separación de documentos que no contienen información significativa. Sin embargo, el código de barras todavía está disponible para la indexación de nivel de documento.</span>.</p>
+</li>
+<li class="p">
+<p>Cumplimente los campos <span class="hcp1">Mantener códigos de barras con máscara</span> o <span class="hcp1">Longitud mínima</span> si desea restringir la separación de documentos a una máscara o valor de código de barras específicos.</p>
+</li>
+<li class="p">
+<p>Seleccione <span class="hcp1">Rotar según el código de barras</span> si desea rotar todas las páginas del documento en la misma orientación que la del código barras del encabezado de documento. La rotación del documento según el código de barras no funciona cuando se elimina la página de separación de código de barras. Para ver un ejemplo, <a class="expandspot" href="javascript:TextPopup(this)" id="a2">haga clic aquí</a><span class="expandtext" id="POPUP339328533" style="display: none;"><span class="hcp1">Ejemplo</span><br>
+<br>
+Mask = “ER”9(8)”-“999 Minimum length = 14: Únicamente los valores de código de barras con una longitud de 14 caracteres, que empiecen con la cadena “ER” seguida por ocho caracteres numéricos, un guión y tres caracteres numéricos pueden iniciar un documento nuevo.<br>
+<br>
+Por ejemplo, el código de barras de número de paciente de la portada de una carpeta inicia un documento nuevo. En este caso, el número de paciente también se puede utilizar como índice de documento</span>. Si un código de barras de la misma zona crea un lote con un determinado valor y un documento con otro valor, las dos zonas se deben dibujar en la parte superior de cada uno de ellos.</p>
+</li>
+<li class="p">
+<p>Después de introducir el resto de valores de configuración, haga clic en <span class="hcp1">Aceptar</span> para cerrar el cuadro de diálogo y volver a la ventana Código de barras.</p>
+</li>
+<li class="p">
+<p>Haga clic en <span class="hcp1">Aceptar</span> para guardar los valores y salir del cuadro de diálogo Configuración de trabajo. Se guarda la nueva zona de código de barras para la separación de documentos.</p>
+</li>
+</ol>
+<p class="Bullet"><span>P</span> obtener información especial sobre la separación de documentos con la digitalización en color/escala de grises, <a href="About_using_separators_when_color_scanning.htm">haga clic aquí</a>.</p>
+<p class="Seealso"><span class="hcp2"><img src="horiz_shadow_blue_sm.jpg" alt="" style="border: none;" width="235" height="8" border="0"></span></p>
+<p class="Seealso" style="margin-top: 0pt;"><span class="hcp2">Consulte también:</span></p>
+<p><span class="hcp2"><a href="About_Separating_Documents.htm">Acerca de la separación de documentos</a></span></p>
+<p><span class="hcp2"><a href="About_bar_code_zones.htm">Acerca de las zonas de código de barras</a></span></p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( TextPopupInit ) != 'function' ) TextPopupInit = new Function();
+	TextPopupInit('a1','POPUP338877491');
+	TextPopupInit('a2','POPUP339328533');
+//]]></script>
+</body>
+</html>

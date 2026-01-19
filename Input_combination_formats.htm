@@ -1,0 +1,110 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Formatos de combinación de entrada</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { font-weight:bold; }
+span.hcp2 { font-style:italic; }
+tr.hcp3 { vertical-align:top; }
+td.hcp4 { padding-right:10px;
+padding-left:10px; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>Formatos de combinación de entrada</h4>
+<p style="margin-left: 0px; color: #0000ff; font-size: 9pt;"><span style="color: #0000ff; font-size: 9pt;">Esta opción no está disponible con Capture Pro Limited Edition.</span></p>
+<p>Un formato de entrada puede estar formado por varios formatos que se utilizan combinados. Si desea utilizar varios formatos para definir un formato de entrada, sólo tiene que conectar las expresiones de formato entre sí con o sin un espacio en blanco.</p>
+<p>Ninguna expresión de formato puede ir precedido de formato de longitud variable. Por ejemplo, A&lt;1,0&gt;”-Comentario” no es válido, ya que A&lt;1,0&gt; puede tener una longitud diferente. El formato "Comentario-"A&lt;1,0&gt; es válido, ya que el formato de longitud variable se encuentra al final del formato de entrada de la combinación.</p>
+<p>A continuación, hay formatos de combinación válidos y no válidos.</p>
+<p class="hcp1">Ejemplos</p>
+<p class="hcp1">"ID"999999</p>
+<p><span class="hcp2">Descripción</span>: formatos combinados "ID" y 999999.</p>
+<p class="hcp1">Ejemplos de entrada válida</p>
+<p>ID123456</p>
+<p class="hcp1">Ejemplos de entrada no válida</p>
+<table cellspacing="0" width="63.484%">
+<col style="width: 10.143%;">
+<col style="width: 84.023%;">
+<tr class="hcp3">
+<td style="width:10.143%;" class="hcp4">
+<p>IDabcdef</p>
+</td>
+<td style="width:84.023%;" class="hcp4">
+<p>Las letras abcdef deben ser números.</p>
+</td>
+</tr>
+<tr class="hcp3">
+<td style="width:10.143%;" class="hcp4">
+<p>id123456</p>
+</td>
+<td style="width:84.023%;" class="hcp4">
+<p>Las dos primeras letras "id" no coinciden con el formato (que es ID).</p>
+</td>
+</tr>
+</table>
+<p>&#160;</p>
+<p class="hcp1">“FECHA”T&lt;yyyyMMdd&gt;</p>
+<p><span class="hcp2">Descripción</span>: formatos combinados “FECHA” y T&lt;yyyyMMdd&gt;.</p>
+<p>T&lt;“FECHA”yyyyMMdd&gt; es equivalente al formato anterior.</p>
+<p class="hcp1">Ejemplo de entrada válida</p>
+<p>FECHA20051025</p>
+<p class="hcp1">Ejemplos de entrada no válida</p>
+<p class="hcp1">n?&lt;0&gt;</p>
+<p><span class="hcp2">Descripción</span>: no es un formato de entrada válido para el número especificado. “n” es una longitud variable y no puede ir seguido de formato adicional.</p>
+<p class="hcp1">A&lt;2,3&gt;”XX”</p>
+<p><span class="hcp2">Descripción</span>: no es un formato de entrada válido porque A&lt;2,3&gt; especifica una longitud variable y no puede ir seguido de ningún formato adicional.</p>
+<p class="hcp1">A&lt;3,3&gt;”XX”</p>
+<p><span class="hcp2">Descripción</span>: formatos combinados A&lt;3,3&gt; y “XX”.</p>
+<p class="hcp1">Ejemplo de entrada válida</p>
+<p style="font-weight: normal;">XYZXX</p>
+<p class="hcp1">Ejemplos de entrada no válida</p>
+<table cellspacing="0" width="63.484%">
+<col style="width: 10.143%;">
+<col style="width: 84.023%;">
+<tr class="hcp3">
+<td style="width:10.143%;" class="hcp4">
+<p>XXXXXX</p>
+</td>
+<td style="width:84.023%;" class="hcp4">
+<p>X inesperada al final de la cadena de texto.</p>
+</td>
+</tr>
+<tr class="hcp3">
+<td style="width:10.143%;" class="hcp4">
+<p>20051025</p>
+</td>
+<td style="width:84.023%;" class="hcp4">
+<p>El texto FECHA debe preceder a la fecha.</p>
+</td>
+</tr>
+<tr class="hcp3">
+<td style="width:10.143%;" class="hcp4">
+<p>FECHA20051032</p>
+</td>
+<td style="width:84.023%;" class="hcp4">
+<p>Octubre no tiene 32 días.</p>
+</td>
+</tr>
+<tr class="hcp3">
+<td style="width:10.143%;" class="hcp4">
+<p>XXXXXXX</p>
+</td>
+<td style="width:84.023%;" class="hcp4">
+<p>Cadena demasiado larga (X adicional).</p>
+</td>
+</tr>
+</table>
+<p>&#160;</p>
+<p class="Seealso"><img src="horiz_shadow_blue_sm.jpg" alt="" style="border: none;" width="235" height="8" border="0"></p>
+<p class="Seealso" style="margin-top: 0pt;">Consulte también:</p>
+<p class="Seealso" style="margin-top: 0pt;"><a href="Input_formats.htm"><span style="font-style: normal; font-weight: normal; text-decoration: underline;">Formatos de entrada</span></a></p>
+</body>
+</html>

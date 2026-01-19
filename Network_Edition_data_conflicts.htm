@@ -1,0 +1,62 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Conflictos de datos de Network Edition</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+ol.hcp1 { list-style:decimal; }
+li.hcp2 { font-size:10pt; }
+p.hcp3 { margin-left:24px; }
+p.hcp4 { margin-left:0px; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>Conflictos de datos de Network Edition</h4>
+<p>El uso de versiones también evita conflictos de datos durante la creación o actualización de una configuración. Cuando un usuario creo o modifica una configuración, ocurre lo siguiente:</p>
+<ol class="hcp1">
+<li class="hcp2">
+<p>El usuario abre un cuadro de diálogo de configuración.</p>
+</li>
+<li class="hcp2">
+<p>El sistema comprueba que nadie se encuentre modificando configuraciones en ese momento. Dado que algunos archivos se comparten entre tipos de configuración, en cada momento solo se permite que una estación de trabajo realice actualizaciones. Si hay alguna configuración abierta, se pedirá al usuario que vuelva a intentarlo más adelante.</p>
+</li>
+</ol>
+<p class="NOTE" style="margin-left: 48px;">hay una opción para anular, pero no se recomienda su uso. Esta opción permite a un usuario anular el bloqueo, pero podría provocar un conflictos de datos.</p>
+<ol start="3" class="hcp1">
+<li class="hcp2">
+<p>El usuario guarda la configuración nueva o modificada.</p>
+</li>
+<li class="hcp2">
+<p>El servicio de actualización comprueba que la estación de trabajo dispone de la versión más reciente de la configuración (si existía una previamente).</p>
+</li>
+</ol>
+<p style="margin-left: 48px;">Si el servicio detecta que el servidor cuenta con una versión más reciente, se devolverá un error de conflictos de datos a la aplicación. Aunque es poco habitual, si ocurriera sería resultado de la anulación del bloqueo de configuración por parte de un usuario o de otra actualización en segundo plano ocasionada por un proceso distinto. El usuario puede llevar a cabo las siguientes acciones:</p>
+<ul style="list-style: url(smallred.gif);">
+<li class="hcp2">
+<p class="hcp3">seleccionar otro nombre para la configuración o descartar los cambios, o</p>
+</li>
+<li class="hcp2">
+<p class="hcp3">salir de la ventana de configuración, esperar que el conflicto se resuelva y volver a intentar al cambio después de un ciclo de actualización.</p>
+</li>
+</ul>
+<ol start="5" class="hcp1">
+<li class="hcp2">
+<p class="hcp4">El servicio de actualización bloqueará la configuración, lo cual evita que otras estaciones de trabajo la modifiquen durante la actualización. Si el servicio de actualización no consigue el bloqueo (hay otro usuario en proceso de actualizar la configuración), ocurrirá un error de conflicto de datos. Las soluciones para esta situación son las mismas que las descritas en el paso 2.</p>
+</li>
+<li class="hcp2">
+<p class="hcp4">Si no hay conflictos de datos, se cargará la actualización en el servidor, que aumentará la versión de los archivos de configuración específicos.</p>
+</li>
+<li class="hcp2">
+<p class="hcp4">Otras estaciones de trabajo detectarán las versiones más recientes en el servidor y las descargarán.</p>
+</li>
+</ol>
+<p class="hcp3">Aunque los cambios se envíen desde un cliente al servidor en el momento de la modificación, la descarga de nuevas configuraciones desde el servidor al cliente se lleva a cabo de manera periódica y no responde a ninguna acción. Por tanto, puede haber un pequeño desfase entre la hora de creación de una nueva configuración y la hora de copia en la que se aplica a otras estaciones de trabajo. Se recomienda dar un margen de al menos dos minutos para que se lleve a cabo este proceso. Durante este tiempo, podrían continuar los conflictos de datos, pero si se espera a que finalice el ciclo de actualización el sistema se habrá sincronizado y se permitirán las operaciones de actualización. Después de un conflicto de datos, se recomienda que los usuarios cierren las ventanas de configuración y vuelvan a abrir la configuración después de esperar a la sincronización de datos.</p>
+</body>
+</html>

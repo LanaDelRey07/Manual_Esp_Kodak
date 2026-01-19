@@ -1,0 +1,52 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Operación de importación automática</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+span.hcp2 { font-weight:bold; }
+p.hcp3 { margin-left:0px; }
+p.hcp4 { margin-left:24px; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>Operación de importación automática</h4>
+<p class="NOTE">En los siguientes ejemplos, se ha agregado iconos especiales a algunas de las carpetas para ofrecer una mayor claridad. Estos iconos no aparecerán en las carpetas reales en una configuración de importación automática real.</p>
+<p>Tras la configuración de importación automática AIDemo1 descrita anteriormente, los directorios tendrán la siguiente apariencia:<img src="Auto%20Import%20Demo1.bmp" alt="" width="577" height="338" border="0" class="hcp1"></p>
+<p>Para permitir la importación automática, seleccione <span class="hcp2">Archivo&gt;Configuración de estación de trabajo</span>, a continuación seleccione Importación automática como su fuente. De esta forma, se deshabilitan todos los scanners y la configuración específica de éstos. Si no ha seleccionado <span class="hcp2">Iniciar importación automática cuando se ejecuta la aplicación</span>, tendrá que seleccionar <span class="hcp2">Iniciar</span> como si estuviera iniciando un scanner. La importación automática comenzará a inspeccionar todas las carpetas de inspección definidas anteriormente para controlar la entrada de archivos, controla de forma activa todas las carpetas de inspección y procesa todos los trabajos de lotes de importación automática por orden de llegada hasta que se selecciona <span class="hcp2">Detener</span>. Para reanudar las operaciones de digitalización habituales, seleccione<span class="hcp2">Archivo&gt;Configuración de estación de trabajo</span> y seleccione su scanner.</p>
+<p class="NOTE" style="margin-left: 48px;">Si una configuración de importación automática se vuelve obsoleta, es necesario eliminarla antes de llevar a cabo la eliminación manual de las carpetas relacionadas con el fin de evitar la aparición de mensajes de error.</p>
+<p>Para crear un nuevo lote de importación automática, se creará una carpeta de lotes de importación automática en la carpeta de inspección. <img src="Auto%20Import%20Demo2.bmp" alt="" width="534" height="317" border="0" class="hcp1"></p>
+<p class="hcp3">El temporizador comenzará la cuenta atrás. Transcurridos cinco segundos, no se agregará ningún archivo nuevo a la carpeta de lotes de implementación automática (06112009_AIBatch) y el valor del contador será 5.</p>
+<p class="hcp3"><img src="Auto%20Import%20Demo3.bmp" alt="" width="350" height="433" border="0" class="hcp1"></p>
+<p class="hcp3">Cada vez que aparezca un archivo en la carpeta de lotes de importación automática o en cualquier subcarpeta de lotes de importación automática, se restablecerá el temporizador.</p>
+<p class="hcp4"><img src="Auto%20Import%20Demo4.bmp" alt="" width="354" height="438" border="0" class="hcp1"></p>
+<p class="hcp3">Las subcarpetas de las carpetas de lotes de importación automática pueden estar anidadas. Se reiniciará el reloj de la carpeta de lotes de importación automática. Al agregar archivos a las subcarpetas anidadas de 06112009_AIBatch se restablecerá el temporizador. Las subcarpetas anidadas no disponen de sus propios temporizadores. Existe únicamente un temporizador para 06112009_AIBatch.</p>
+<p class="NOTE" style="margin-left: 0px;"><img src="Auto%20Import%20Demo5.bmp" alt="" width="327" height="410" border="0" class="hcp1"></p>
+<p class="NOTE" style="margin-left: 0px;">Las rutas que superen los 256 caracteres pueden no ser compatibles con el sistema operativo Windows. Es recomendable que las subcarpetas y los nombres de archivos respeten este límite.</p>
+<p class="hcp3">En cualquier momento, puede aparecer una nueva carpeta de lotes de importación automática en la carpeta de inspección. Dispondrá de su propio temporizador y su funcionamiento no dependerá de otros lotes de importación automática.</p>
+<p class="hcp3"><img src="Auto%20Import%20Demo6.bmp" alt="" width="539" height="398" border="0" class="hcp1"></p>
+<p class="hcp3">Cuando finaliza un temporizador, se bloquea y se inserta la carpeta de lotes en la cola de procesamiento de importación automática.</p>
+<p class="hcp4"><img src="Auto%20Import%20Demo7.bmp" alt="" width="524" height="523" border="0" class="hcp1"></p>
+<p class="hcp3">Se insertarán otros trabajos en la cola de procesamiento a medida que finalicen sus temporizadores.</p>
+<p class="hcp3"><img src="Auto%20Import%20Demo8.bmp" alt="" width="430" height="514" border="0" class="hcp1"></p>
+<p class="hcp3">La cola de procesamiento de importación automática se procesará por orden de llegada. En este ejemplo, se procesará todo el contenido de 06112009_AIBatch seguido del de 06112009_AIBatch2. Ya que ambos lotes de importación automática cuentan con la misma configuración de trabajo (proceden de la misma carpeta de inspección), se insertará un separador de lotes entre los dos lotes de importación automática según la configuración del trabajo AIDemo1.</p>
+<p class="hcp3">Los archivos de un lote de importación automática se procesarán mediante la iteración recursiva a través de los archivos y subcarpetas, y el procesamiento de contenidos por orden alfanumérico.</p>
+<p class="hcp3">No obstante, ya que TODOS los lotes comparten la misma cola de procesamiento de importación automática, si un lote de importación automática de una carpeta de inspección deferente era la siguiente de la cola, se insertaría un separador de lotes con independencia de las opciones de configuración de importación automática.</p>
+<p class="hcp3">Todos los lotes de la cola de procesamiento de importación automática se procesará por orden de llegada. No existe ninguna prestación de administración para esta cola. Todos los lotes de importación automática se procesarán por completo, en errores de bloqueo de secuencias.</p>
+<p class="hcp3">Una vez que se haya procesado el lote completo, los archivos originales se copiarán de forma opcional en el archivo.</p>
+<p class="Seealso"><img src="horiz_shadow_blue_sm.jpg" alt="" width="235" height="8" border="0" class="hcp1"></p>
+<p class="Seealso" style="margin-top: 0pt;">Consulte también:</p>
+<p class="Seealso" style="margin-top: 0pt; font-style: normal; font-weight: normal;"><a href="Auto_Import_error_handing.htm"><span style="font-style: normal; font-weight: normal;">Administración de errores de importación automática</span></a></p>
+<p class="Seealso" style="margin-top: 0pt; font-style: normal; font-weight: normal;"><a href="Auto_Import_Setup_dialog_box.htm" style="font-style: normal; font-weight: normal;">Cuadro de diálogo Configuración de importación automática</a></p>
+<p class="hcp4">&#160;</p>
+<p>&#160;</p>
+</body>
+</html>

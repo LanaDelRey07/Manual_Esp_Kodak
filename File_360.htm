@@ -1,0 +1,53 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>File 360</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-style:italic; }
+span.hcp2 { font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>File 360</h4>
+<p style="margin-left: 0px; color: #0000ff; font-size: 9pt;"><span style="font-size: 9pt; font-weight: normal; color: #0000ff;">E</span><span style="color: #0000ff; font-size: 9pt;">sta opción no está disponible con Capture Pro Limited Edition</span><span style="font-weight: normal; color: #0000ff;">.</span></p>
+<p>Utilice este formato de salida del sistema al producir lotes que se irán importando posteriormente en un sistema File360. También puede utilizar el formato de salida File360 para importarlos en un sistema existente KoVIS o IBS/PC Plus.</p>
+<p>En el cuadro de diálogo Configuración, especifique el <span class="hcp1">número correcto de cliente File360</span> y el <span class="hcp1">número de aplicación</span>. De forma predeterminada, el <span class="hcp1">número de cliente</span> y <span class="hcp1">el número de aplicación</span> es <span class="hcp2">1</span>.</p>
+<p>Seleccione <span class="hcp2">Una página</span> para generar un archivo (TIF, PDF o JPEG) por imagen. Seleccione <span class="hcp2">Varias páginas</span> para generar un archivo (TIF o PDF) por documento.</p>
+<p>La opción <span class="hcp2">Producir archivo de encabezados de lotes</span> transfiere información sobre el lote a los sistemas existentes KoVIS e IBS PC/Plus. &#160;Se incluyen el primero y el último de los números de documento, así como el número de documentos e imágenes del lote.</p>
+<ul style="list-style: url(smallred.gif);">
+<li class="p">
+<p>En la versión 2.0 o superior de los sistemas KoVIS y IBS/PC Plus, esta opción deberá permanecer activada.</p>
+</li>
+<li class="p">
+<p>En la versión 1.x de los sistemas IBS/PC Plus, deberá desactivarse esta opción.</p>
+</li>
+<li class="p">
+<p>En los sistemas File360, ya no es necesaria esta opción.</p>
+</li>
+</ul>
+<p>La opción <span class="hcp2">Desbloquear lote tras el proceso</span> evita que los usuarios de File360 trabajen con un lote durante la transferencia o envío de lotes. Esta opción crea y actualiza una entrada para el lote en el archivo BATCHES.INI durante el procesamiento de lotes. Se recomienda que esta opción permanezca activada.</p>
+<p>La opción <span class="hcp2">Generar imágenes en PDF</span> guardará todos los archivos de imágenes digitalizadas como archivos PDF de una o de varias páginas (sólo de imagen) en vez de con el formato de archivo TIF predeterminado.</p>
+<p>Cuando se configura un envío de una página, la opción <span class="hcp2">Utilizar formato JPG de color</span> guardará las imágenes a color digitalizadas con un escáner de Kodak a color como archivos JPEG (con la extensión de archivo “JPG”). Las imágenes en blanco y negro se guardarán como archivos TIFF G4 (con la extensión de archivo “TIF”). Por ejemplo, si digitaliza dos páginas con la generación simultánea de imágenes en blanco y negro y a color con un escáner de Kodak en Documento 1, puede generarse este lote de salida:</p>
+<p>BATCHES\BATCH001\1\00\00000001.JPG</p>
+<p>BATCHES\BATCH001\1\00\00000002.TIF</p>
+<p>BATCHES\BATCH001\1\00\00000003.JPG</p>
+<p>BATCHES\BATCH001\1\00\00000004.TIF</p>
+<p>BATCHES\BATCH001\1\00\00000005.JPG</p>
+<p>BATCHES\BATCH001\1\00\00000006.TIF</p>
+<p>BATCHES\BATCH001\1\00\00000007.JPG</p>
+<p>BATCHES\BATCH001\1\00\00000008.TIF</p>
+<p>Si no se marca la opción <span class="hcp2">Utilizar formato JPG para color</span>, todas las imágenes a color se guardarán como archivos TIFF con compresión JPEG.</p>
+<p>La opción <span class="hcp2">Codificación de texto UTF-8</span> creará registros IDX.DAT compatibles con Unicode. Esta opción debe activarse para poder generar datos de índice que contengan caracteres de idiomas de doble byte como el japonés o el chino. Si no se activa esta opción, los caracteres de idiomas de doble byte mostrarán una “?” en un editor de textos como Notepad.</p>
+<p>La opción <span class="hcp2">Crear registros híbridos</span> creará registros IDX.DAT que contengan información sobre el fotograma y el rollo de microfilm (es decir, la dirección de la imagen) de los documentos digitalizados. Esta opción sólo se aplicará cuando el software se configure para funcionar con Electronic Microimager Software (EMS).</p>
+<p class="NOTE">En esta versión del software, la opción <span class="hcp2">Crear registros híbridos</span> no está disponible. Esto se debe a que aún no se ha completado la integración con Electronic Microimager Software.</p>
+<p>Al procesar un lote, las imágenes y los datos de índice se almacenan en un subdirectorio equivalente al nombre del lote de en la ruta de acceso raíz de salida especificada en la pestaña Salida de Configuración del trabajo de</p>
+</body>
+</html>

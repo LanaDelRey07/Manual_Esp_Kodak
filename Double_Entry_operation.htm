@@ -1,0 +1,42 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Funcionamiento de entrada doble</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-weight:bold; }
+li.hcp2 { color:#0000ff; }
+p.hcp3 { color:#0000ff; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>Funcionamiento de entrada doble</h4>
+<p>Los trabajos que tienen uno o más lotes o campos de índice de documentos configurados para la entrada doble de datos se utilizan del mismo modo que otros trabajos para digitalizar documentos.</p>
+<p>Cuando se completa la digitalización del documento y el lote está preparado para la indización, el operador selecciona <span class="hcp1">Índice&gt;Índice1</span>. Esto cambia el estado del lote de Disponible a Índice1, lo que indica que el lote está preparado para la entrada del primer conjunto de valores de índice.</p>
+<p>Cuando el operador del primer índice ha introducido los valores de índice de todos los documentos, seleccionará <span class="hcp1">Índice&gt;Índice2</span>. Esto cambia el estado del lote de Índice1 a Índice2, lo que indica que el lote está ahora preparado para la entrada del segundo conjunto de valores de índice.</p>
+<p>El operador del segundo índice no verá los valores introducidos por el operador del primer índice.</p>
+<p>Si el valor introducido por el operador del segundo índice coincide con el primer valor, no será necesaria ninguna acción y continuará la indización.</p>
+<p>Si el primer valor y el segundo no coinciden, aparecerá el cuadro de diálogo <a href="Entry_resolution.htm">Resolución de entrada</a> y el operador seleccionará la entrada correcta.</p>
+<ul style="list-style: disc;">
+<li class="hcp2">
+<p class="hcp3">Si el operador de digitalización también introduce el primer conjunto de valores de índice, tendrá que seleccionar <span class="hcp1">Índice&gt;Índice1</span> inmediatamente después de seleccionar <span class="hcp1">Índice&gt;Índice2</span> cuando se complete la digitalización y la operación del primer índice.</p>
+</li>
+<li class="hcp2">
+<p class="hcp3">La comparación de los valores de Índice1 e Índice2 distingue entre mayúsculas y minúsculas. Por ejemplo "MAYÚSCULAS" no coincide con "Mayúsculas". Los ceros iniciales también son importantes. Por ejemplo, el valor 123 no coincide con 0123.</p>
+</li>
+<li class="hcp2">
+<p class="hcp3">Antes de guardar el valor, se eliminarán los espacios finales e iniciales de todos los campos de índice de entrada doble.</p>
+</li>
+<li class="hcp2">
+<p class="hcp3">Por ejemplo, si se introduce el valor “&#160;&#160;&#160;Envío&#160;&#160;&#160;&#160;”, el valor se guarda como “Envío”. Esto significa que si el Índice1 se introduce como “&#160;&#160;&#160;&#160;Envío” y el Índice2 se introduce como “Envío&#160;&#160;&#160;&#160;”, los valores coincidirán.</p>
+</li>
+</ul>
+</body>
+</html>

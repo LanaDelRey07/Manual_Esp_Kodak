@@ -1,0 +1,40 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>TIFF de una página RBE de eiStream WMS</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+
+<h4>TIFF de una página RBE de eiStream WMS</h4>
+<p style="margin-left: 0px; color: #0000ff; font-size: 9pt;">Esta opción no está disponible con Capture Pro Limited Edition.</p>
+<p>Utilice este formato de salida si desea crear lotes para su uso con archivos <a href="javascript:TextPopup(this)" id="HotSpot43158" class="glossterm">TIFF</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot43158', 'POPUP43158');
+//]]></script><span class="glosstext" id="POPUP43158" style="display: none;"> (Tagged Image File Format, formato de archivo de imágenes con etiquetas): formato de archivo gráfico de mapa de bits que se puede utilizar para imágenes en color, escala de grises y blanco y negro.</span> de una sola página RBE de eiStream WMS.</p>
+<p>El formato de salida de lotes RBE (también conocido como entrada de <a href="javascript:TextPopup(this)" id="HotSpot35194" class="glossterm">lote</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot35194', 'POPUP35194');
+//]]></script><span class="glosstext" id="POPUP35194" style="display: none;"> Conjunto de documentos o imágenes que se indexan de forma exclusiva. Una configuración de trabajo puede contener varios lotes, con hasta 999&#160;999&#160;999 documentos cada uno. El procesamiento de un lote implica su conversión a un formato de salida específico (p.&#160;ej., TIFF de una sola página, PDF o LaserFiche) y su envío a una carpeta o subdirectorio de destino de lotes. Los lotes se pueden procesar juntos o por separado.</span> rápida) de eiStream WMS genera un rango secuencial de archivos TIFF de una sola página (un archivo TIFF por <a href="javascript:TextPopup(this)" id="HotSpot44988" class="glossterm">imagen</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot44988', 'POPUP44988');
+//]]></script><span class="glosstext" id="POPUP44988" style="display: none;"> El escáner convierte las caras en imágenes. Cada imagen pertenece a un documento con un número de documento único. El software asigna un número secuencial a cada imagen en el documento. Un documento puede contener hasta 999&#160;999&#160;999 imágenes. El software distingue las imágenes procedentes del anverso o el reverso de una página. Esto permite que el software lleve a cabo un procesamiento específico de las caras (p.&#160;ej., eliminación de los reversos en blanco) cuando sea necesario. El software también distingue entre imágenes en color, escala de grises y blanco y negro, y puede realizar un procesamiento diferente entre color/escala de grises y blanco y negro. Ejemplo: El documento 250 contiene dos páginas a doble cara y genera un documento electrónico con el número 250, que contiene cuatro imágenes (1-4).</span>) o de varias páginas (un archivo TIFF por documento) por lote. Seleccione el formato de salida de lotes RBE de WMS adecuado para generar archivos TIFF de una o <a href="eiStream_WMS_RBE_Multi-Page_TIFF.htm">varias páginas</a>. Todos los archivos TIFF se encuentran en un subdirectorio con el mismo nombre que el lote.</p>
+<p><span class="hcp1">Nombre de clase</span>: (también conocido como <span style="font-style: italic;">Clase de documento</span>) se puede especificar en el <a href="Destination_options_main_page.htm">cuadro de diálogo Configuración de trabajo</a> o en base a un campo de índice a nivel de documento. Cuando se especifica en el cuadro de diálogo Configuración de trabajo, el nombre de clase se indica una vez en cada archivo DDF. Cuando se basa en un campo de índice a nivel de documento, seleccione el campo de índice de documento en la lista desplegable. El nombre de clase se indica para cada documento en el archivo DDF según el valor del campo de índice del documento.</p>
+<p><span class="hcp1">Nombre</span> <span class="hcp1">de documento</span>: tal y como se escribe en el archivo DDF, puede ser el número de documento o basarse en un campo de índice. Si se basa en un campo de índice, seleccione el campo de índice en la lista desplegable. El nombre de documento de cada documento, tal y como se escribe en el archivo DDF, es el valor del campo de índice del documento.</p>
+<p>Como el campo de índice se utiliza para el nombre de documento, por defecto no se escribirá en el archivo DDF como datos de índice (entrada #DOCIDX o DOCFIELD). Marque la casilla <span class="hcp1">Escribir campo de índice seleccionado en</span> <span class="hcp1">archivo DDF</span> si desea incluir el campo de índice de nombre de documento como datos de índice en el archivo DDF.</p>
+<p><span class="hcp1">Formato DDF</span>: puede contener indexaciones en formato de las versiones 3.1 o 4.</p>
+<p><a href="Example_Version_3.1_DDF_file.htm">Ejemplo de archivo DDF de versión 3.1</a></p>
+<p><a href="Example_Version_4_DDF_file.htm">Ejemplo de archivo DDF de versión 4</a></p>
+<p><span class="hcp1">Importar imágenes TIFF a color</span>: si utiliza el formato de la versión 4, deberá seleccionar esta opción si utiliza un escáner a color Kodak o Alaris (p.&#160;ej., un escáner i260 o i840) para la digitalización y la generación de imágenes en eiStream WMS.</p>
+<p style="color: #000000; font-weight: normal;"><span class="hcp1">Incluir campos de índice a nivel de lote</span>: si se selecciona, cualquier campo de índice de lote, tal y como se define en el software, y sus valores de datos correspondientes se escribirán en cada entrada de documento del archivo DDF.</p>
+<p class="NOTE">RBE requiere que cualquier campo de fecha y hora se genere con el formato mm/dd/aa.</p>
+&#160;
+</body>
+</html>

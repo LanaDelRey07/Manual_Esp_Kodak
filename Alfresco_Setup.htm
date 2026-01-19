@@ -1,0 +1,101 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Configuración de Alfresco</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { font-weight:bold; }
+p.hcp2 { font-weight:normal;
+color:#0000ff; }
+ol.hcp3 { list-style:decimal; }
+li.hcp4 { font-size:10pt; }
+p.hcp5 { margin-bottom:4pt;
+margin-left:24px; }
+span.hcp6 { font-weight:bold; }
+span.hcp7 { font-style:italic; }
+p.hcp8 { margin-left:48px; }
+span.hcp9 { font-size:10pt; }
+span.hcp10 { font-size:10pt;
+font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>Configuración de Alfresco</h4>
+<p class="hcp1">Nota de instalación:</p>
+<p class="hcp2">El conector de Alfresco requiere que Java Runtime esté instalado en la estación de trabajo.</p>
+<p class="hcp2">Si Java Runtime se instala una vez que Capture Pro Limited Edition ya está instalado, la ruta de Java8 Runtime se debe añadir al archivo env.info ubicado en la ruta &lt;Inicio de Capture Pro&gt;\Capture Pro\System. &lt;Inicio de Capture Pro&gt; se suele encontrar en: C:\Archivos de programa (x86)\KodakAlaris\</p>
+<p class="hcp2">Por ejemplo,</p>
+<p class="hcp2">[General]</p>
+<p class="hcp2">JAVA_HOME=C:\Archivos de programa (x86)\Java\jre8</p>
+<p class="hcp1">Pestaña Servidor</p>
+<ol class="hcp3">
+<li class="hcp4">
+<p>Seleccione una de las opciones de inicio de sesión:</p>
+</li>
+</ol>
+<ul style="list-style: url(smallred.gif);">
+<li class="hcp4">
+<p class="hcp5">Seleccione <span class="hcp6">Utilizar id. de inicio de sesión y contraseña de Windows</span> si desea acceder al servidor de Alfresco con el mismo id. de inicio de sesión de usuario y contraseña que utiliza para iniciar sesión en Windows.</p>
+</li>
+<li class="hcp4">
+<p class="hcp5">Seleccione <span class="hcp6">Utilizar cuenta de Alfresco</span> si desea acceder al servidor de Alfresco con un id. de inicio de sesión de usuario y una contraseña diferentes. Si marca esta opción, debe rellenar los campos <span class="hcp7">Id. de inicio de sesión de usuario</span> y <span class="hcp7">Contraseña</span>.</p>
+</li>
+</ul>
+<p style="margin-left: 24px;">El nombre de id. de inicio de sesión de usuario puede incluir un nombre de dominio. Si se incluye un nombre de dominio, el formato requerido por el usuario será: dominio\nombredeusuario (dominio seguido de una barra invertida y del nombre de inicio de sesión de usuario).</p>
+<ol start="2" class="hcp3">
+<li class="hcp4">
+<p>Introduzca la URL del nombre de host. El formato es: nombredehost. No es necesario introducir el esquema (http, https), solo el nombre de host &#160;(p.&#160;ej., “MyAlfrescoServer”).</p>
+</li>
+<li class="hcp4">
+<p>Introduzca el número de puerto utilizado por el servidor. Por ejemplo, al utilizar http, el puerto generalmente es 80 u 8080. Al utilizar https, el puerto generalmente es 443.</p>
+</li>
+<li class="hcp4">
+<p>Introduzca la ruta de la URL Atom. Esta es la URL que utilizará para obtener acceso a la implementación de CMIS. &#160;La URL depende de la versión del repositorio de contenidos de Alfresco que utilice. &#160;El formato es: &lt;esquema&gt;//&lt;host&gt;:&lt;puerto&gt;/&lt;ruta&gt;.</p>
+</li>
+</ol>
+<p style="margin-left: 48px; color: #0000ff;">El host y los valores de puerto siempre se indican como &lt;host&gt; y &lt;puerto&gt;. La aplicación proporcionará los valores reales.</p>
+<p class="hcp8">Por ejemplo, la ruta predeterminada de la URL Atom de Alfresco 3.x es http://&lt;host&gt;:&lt;puerto&gt;/alfresco/service/cmis.</p>
+<p class="hcp8">La ruta predeterminada de la URL Atom de Alfresco 4.0.x y 4.1.s es http://&lt;host&gt;:&lt;puerto&gt;/alfresco/cmissatom.</p>
+<p class="hcp8">Para cualquier versión, la página http://[host]:[puerto]/alfresco/service/cmis/index.html proporciona un resumen de la implementación de CMIS de Alfresco y los enlaces a todos los recursos que necesitará para usar los enlaces con CMIS.</p>
+<p class="hcp8">El botón <span class="hcp6">Prueba</span> se puede utilizar para verificar que las credenciales, el nombre de host y el puerto son correctos para establecer una conexión con su servidor Alfresco. &#160;</p>
+<ol start="5" class="hcp3">
+<li><span class="hcp9">Seleccione una carpeta para las imágenes y los metadatos que se cargarán al sitio de Alfresco. El nombre de la carpeta se crea mediante la selección de cada carpeta en la ruta, comenzando en la raíz del servidor Alfresco. Haga clic en</span> <span class="hcp10">Agregar subcarpeta…</span> <span class="hcp9">y seleccione una carpeta existente o introduzca un nuevo nombre de carpeta. Haga clic en</span> <span class="hcp10">Eliminar</span> <span class="hcp9">para borrar la última carpeta del nombre de ruta.</span></li>
+</ol>
+<p>&#160;</p>
+<p class="hcp1">Pestaña Configuración</p>
+<p>La pestaña Configuración permite la creación de carpetas en Alfresco y la asignación de valores para documentar metadatos basados en Valores de índice. Todos los índices de lotes y documentos definidos en el trabajo se pueden definir en fórmulas que describan cómo se generará el nombre de la carpeta o el valor de la columna.</p>
+<p>Estas fórmulas pueden contener una combinación de texto normal (entre comillas) y nombres de índices de lotes o documentos y valores predefinidos como, por ejemplo, número de imagen, nombre de lote y número de página. Los valores y los índices predefinidos se incluyen entre corchetes, y los nombres de índices de lotes y documentos van precedidos de BAT_IDX: y DOC_IDX: respectivamente. &#160;</p>
+<p>Por ejemplo, &lt;Nombre de lote&gt;”- digitalizado en” &lt;BAT_IDX: hora del lote&gt;. En esta fórmula, &lt;Nombre de lote&gt; se reemplazará con el nombre del lote y &lt;BAT_IDX: hora del lote&gt; se reemplazará con el valor de un índice de lote llamado hora del lote.</p>
+<p>Para configurar los destinos de imagen y la asignación de índices:</p>
+<ol class="hcp3">
+<li class="hcp4">
+<p>Introduzca una fórmula en Configuración de ubicación de la carpeta si necesita crear una carpeta en la ubicación de la carpeta de destino seleccionada. La fórmula puede incluir carpetas anidadas; se crearán carpetas intermedias cuando sea necesario. Seleccione <span class="hcp6">Configuración</span> para iniciar el editor de fórmulas. El editor de fórmulas contiene índices que se pueden añadir al hacer doble clic en el índice o mediante el botón Agregar elemento.</p>
+</li>
+</ol>
+<p style="margin-left: 60px; color: #0000ff;">Si el botón Configuración deseado está desactivado, salga de la configuración de Alfresco y seleccione el tipo de imagen correspondiente (TIFF, PDF, JPEG, etc.) para Todo, Blanco y negro o Color/Escala de grises en el cuadro de diálogo Configuración de destino.</p>
+<ol start="2" class="hcp3">
+<li class="hcp4">
+<p>Seleccione el tipo de documento que desee.&#160;Un sitio de Alfresco puede tener más de un tipo de documento. Un tipo de documento está asociado a metadatos que se muestran en la tabla.</p>
+</li>
+<li class="hcp4">
+<p>Introduzca o cree una fórmula. Para crear una fórmula, abra el editor de fórmulas haciendo clic en el botón de puntos suspensivos (…) para todos los valores que necesiten asignación. Todas las columnas requeridas deben tener un valor.</p>
+</li>
+<li class="hcp4">
+<p>Cuando la biblioteca de Alfresco esté configurada para solicitar la desprotección de los archivos antes de editarlos, podrá seleccionar <span class="hcp6">Proteger</span> <span class="hcp6">tras la carga</span> y se podrá proporcionar o generar un Comentario de protección mediante el editor de fórmulas. Si no se marca la casilla <span class="hcp6">Proteger tras la carga</span>, el archivo seguirá desprotegido.</p>
+</li>
+<li class="hcp4">
+<p>El índice predefinido denominado Número de imagen se puede iniciar en un número específico. Para ello, active la casilla de verificación <span class="hcp6">Numeración continua de imágenes desde</span> y proporcione un valor inicial.</p>
+</li>
+<li class="hcp4">
+<p>Haga clic en <span class="hcp6">Aceptar</span> cuando haya terminado.</p>
+</li>
+</ol>
+</body>
+</html>

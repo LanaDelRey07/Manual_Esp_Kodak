@@ -1,0 +1,114 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Acerca de la dirección de imagen</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+ul.hcp1 { list-style:disc; }
+span.hcp2 { font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>Acerca de la dirección de imagen</h4>
+<p>La dirección de imagen le permite crear contadores dentro de la configuración de trabajo para cada lote, documento y página. Estos contadores crearán una dirección de imagen única para cada imagen a medida que se digitaliza. Dependiendo de la configuración, la dirección de imagen contendrá una identificación de su lote, su documento y su propio número dentro del lote, junto con un valor fijo, como una fecha o nombre de ubicación.</p>
+<p>Para configurar el trabajo para la dirección de imagen, haga clic en el nombre del escáner bajo en la pestaña Captura del <a href="Job_Setup_dialog_box.htm">cuadro de diálogo Configuración de trabajo</a>. Si el escáner no tiene capacidades de dirección de imagen o impresión, esta pestaña no se mostrará.</p>
+<p>&#160;A continuación, se incluyen directrices generales para la configuración de la dirección de imagen.</p>
+<p>&#160;El formato de dirección de imagen está compuesto por cuatro campos de dirección de imagen:</p>
+<ul class="hcp1">
+<li class="p">
+<p><span class="hcp2">Campo</span> <span class="hcp2">fijo</span>: campo estático que contiene texto ASCII que no aumenta ni cambia durante la digitalización.</p>
+</li>
+<li class="p">
+<p><span class="hcp2">Nivel</span> <span class="hcp2">3</span>: contador asociado con la parte numérica del nombre de lote en el software. Siempre que se digitalice una página de Nivel 3, el software creará automáticamente un nuevo lote y descartará la página de Nivel 3.</p>
+</li>
+<li class="p">
+<p><span class="hcp2">Nivel</span> <span class="hcp2">2</span>: contador asociado al número de documento del lote actual en el software. Siempre que se digitalice una página de Nivel 2, el software creará automáticamente un documento nuevo.</p>
+</li>
+<li class="p">
+<p><span class="hcp2">Nivel</span> <span class="hcp2">1</span>: contador asociado al número de página del documento actual en el software. Siempre que se digitalice una página de Nivel 1, el software adjuntará las imágenes de la página al documento actual.</p>
+</li>
+</ul>
+<p><span class="hcp2">Longitud</span>: le permite especificar la longitud de cada campo de dirección de imagen. La longitud máxima para cada campo de dirección de imagen es 9. La longitud combinada de todos los campos de dirección de imagen no puede superar los 27 caracteres. Por ello, la longitud de dirección de imagen máxima es de 30 caracteres, con un punto (.) como delimitador entre los distintos campos. Introduzca un valor 0 para desactivar un campo de dirección de imagen. Si el valor predeterminado de todas las longitudes de los campos de imagen es 0, la dirección de imagen quedará desactivada en el escáner.</p>
+<p>Para un formato de dirección de imagen de Nivel 2 Offset, especifique una longitud de Nivel 2 y establezca la longitud de Nivel 1 en 0. Para un formato de dirección de imagen de Nivel 3 Offset, especifique una longitud de Nivel 3 y Nivel 2, y establezca la longitud de Nivel 1 en 0. No se recomienda el uso de formatos de dirección de imagen de Nivel 2 y Nivel 3 Offset. Aunque los formatos de dirección de imagen Offset (muy extendidos entre los clientes de HVCS y los escáneres <span style="font-style: italic;">Kodak</span> de alto volumen anteriores) son compatibles con los escáneres de la serie i800, tienen un comportamiento distinto con los escáneres de alto volumen actuales (p.&#160;ej., el escáner 9520):</p>
+<ul class="hcp1">
+<li class="p">
+<p>El valor Nivel 1 no se mantiene ni se contiene en los datos de encabezado de la imagen.</p>
+</li>
+<li class="p">
+<p>Siempre que inicie o active el escáner con un formato de dirección de imagen Offset, la dirección de imagen del escáner estará en Nivel 2. A menos que el operador del escáner modifique la dirección de imagen a Nivel 1 mediante el panel de control del operador, la siguiente página que se digitalice será una página de Nivel 2, lo que creará un documento nuevo en el software. Como resultado, el número de documento y la dirección de imagen del escáner no estarán sincronizados.</p>
+</li>
+<li class="p">
+<p>La funcionalidad de impresión del escáner permite que los campos de dirección de imagen individuales se impriman y el formato de dirección de imagen se ha ampliado de 12 caracteres a 27, de modo que ya no es necesario utilizar la dirección de imagen Offset.</p>
+</li>
+</ul>
+<p><span class="hcp2">Nivel a seguir</span>: especifique el nivel de imagen que se asignará a la siguiente página digitalizada para cada nivel de dirección de imagen. Los valores posibles son Nivel 1, Nivel 2 y Nivel 3. El Nivel 1 es el valor predeterminado para todas las reglas Nivel a seguir. Si no se ha definido el campo de dirección de imagen de Nivel 2 o Nivel 3, puede que no sea posible especificar la regla de Nivel a seguir. Sin embargo, siempre es posible especificar el Nivel a seguir Nivel 1.</p>
+<p style="font-weight: normal;">Ejemplo:</p>
+<p>Para el procesamiento de reclamaciones sanitarias, cada página digitalizada (es decir, el formulario de reclamación) forma su propio documento. Sin embargo, en ocasiones habrá formularios de reclamación que estarán acompañados por ciertos formularios de correspondencia o documentación adicional. En esta aplicación, debe definir una dirección de imagen de Nivel 2 con las siguientes reglas de Nivel a seguir:</p>
+<ul class="hcp1">
+<li class="p">
+<p>Nivel 2 seguido de Nivel 2</p>
+</li>
+<li class="p">
+<p>Nivel 1 seguido de Nivel 1</p>
+</li>
+</ul>
+<p>De este modo, se creará un nuevo documento de forma efectiva en el software para cada página digitalizada. Cuando sea necesario digitalizar un formulario de reclamación de excepción, el operador del escáner pulsará la tecla Nivel en el panel de control del escáner para establecer el nivel de dirección de imagen como Nivel 1 tras haber digitalizado el formulario de reclamación. A continuación, se digitalizarán las páginas de correspondencia. Una vez completado este proceso, se debe pulsar la tecla Nivel de nuevo para establecer el nivel de dirección de imagen como Nivel 2 para la digitalización normal.</p>
+<p><span class="hcp2">Valor del campo fijo</span>: especifica el valor predeterminado de la parte del campo fijo de la dirección de imagen. Puede introducir el valor del campo fijo (entre comillas dobles “”) o seleccionar <span class="hcp2">Configuración</span> para acceder al cuadro de diálogo Configuración del valor del campo fijo. La parte izquierda del cuadro de diálogo contiene una lista de los valores predefinidos que puede utilizar para crear la fórmula del campo fijo. El valor del campo fijo puede consistir en uno o más valores predefinidos tal y como se especifican en la fórmula. El número total de caracteres de la fórmula no puede superar la longitud definida para el campo fijo.</p>
+<p>Para configurar una fórmula del campo fijo:</p>
+<ol style="list-style: decimal;">
+<li class="p">
+<p>Seleccione un valor predefinido del cuadro de lista.</p>
+</li>
+<li class="p">
+<p>Haga clic en Añadir elemento.</p>
+</li>
+<li class="p">
+<p>Repita los pasos 1 y 2 hasta que haya completado la fórmula.</p>
+</li>
+</ol>
+<p>Seleccione <span class="hcp2">Eliminar elemento</span> para eliminar el último valor predefinido que se haya añadido. Eliminar fórmula elimina toda la fórmula del campo fijo. También puede utilizar una sintaxis de subcadena especial, enmarcada por corchetes, para conservar una parte del valor predefinido (p.&#160;ej., [1,4]). Consulte la sección “Pestaña Configuración de indexación” que aparece posteriormente en este capítulo para obtener más información y ejemplos de la sintaxis de subcadena para la fórmula. También puede crear una fórmula combinando valores predefinidos con un valor de cadena introducido de forma manual.</p>
+<p><span class="hcp2">Eliminar las páginas de Nivel 2</span>: elimina automáticamente las páginas de Nivel 2 que se hayan digitalizado. Esta opción es útil cuando se ha utilizado una página de parche de Nivel 2 como separador de documentos.</p>
+<p><span class="hcp2">Establecer dirección de imagen en nuevo lote</span>: define el valor de dirección de imagen cuando se crea un nuevo lote en el software de forma manual. Esta opción no afecta a la dirección de imagen cuando se crean lotes automáticamente en el software (p.&#160;ej., separación por página en blanco, separación por código de barras). Por defecto, el valor predeterminado de dirección de imagen de un nuevo lote será el siguiente:</p>
+<ul class="hcp1">
+<li class="p">
+<p>Campo fijo: el valor predeterminado tal y como se define en este cuadro de diálogo.</p>
+</li>
+<li class="p">
+<p>Nivel 3: la parte del número de lote del nombre de lote del software (p.&#160;ej., el valor 19 si el nombre del lote es Batch019).</p>
+</li>
+<li class="p">
+<p>Nivel 2: el número de documento del software para el primer documento del lote.</p>
+</li>
+<li class="p">
+<p>Nivel 1: 0 si el formato de la dirección de imagen es Nivel 2 o Nivel 3; 1 si el formato de dirección de imagen es Nivel 1.</p>
+</li>
+</ul>
+<p>Además, si el usuario cuenta con suficientes privilegios, podrá sobrescribir el valor de dirección de imagen predeterminado cuando se cree el lote.</p>
+<p><span class="hcp2">Establecer dirección de imagen al iniciar el escáner</span>: vuelve a sincronizar automáticamente la dirección de imagen del escáner con el lote de digitalización actual del software cada vez que se inicia el escáner. El valor de dirección de imagen se establece como el valor que debe tener la dirección de imagen para la siguiente página digitalizada. Esta opción solo está disponible cuando la opción Establecer dirección de imagen en nuevo lote está activada. Cuando se vuelve a sincronizar la dirección de imagen del escáner, los campos de dirección del escáner se establecen de la siguiente forma:</p>
+<ul class="hcp1">
+<li class="p">
+<p>Campo fijo: permanece igual al valor del escáner actual.</p>
+</li>
+<li class="p">
+<p>Nivel 3: la parte del número de lote del nombre de lote del software.</p>
+</li>
+<li class="p">
+<p>Nivel 2: el número de documento del software actual.</p>
+</li>
+<li class="p">
+<p>Nivel 1: el número de páginas en el documento actual si el formato de dirección de imagen es Nivel 2 o Nivel 3; el número de páginas del documento actual + 1 si el formato de dirección de imagen es Nivel 1.</p>
+</li>
+</ul>
+<p class="NOTE">La opción Establecer dirección de imagen al iniciar el escáner no se recomienda cuando se realiza una digitalización simultánea. Esto se debe a que el software no mantiene correctamente el número de páginas del documento actual durante una digitalización simultánea. Como resultado, la parte de Nivel 1 de la dirección de imagen puede perder fácilmente la sincronización.</p>
+<p>Cuando se activa <span class="hcp2">Establecer dirección de imagen al iniciar el escáner</span>, la opción Establecer dirección de imagen del menú Escáner se desactiva. Esto se debe a que cualquier cambio de dirección de imagen que realice la opción Establecer dirección de imagen se sobrescribirá cuando se reinicie el escáner. La opción Nuevo lote empieza con el contador igual a: define el Contador secuencial del escáner cada vez que se crea un lote en el software de forma manual. Esta opción no afecta al Contador secuencial cuando se crean lotes automáticamente en el software (p.&#160;ej., separación por página en blanco, separación por código de barras). Cuando active esta opción, especifique el valor de inicio.</p>
+<p><span class="hcp2">Mostrar/imprimir formato</span>: especifica el formato de los campos de dirección de imagen siempre que la dirección de imagen se muestre en el panel de control del operador del escáner o se imprima en una página digitalizada. Las opciones posibles son Mostrar ceros delanteros (es decir, rellenar con ceros), Mostrar espacios delanteros (es decir, rellenar con espacios) o No rellenar.</p>
+<p>&#160;</p>
+</body>
+</html>

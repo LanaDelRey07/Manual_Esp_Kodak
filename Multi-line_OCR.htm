@@ -1,0 +1,205 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>OCR de varias líneas</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-size:10pt;
+font-weight:bold; }
+span.hcp2 { font-size:10pt; }
+p.hcp3 { font-weight:bold; }
+tr.hcp4 { vertical-align:top; }
+td.hcp5 { border:Solid 1px #000000;
+padding-right:10px;
+padding-left:10px; }
+td.hcp6 { border-top:Solid 1px #000000;
+border-right:Solid 1px #000000;
+border-bottom:Solid 1px #000000;
+padding-right:10px;
+padding-left:10px; }
+td.hcp7 { border-left:Solid 1px #000000;
+border-right:Solid 1px #000000;
+border-bottom:Solid 1px #000000;
+padding-right:10px;
+padding-left:10px; }
+td.hcp8 { border-right:Solid 1px #000000;
+border-bottom:Solid 1px #000000;
+padding-right:10px;
+padding-left:10px; }
+p.hcp9 { color:#0000ff; }
+span.hcp10 { font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+
+<h4>OCR de varias líneas</h4>
+<p>Cuando el texto en una zona de <a href="javascript:TextPopup(this)" id="HotSpot55671" class="glossterm">OCR</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot55671', 'POPUP55671');
+//]]></script><span class="glosstext" id="POPUP55671" style="display: none;"> (Optical Character Recognition, reconocimiento óptico de caracteres): proceso de reconocimiento de caracteres impresos mediante una aplicación de software.</span> ocupe más de una línea, el software insertará el carácter de intercalación (^) entre cada línea de datos. El resultado es una cadena delimitada de texto OCR que se puede dividir en varios campos de índice. Por ejemplo:</p>
+<p>&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;John Doe^55 Elm St.^En cualquier lugar, EE. UU.^55555</p>
+<p>Como resultado, se podría utilizar lo siguiente como valores predeterminados para los cuatro campos de índice de datos:</p>
+<table style="border-collapse: separate; border-collapse: separate;" cellspacing="0" width="100%" border="1">
+<col style="width: 25.377%;">
+<col style="width: 74.623%;">
+<tr>
+<td><span class="hcp1">Valor predeterminado</span></td>
+<td><span class="hcp1">Valor real</span></td>
+</tr>
+<tr>
+<td><span class="hcp2">&lt;OCR_Address&gt;[1; “^”]</span></td>
+<td><span class="hcp2">John Doe &lt;OCR_Address:[1,'^']&gt;</span></td>
+</tr>
+<tr>
+<td><span class="hcp2">&lt;OCR_Address&gt;[2; “^”]</span></td>
+<td><span class="hcp2">55 Elm St. &lt;OCR_Address:[2,'^']&gt;</span></td>
+</tr>
+<tr>
+<td><span class="hcp2">&lt;OCR_Address&gt;[3; “^”]</span></td>
+<td><span class="hcp2">En cualquier lugar, EE. UU. &lt;OCR_Address:[3,'^']&gt;</span></td>
+</tr>
+<tr>
+<td><span class="hcp2">&lt;OCR_Address&gt;[4; “^”]</span></td>
+<td><span class="hcp2">55555 &lt;OCR_Address:[4,'^']&gt;</span></td>
+</tr>
+<tr>
+<td><span class="hcp2">Zona OCR con el nombre</span></td>
+<td>&#160;</td>
+</tr>
+<tr>
+<td>
+<p><span class="hcp2">Dirección</span></p>
+</td>
+<td>&#160;</td>
+</tr>
+<tr>
+<td><span class="hcp2">John Doe</span></td>
+<td>&#160;</td>
+</tr>
+<tr>
+<td><span class="hcp2">55 Elm St.</span></td>
+<td>&#160;</td>
+</tr>
+<tr>
+<td><span class="hcp2">En cualquier lugar, EE. UU.</span></td>
+<td>&#160;</td>
+</tr>
+<tr>
+<td><span class="hcp2">55555</span></td>
+<td>&#160;</td>
+</tr>
+</table>
+<p>&#160;</p>
+<p class="hcp3">Sintaxis de máscara</p>
+<p>A continuación se presentan los valores de sintaxis de máscara y algunos ejemplos de uso.</p>
+<table cellspacing="0" width="76.508%">
+<col style="width: 15.019%;">
+<col style="width: 80.369%;">
+<tr class="hcp4">
+<td style="width:15.019%;" class="hcp5">
+<p>A</p>
+</td>
+<td style="width:80.369%;" class="hcp6">
+<p>Estrictamente alfanumérica (no se permiten los símbolos como: - _ ( ) + …).</p>
+</td>
+</tr>
+<tr class="hcp4">
+<td style="width:15.019%;" class="hcp7">
+<p>9</p>
+</td>
+<td style="width:80.369%;" class="hcp8">
+<p>Estrictamente numérica (no se permiten los símbolos como: - _ ( ) + …).</p>
+</td>
+</tr>
+<tr class="hcp4">
+<td style="width:15.019%;" class="hcp7">
+<p>X</p>
+</td>
+<td style="width:80.369%;" class="hcp8">
+<p>Numérica o alfanumérica (pero no se permiten los símbolos como: - _ ( ) + …).</p>
+</td>
+</tr>
+<tr class="hcp4">
+<td style="width:15.019%;" class="hcp7">
+<p>?</p>
+</td>
+<td style="width:80.369%;" class="hcp8">
+<p>Cualquiera (se incluyen los espacios y los símbolos especiales).</p>
+</td>
+</tr>
+<tr class="hcp4">
+<td style="width:15.019%;" class="hcp7">
+<p>D,M, A</p>
+</td>
+<td style="width:80.369%;" class="hcp8">
+<p>Caracteres de fecha. La máscara para una fecha juliana es AADDD.</p>
+</td>
+</tr>
+<tr class="hcp4">
+<td style="width:15.019%;" class="hcp7">
+<p>HH,hh,mm,ss,tt</p>
+</td>
+<td style="width:80.369%;" class="hcp8">
+<p>HH = 24 horas, hh = 12 horas, mm = minutos, ss = segundos, tt = AM/PM.</p>
+<p>&#160;</p>
+</td>
+</tr>
+<tr class="hcp4">
+<td style="width:15.019%;" class="hcp7">
+<p>“TEXTO FIJO”</p>
+</td>
+<td style="width:80.369%;" class="hcp8">
+<p>Cualquier información entre comillas es un valor fijo necesario.</p>
+</td>
+</tr>
+</table>
+<p>&#160;</p>
+<p class="hcp9">Los caracteres de la sintaxis de máscara A y X pueden estar en minúsculas o en mayúsculas. Los caracteres de la sintaxis de máscara de fecha (D,M,A) deben estar en mayúsculas.</p>
+<p class="hcp3">Ejemplo</p>
+<table cellspacing="0" width="76.252%">
+<col style="width: 20.959%;">
+<col style="width: 79.041%;">
+<tr class="hcp4">
+<td style="width:20.959%;" class="hcp5">
+<p>9(4) o 9999</p>
+</td>
+<td style="width:79.041%;" class="hcp6">
+<p>para un campo numérico de cuatro caracteres.</p>
+</td>
+</tr>
+<tr class="hcp4">
+<td style="width:20.959%;" class="hcp7">
+<p>A(4) o AAAA</p>
+</td>
+<td style="width:79.041%;" class="hcp8">
+<p>para un campo de texto alfabético de cuatro caracteres.</p>
+</td>
+</tr>
+<tr class="hcp4">
+<td style="width:20.959%;" class="hcp7">
+<p>DDMMAAAA</p>
+</td>
+<td style="width:79.041%;" class="hcp8">
+<p>para un campo de fecha de seis caracteres en formato de día, mes y año.</p>
+</td>
+</tr>
+<tr class="hcp4">
+<td style="width:20.959%;" class="hcp7">
+<p>999”-“ 99”-“ 9999</p>
+</td>
+<td style="width:79.041%;" class="hcp8">
+<p>para un número de la Seguridad Social delimitado.</p>
+</td>
+</tr>
+</table>
+<p>&#160;</p>
+<p class="hcp9">Si el valor de campo de índice debe coincidir exactamente con la <span class="hcp10">máscara de entrada</span>, asegúrese de que la <span class="hcp10">longitud mínima</span> especificada sea igual al número de caracteres representados por la máscara. Por ejemplo, si la máscara de entrada es AA9(6), establezca la longitud mínima en 8.</p>
+<p class="Seealso" style="margin-top: 0pt; color: #0000ff;">&#160;</p>
+</body>
+</html>

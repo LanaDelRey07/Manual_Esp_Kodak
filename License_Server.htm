@@ -1,0 +1,34 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Servidor de licencia</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+li.hcp1 { font-size:10pt; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>Servidor de licencia</h4>
+<p>El servidor de licencia proporciona licencias a petición a estaciones de trabajo de cliente de Network Edition. Se trata de una función opcional de Network Edition y se puede proseguir el uso de licencias con clave de protección junto con el resto de funciones descritas en esta sección.</p>
+<p>Para trabajar sin llaves de protección y obtener una licencia del servidor de licencia, el usuario solo tiene que desenchufar las llaves y reiniciar el cliente. Durante el inicio, si el cliente no detecta ninguna mochila, solicitará una licencia al servidor automáticamente.</p>
+<p>Las licencias se solicitan y renuevan inadvertidamente y de forma automática. Se informará al usuario solo en caso de error.</p>
+<p>Al recibir una solicitud de licencia, el servidor de licencia buscará una licencia disponible. El servidor de licencia mantiene un conjunto de licencias en varios niveles del escáner. Cuando el servidor de licencia recibe una solicitud de licencia, buscará en la tabla de licencias una que coincida exactamente con el nivel de escáner solicitado.</p>
+<ul style="list-style: url(smallred.gif);">
+<li class="hcp1">Si no hay ninguna licencia disponible, el servidor de licencia concede la siguiente licencia con el nivel más alto. Las licencias se conceden con el siguiente orden de jerarquía: A, B, Indexación, C, D, DX, E, F, G. Por tanto, si se han concedido todas las licencias A, se responde a otra solicitud de licencia A con una licencia B o superior.</li>
+<li class="hcp1">Las solicitudes de licencia desde Importación automática pueden ocasionar la concesión de una licencia de tipo Importación automática (que solo permite Importación automática) o una licencia E o superior (que permite Importación automática además de habilitar los escáneres correspondientes).</li>
+<li class="hcp1">
+<p style="line-height: 150%;">Si no hay ninguna licencia disponible, se producirá un error en la solicitud.</p>
+</li>
+</ul>
+<p>Una vez que el cliente (o el servidor de salida) recibe una licencia, la renovará periódicamente de forma automática. Los administradores pueden supervisar las licencias disponibles y las horas de concesión y caducidad mediante el panel de control de Capture Pro. En ocasiones, si la estación de trabajo entra en modo de suspensión, la renovación de licencia puede no llevarse a cabo. En ese caso, aparecerá un mensaje en el que se informará del error en la renovación de licencia, pero se obtendrá una nueva licencia automáticamente al hacer clic en Aceptar. Habitualmente, los clientes renuevan sus licencias inadvertidamente en segundo plano.</p>
+<p>Cada licencia lleva asociada un tiempo de concesión determinado. Si no se renueva en ese tiempo, el cliente no funcionará. El tiempo de concesión actual está establecido en 10 minutos. El cliente seguirá funcionando durante este periodo de tiempo y mostrará advertencias del inminente vencimiento de la licencia.</p>
+<p>Si la licencia no se renueva debido a errores en la comunicación u otros problemas esporádicos, solo será necesario aceptar los mensajes de error y el cliente obtendrá una nueva licencia automáticamente. Algunos errores podrían requerir el reinicio de la aplicación.</p>
+</body>
+</html>

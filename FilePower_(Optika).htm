@@ -1,0 +1,68 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>FilePower (Optika)</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-weight:bold; }
+ul.hcp2 { list-style:url(smallred.gif); }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+
+<h4>FilePower (Optika)</h4>
+<p style="margin-left: 0px; color: #0000ff; font-size: 9pt;"><span style="color: #0000ff; font-size: 9pt;">Esta opción no está disponible con Capture Pro Limited Edition</span><span style="font-weight: normal; color: #0000ff;">.</span></p>
+<p>El formato de salida por lotes de FilePower genera imágenes <a href="javascript:TextPopup(this)" id="HotSpot33976" class="glossterm">TIFF</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot33976', 'POPUP33976');
+//]]></script><span class="glosstext" id="POPUP33976" style="display: none;"> (Tagged Image File Format, formato de archivo de imágenes con etiquetas): formato de archivo gráfico de mapa de bits que se puede utilizar para imágenes en color, escala de grises y blanco y negro.</span> de una sola página, un archivo de datos y un archivo de acciones con el comando de importación en el campo de comandos. Esto permite que los lotes procesados con el formato de salida de lotes FilePower se importe a FilePower usando FPtransact para Fpmulti. A continuación se describe el resultado obtenido por Capture Software Pro cuando se utiliza el formato de salida de lotes FilePower.</p>
+<p>El formato de salida de lotes FilePower creará un subdirectorio en el directorio de exportación raíz. Este directorio tendrá el mismo nombre que el lote de Capture Pro Software actual. Las imágenes TIFF se colocarán en este directorio, y se nombrarán empezando por 00000000.tif hasta 99999999.tif. &#160;</p>
+<p>El archivo de datos también se ubicará en el subdirectorio del lote. El usuario puede definir el nombre del archivo de datos pero no su extensión, que siempre será .lst. El nombre predeterminado es DATAFILE.</p>
+<p><span class="hcp1">Ubicación del archivo de acciones</span>: el archivo de acciones puede ubicarse en el subdirectorio Batch o en el directorio Export. El archivo de acciones siempre tendrá la extensión .tra.</p>
+<ul class="hcp2">
+<li class="p-Bullet">
+<p class="Bullet"><span class="hcp1">Directorio de exportación</span>: si se coloca en este directorio, el archivo de acciones tendrá el mismo nombre que el lote de Capture Pro Software. Por ejemplo, si se crea un archivo de acciones de FilePower Action en el directorio Export y se procesa un lote denominado <span style="font-style: italic;">LOTE029</span>, el archivo de acciones se denominará LOTE029.TRA.</p>
+</li>
+<li class="p-Bullet">
+<p class="Bullet"><span class="hcp1">Subdirectorio de lote</span>: si se coloca en este subdirectorio, el usuario podrá definir el nombre del archivo de acciones, aunque el nombre predeterminado será ACTFILE.</p>
+</li>
+<li class="p-Bullet">
+<p class="Bullet"><span class="hcp1">Nombre del archivo de acciones, Nombre del archivo datos, Nombre del trabajo y Nombre de la subcarpeta</span>: todos deben definirse antes de poder procesar un lote. Cuando cambie sus nombres no será necesario introducir las extensiones, ya que si lo hace la extensión aparecerá dos veces al final del nombre. Nombre del trabajo y Nombre de la subcarpeta no tienen valores predeterminados, por lo que será necesario asignarles un valor antes de procesar el lote. La longitud máxima del nombre de archivo de datos es 255 caracteres, incluyendo no sólo el nombre del archivo de datos sino también la ruta completa al directorio de salida de lotes. La longitud máxima del Nombre del trabajo es de 15 caracteres, y la longitud máxima del Nombre de subcarpeta es 30.</p>
+</li>
+<li class="p-Bullet">
+<p class="Bullet"><span class="hcp1">Delimitador de campos de archivo de datos</span>: el valor predeterminado es “~” (es decir, una virgulilla). &#160;</p>
+</li>
+</ul>
+<p class="NOTE" style="margin-left: 48px;">Si selecciona comillas dobles o simples como delimitadores (" o '), se deberán escribir dos delimitadores entre cada campo de archivo de datos (es decir, los delimitadores de campo de comilla simple deben escribirse siempre como '' y los delimitadores de campo de comillas dobles como "").</p>
+<ul class="hcp2">
+<li class="p-Bullet">
+<p class="Bullet"><span class="hcp1">Eliminar objeto</span>: el valor predeterminado es 1 (la casilla de verificación está seleccionada).</p>
+</li>
+<li class="p-Bullet">
+<p class="Bullet"><span class="hcp1">Objeto de texto completo</span>: el valor predeterminado es 0 (la casilla de verificación no está seleccionada).</p>
+</li>
+<li class="p-Bullet">
+<p class="Bullet"><span class="hcp1">Objeto de verificación de texto completo</span>: el valor predeterminado es 0 (la casilla de verificación no está seleccionada). &#160;</p>
+</li>
+</ul>
+<p class="NOTE">Ninguno de los dos campos de archivo de acción Comando y Tipo de objeto puede definirlos el usuario, el campo Comando siempre es de importación y el campo Tipo de objeto siempre es TIFF.</p>
+<p><span class="hcp1">Asignación de campo de índice de carpeta/<a href="javascript:TextPopup(this)" id="HotSpot38494" class="glossterm">documento</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot38494', 'POPUP38494');
+//]]></script><span class="glosstext" id="POPUP38494" style="display: none;"> Un documento en papel es una colección de páginas, mientras que un documento electrónico es una colección de imágenes. Un documento que contiene diversas páginas se denomina documento de varias páginas (p.&#160;ej., una carpeta de archivos o un artículo). Un documento que contiene solo una página se denomina documento de una sola página (p.&#160;ej., un cheque). Al principio, todos los documentos están en papel y cambian a formato electrónico tras digitalizarlos; el software asigna a cada documento un número de documento electrónico exclusivo. Este número de documento es una referencia cruzada con los datos de índice que se pueden cargar en cualquier sistema de gestión de documentos.</span></span>: FilePower tiene dos tipos de campos de índice: Carpeta y Documento. Cuando selecciona el botón Asignación de campo de índice de carpeta o documento, se abre el cuadro de diálogo Asignación de campo de índice de carpeta o documento, en el que se muestran todos los campos de índice de documentos de Capture Software Pro. Junto a cada nombre de campo hay dos botones radiales llamado Carpeta y Documento. En función del botón que seleccione se escribirá ese campo en la sección correspondiente del archivo de datos. Si los campos de índice de documentos van a escribirse en campos de índice de carpeta en el archivo de datos, se escribirán en el orden en el que se introdujeron en Capture Software Pro en la pestaña Índice o el cuadro de diálogo Configuración del trabajo, e irán después de los campos de índice de lotes. El número total de campos de índice de Capture Software (lote o documento) que pueden escribirse en los campos de índice de carpeta del archivo datos no puede exceder cuatro. Igualmente, el número total de campos de índice de documentos de Capture Software que pueden escribirse en los campos de índice de documentos del archivo de datos tampoco puede exceder ocho. Si se asignan más de ocho, se producirá un error en el tiempo de procesamiento del lote o cuando intente salir del cuadro de diálogo Configuración de salida por lotes de FilePower (Optika).</p>
+<ul class="hcp2">
+<li class="p-Bullet">
+<p class="Bullet"><span class="hcp1">Carpeta</span>: todos los campos de índice de lotes de Capture Pro Software introducidos se escribirán en el archivo de datos como campos de índice de carpetas en el mismo orden en que se introdujeron en Capture Pro Software (es decir, el primer campo de índice de lote de Capture Pro Software se escribe como el primer campo de índice de carpeta en el archivo de datos). Un máximo de ocho. Se pueden definir los campos de índice de carpeta. Si se declaran más de ocho campos de índice de lotes en Capture Pro Software, se producirá un error durante el procesamiento del lote.</p>
+</li>
+<li class="p-Bullet">
+<p class="Bullet"><span class="hcp1">Documento</span>: de forma predeterminada, todos los campos de índice de documentos de Capture Pro Software introducidos se escriben en el archivo de datos como campos de índice de documento en el mismo orden en el que se introdujeron en Capture Pro Software. Sin embargo, es posible escribir los campos de índice de documentos de Capture Pro Software en el archivo de datos como campos de índice de carpeta.</p>
+</li>
+</ul>
+<p>&#160;</p>
+</body>
+</html>

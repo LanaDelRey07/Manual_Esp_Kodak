@@ -1,0 +1,300 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Formatos de fecha y hora de entrada</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { font-weight:bold; }
+tr.hcp2 { vertical-align:top; }
+td.hcp3 { padding-right:10px;
+padding-left:10px; }
+td.hcp4 { border-right:Solid 1px #000000;
+padding-right:10px;
+padding-left:10px; }
+span.hcp5 { font-style:italic; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>Formatos de fecha y hora de entrada</h4>
+<p class="hcp1">T&lt;formatodefechayhora&gt;</p>
+<p>formatodefechayhora es una expresión de cadena de texto del valor fecha/hora. La sintaxis puede ser uno de los siguientes elementos o una combinación de ellos:</p>
+<table cellspacing="0" width="100%">
+<col style="width: 6.782%;">
+<col style="width: 93.218%;">
+<tr class="hcp2">
+<td style="width:6.782%;" class="hcp3">
+<p>&#160;aaaa</p>
+</td>
+<td style="width:93.218%;" class="hcp4">
+<p>año (100 - 9999)</p>
+</td>
+</tr>
+<tr class="hcp2">
+<td style="width:6.782%;" class="hcp3">
+<p>aa</p>
+</td>
+<td style="width:93.218%;" class="hcp4">
+<p>año (00-99, en el caso de 00-79 significa 2000-2079 y en el de 80-99 significa 1980-1999)</p>
+</td>
+</tr>
+<tr class="hcp2">
+<td style="width:6.782%;" class="hcp3">
+<p>MM</p>
+</td>
+<td style="width:93.218%;" class="hcp3">
+<p>mes (00 - 12)</p>
+</td>
+</tr>
+<tr class="hcp2">
+<td style="width:6.782%;" class="hcp3">
+<p>dd</p>
+</td>
+<td style="width:93.218%;" class="hcp4">
+<p>día del mes (00-31, fecha válida cuando el año y mes están disponibles)</p>
+</td>
+</tr>
+<tr class="hcp2">
+<td style="width:6.782%;" class="hcp3">
+<p>DDD</p>
+</td>
+<td style="width:93.218%;" class="hcp4">
+<p>día del año (00-366, fecha válida cuando el año y mes están disponibles)</p>
+</td>
+</tr>
+<tr class="hcp2">
+<td style="width:6.782%;" class="hcp3">
+<p>HH</p>
+</td>
+<td style="width:93.218%;" class="hcp4">
+<p>hora (00 - 23)</p>
+</td>
+</tr>
+<tr class="hcp2">
+<td style="width:6.782%;" class="hcp3">
+<p>hh</p>
+</td>
+<td style="width:93.218%;" class="hcp4">
+<p>hora (01-12)</p>
+</td>
+</tr>
+<tr class="hcp2">
+<td style="width:6.782%;" class="hcp3">
+<p>mm</p>
+</td>
+<td style="width:93.218%;" class="hcp4">
+<p>minuto (00 - 59)</p>
+</td>
+</tr>
+<tr class="hcp2">
+<td style="width:6.782%;" class="hcp3">
+<p>ss</p>
+</td>
+<td style="width:93.218%;" class="hcp4">
+<p>segundo (00-59)</p>
+</td>
+</tr>
+<tr class="hcp2">
+<td style="width:6.782%;" class="hcp3">
+<p>TT</p>
+</td>
+<td style="width:93.218%;" class="hcp4">
+<p>am/pm</p>
+</td>
+</tr>
+<tr class="hcp2">
+<td style="width:6.782%;" class="hcp3">
+<p>T</p>
+</td>
+<td style="width:93.218%;" class="hcp4">
+<p>A/P</p>
+</td>
+</tr>
+<tr class="hcp2">
+<td style="width:6.782%;" class="hcp3">
+<p>tt</p>
+</td>
+<td style="width:93.218%;" class="hcp4">
+<p>am/ pm</p>
+</td>
+</tr>
+<tr class="hcp2">
+<td style="width:6.782%;" class="hcp3">
+<p>t</p>
+</td>
+<td style="width:93.218%;" class="hcp4">
+<p>a/p</p>
+</td>
+</tr>
+<tr class="hcp2">
+<td style="width:6.782%;" class="hcp3">
+<p>"texto"</p>
+</td>
+<td style="width:93.218%;" class="hcp4">
+<p>texto&#160;es una cadena de texto fijo.</p>
+</td>
+</tr>
+</table>
+<p>&#160;</p>
+<p>Los siguientes elementos de fecha/hora no pueden repetirse en formatodefechayhora. Por ejemplo, si ha seleccionado <span style="font-weight: bold;">aaaa</span> para el formato del año, no puede usar aa y otro aaaa en el formato de fecha. Esta limitación afecta a:</p>
+<p>yyyy y yy</p>
+<p>dd y DDD</p>
+<p>HH y hh</p>
+<p>HH, TT, T, tt y t</p>
+<p class="hcp1">Ejemplos</p>
+<p class="hcp1">T&lt;yyyyMMdd&gt;</p>
+<p><span class="hcp5">Descripción</span>: fecha completa.</p>
+<p class="hcp1">Ejemplos de entrada válida</p>
+<p>20051025</p>
+<p>19000101</p>
+<p class="hcp1">Ejemplos de entrada no válida</p>
+<table cellspacing="0" width="63.484%">
+<col style="width: 10.143%;">
+<col style="width: 84.023%;">
+<tr class="hcp2">
+<td style="width:10.143%;" class="hcp3">
+<p>2005/10/25</p>
+</td>
+<td style="width:84.023%;" class="hcp3">
+<p>Carácter inesperado /.</p>
+</td>
+</tr>
+<tr class="hcp2">
+<td style="width:10.143%;" class="hcp3">
+<p>20051032</p>
+</td>
+<td style="width:84.023%;" class="hcp3">
+<p>Fecha no válida.</p>
+</td>
+</tr>
+<tr class="hcp2">
+<td style="width:10.143%;" class="hcp3">
+<p>00990101</p>
+</td>
+<td style="width:84.023%;" class="hcp3">
+<p>La fecha es anterior a 1000.</p>
+</td>
+</tr>
+<tr class="hcp2">
+<td style="width:10.143%;" class="hcp3">
+<p>20050229</p>
+</td>
+<td style="width:84.023%;" class="hcp3">
+<p>La fecha no es válida (porque el año 2005 no fue un año bisiesto).</p>
+</td>
+</tr>
+</table>
+<p>&#160;</p>
+<p class="hcp1">T&lt;MMdd&gt;</p>
+<p><span class="hcp5">Descripción</span>: fecha sin año especificado.</p>
+<p class="hcp1">Ejemplos de entrada válida</p>
+<p>1201</p>
+<p>1231</p>
+<p>0229</p>
+<p class="hcp1">Ejemplos de entrada no válida</p>
+<table cellspacing="0" width="63.484%">
+<col style="width: 10.143%;">
+<col style="width: 84.023%;">
+<tr class="hcp2">
+<td style="width:10.143%;" class="hcp3">
+<p>0001</p>
+</td>
+<td style="width:84.023%;" class="hcp3">
+<p>Mes no válido.</p>
+</td>
+</tr>
+<tr class="hcp2">
+<td style="width:10.143%;" class="hcp3">
+<p>0230</p>
+</td>
+<td style="width:84.023%;" class="hcp3">
+<p>Fecha no válida para febrero aunque el año sea bisiesto.</p>
+</td>
+</tr>
+<tr class="hcp2">
+<td style="width:10.143%;" class="hcp3">
+<p>ABCDEF</p>
+</td>
+<td style="width:84.023%;" class="hcp3">
+<p>La fecha es anterior a 1000.</p>
+</td>
+</tr>
+</table>
+<p>&#160;</p>
+<p class="hcp1">T&lt;HH":"mm":"ss&gt;</p>
+<p><span class="hcp5">Descripción</span>: una hora con: como separador.</p>
+<p class="hcp1">Ejemplos de entrada válida</p>
+<p>23:59:59</p>
+<p>00:00:00</p>
+<p class="hcp1">Ejemplos de entrada no válida</p>
+<table cellspacing="0" width="63.484%">
+<col style="width: 10.143%;">
+<col style="width: 84.023%;">
+<tr class="hcp2">
+<td style="width:10.143%;" class="hcp3">
+<p>99:59:00</p>
+</td>
+<td style="width:84.023%;" class="hcp3">
+<p>Hora no válida</p>
+</td>
+</tr>
+<tr class="hcp2">
+<td style="width:10.143%;" class="hcp3">
+<p>120000</p>
+</td>
+<td style="width:84.023%;" class="hcp3">
+<p>Sin separador</p>
+</td>
+</tr>
+</table>
+<p>&#160;</p>
+<p class="hcp1">T&lt;hhmmsst&gt;</p>
+<p><span class="hcp5">Descripción</span>: hora completa.</p>
+<p class="hcp1">Ejemplos de entrada válida</p>
+<p>010000a</p>
+<p>120000p</p>
+<p class="hcp1">Ejemplos de entrada no válida</p>
+<table cellspacing="0" width="63.484%">
+<col style="width: 10.143%;">
+<col style="width: 84.023%;">
+<tr class="hcp2">
+<td style="width:10.143%;" class="hcp3">
+<p>010000A</p>
+</td>
+<td style="width:84.023%;" class="hcp3">
+<p>A debe estar en minúsculas</p>
+</td>
+</tr>
+<tr class="hcp2">
+<td style="width:10.143%;" class="hcp3">
+<p>000000a</p>
+</td>
+<td style="width:84.023%;" class="hcp3">
+<p>Hora no válida</p>
+</td>
+</tr>
+<tr class="hcp2">
+<td style="width:10.143%;" class="hcp3">
+<p>1355101</p>
+</td>
+<td style="width:84.023%;" class="hcp3">
+<p>Hora no válida; debe estar entre 00-12.</p>
+</td>
+</tr>
+</table>
+<p>&#160;</p>
+<p class="hcp1">T&lt;HHmmssTT&gt;</p>
+<p><span class="hcp5">Descripción</span>: no es un formato de entrada válido puesto que HH representa de las 00 a las 23 horas y TT representa AM/PM que no es válido en la cadena de 24 horas.</p>
+<p class="hcp1">T&lt;yyyyMMyyyy&gt;</p>
+<p><span class="hcp5">Descripción</span>: se trata de un formato de entrada no válido porque aaaa se ha usado más de una vez en formato de fecha.</p>
+<p class="Seealso"><img src="horiz_shadow_blue_sm.jpg" alt="" style="border: none;" width="235" height="8" border="0"></p>
+<p class="Seealso" style="margin-top: 0pt;">Consulte también:</p>
+<p class="Seealso" style="margin-top: 0pt;"><a href="Input_formats.htm"><span style="font-style: normal; font-weight: normal; text-decoration: underline;">Formatos de entrada</span></a></p>
+</body>
+</html>

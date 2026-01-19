@@ -1,0 +1,96 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>i-Vault!</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { color:#000000; }
+p.hcp2 { color:#000000;
+font-weight:bold; }
+span.hcp3 { font-weight:bold; }
+span.hcp4 { color:#000000; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>i-Vault!</h4>
+<p style="margin-left: 0px; color: #0000ff; font-size: 9pt;">Esta opción no está disponible con Capture Pro Limited Edition.</p>
+<p class="hcp1">i-VAULT! ofrece ayuda para archivar y recuperar documentos y otros tipos de imágenes, incluyendo cheques. La forma más sencilla de archivar este tipo de información es crear archivos de imagen e índice que contengan los datos que van a almacenarse. Este documento define las especificaciones del archivo de índice genérico de i-VAULT! y la estructura de archivos de imagen recomendada. &#160;&#160;</p>
+<p class="hcp1">El indexador genérico i-VAULT! le permite indexar archivos que no puede o no desea indexar con las herramientas de indexación ACIF o PDF. El indexador genérico obtiene información de datos de índice y de archivos de objeto desde un archivo de índice genérico. Con la información del archivo de índice genérico, i-VAULT! crea una fila de índice para cada archivo de objeto (o porción de un archivo) identificado en el archivo de índice genérico. La fila de índice contiene los valores que los usuarios pueden emplear para crear consultas y recuperar imágenes de cheques. &#160;</p>
+<p class="hcp2">Ejemplos</p>
+<p class="hcp1">A continuación se muestran dos ejemplos. &#160;En el primer ejemplo, se muestra el uso más sencillo de GLP. El segundo ejemplo es más complejo.</p>
+<p class="hcp2">Problemas de implementación</p>
+<p class="hcp1">La siguiente información es necesaria para cargar los datos correctamente en I-Vault:</p>
+<ul style="list-style: url(smallred.gif);">
+<li class="p">
+<p class="hcp1">Identificador de proveedor/cliente</p>
+</li>
+<li class="p">
+<p class="hcp1">Identificador de grupo de aplicaciones</p>
+</li>
+<li class="p">
+<p class="hcp1">Identificador de carga (o aplicación)</p>
+</li>
+</ul>
+<p class="hcp2">Limitaciones</p>
+<p class="hcp1"><span class="hcp3">Restricción de tamaño de archivo de objeto</span>: i-VAULT! asigna un límite de 4&#160;GB (4,294,967,296&#160;bytes) al tamaño del archivo de objeto que se transmite. Este es el total acumulado, de manera que, si un archivo de índice hace referencia a varios objetos, las suma de los objetos no podrá superar este límite.</p>
+<p class="hcp1"><span class="hcp3">Restricción de tamaño de objeto</span>: i-VAULT! asigna un límite de 64&#160;MB (67.108.864&#160;bytes) a cada objeto individual. Puede haber varios objetos de 64&#160;MB en un mismo archivo de objeto. El archivo de objeto no puede superar el límite de 4&#160;GB. Para aumentar la eficiencia de procesamiento, deberá segregar imágenes o archivos de datos individuales de un tamaño igual o superior a 64&#160;MB. &#160;&#160;&#160;</p>
+<p class="hcp1"><span class="hcp3">Un archivo de objeto</span>: toda la información del objeto asociado se debe incluir en un archivo de objeto y ese archivo de objeto está asociado a un archivo de índice.</p>
+<p class="hcp1"><span class="hcp3">Espacios en el archivo de índice</span>: <span class="hcp3">debe</span> quitar todos los espacios que aparezcan antes y después de cada línea antes de que se escriba en el archivo de índice.</p>
+<p class="hcp1">i-Vault tiene un formato de salida por lotes TIFF de varias páginas. Para cada documento del lote, se crea un archivo TIFF de varias páginas de la forma normal. En el último paso del procesamiento por lotes, todos los archivos TIFF de varias páginas se combinarán en un único archivo de objeto de gran tamaño. Cada archivo TIFF de varias páginas puede tener un máximo de 64&#160;MB. &#160;El archivo de objeto no puede superar los 4&#160;GB.</p>
+<p class="hcp1">Si se supera alguno de estos límites, se detendrá el procesamiento de salida por lotes y se mostrará un mensaje de error. Se eliminarán todos los archivos y los directorios de salida que se hayan creado.</p>
+<p class="hcp2">Nomenclatura de archivos</p>
+<p class="hcp1">Esta sección contiene información sobre cómo deben nombrarse los archivos GLP. El proceso GLP contiene tres archivos: el archivo indicador, el archivo de índice y el archivo de objeto. Solo <span class="hcp3">hay</span><span class="hcp3">un</span> archivo de índice por carga.</p>
+<p class="hcp1">La salida de BOF es de tres archivos por lote. Cada uno de ellos se ubica en el subdirectorio del lote (con un nombre igual al nombre de lote). Los nombres de archivo son idénticos y cumplen los requisitos que se indican a continuación.</p>
+<p class="hcp2">Nombre del archivo indicador</p>
+<p class="hcp1">El archivo indicador (.ard) es un archivo de cero bytes que se genera para indicar que las transmisiones de archivos se han completado. Un proceso de carga automático acelera la carga de archivos en i-Vault. Para utilizar este proceso automático, los archivos se deben denominar de un modo específico. Los diferentes procesos del sistema analizan el archivo indicador para ver si hay trabajo por procesar. <span class="hcp3">El archivo indicador solo se debe crear después de que los archivos .out e .ind se hayan creado correctamente</span>.</p>
+<p class="hcp1">En el <span class="hcp4">formato de salida por lotes, el archivo indicador incluirá el archivo BTC correspondiente para el lote (no un archivo de cero bytes). El archivo BTC se puede modificar exactamente de la misma forma que el formato de salida por lotes MBO, siempre que la opción</span> <span style="color: #000000; font-weight: bold;">Incluir archivo de estadísticas de lote</span> <span class="hcp4">esté activada.</span></p>
+<p class="hcp2">Formato del archivo indicador:</p>
+<p class="hcp2">IDCLIENTE-IDSITIO. IDAPLICACIÓN ORIGEN.IDCLIENTE-IDGRUPOAPLICACIONES.FECHA.HORA.ARD</p>
+<p class="hcp1"><span class="hcp3">IDCLIENTE</span>: número de identificación del cliente.</p>
+<p class="hcp1"><span class="hcp3">IDSITIO</span>: número de identificación del sitio.</p>
+<p class="hcp1"><span class="hcp3">IDAPLICACIÓN</span>: identificador de la aplicación.</p>
+<p class="hcp1"><span class="hcp3">ORIGEN</span>: identificador del sistema del cliente. Se utiliza para solucionar problemas del sistema.</p>
+<p class="hcp1"><span class="hcp3">IDGRUPOAPLICACIONES</span>: identificador del grupo de aplicaciones.</p>
+<p class="hcp1"><span class="hcp3">FECHA</span>: formato de fecha (AAAAJJJ) con el que se creó inicialmente el archivo GLP en el sitio del cliente. El formato corresponde a los 4 dígitos del año seguidos por la fecha del calendario juliano.</p>
+<p class="hcp1"><span class="hcp3">HORA</span>: formato de hora (HHMMSS) con el que se creó inicialmente el archivo GLP en el sitio del cliente. Es un formato de 24 horas.</p>
+<p class="hcp1">En el formato de salida por lotes, los siguientes campos son campos de entrada de datos clave del cuadro de diálogo Configuración del formato de salida por lotes de i-Vault. &#160;Solo se permiten caracteres alfanuméricos en estos campos. &#160;Todos los campos son obligatorios.</p>
+<p class="hcp2">N.º máximo de caracteres del nombre de campo</p>
+<p class="hcp1"><span class="hcp3">IDCLIENTE</span> 10</p>
+<p class="hcp1"><span class="hcp3">IDISITIO</span>: 10</p>
+<p class="hcp1"><span class="hcp3">IDAPLICACIÓN</span>: 20</p>
+<p class="hcp1"><span class="hcp3">ORIGEN</span>: 20</p>
+<p class="hcp1"><span class="hcp3">IDGRUPOAPLICACIONES</span>: 20</p>
+<p class="hcp2">Ejemplo</p>
+<p class="hcp1">CUS123-CU1.CUST12301.CUST123APP.CUS123-WAUSAU.2002123.034500.ARD</p>
+<p class="hcp2">Nombre de archivo de índice</p>
+<p class="hcp1">El archivo de índice (.ard.ind) es el que contiene todos los nombres y valores del campo de índice y las referencias al archivo de objeto. I-Solutions ha creado un proceso de carga automatizado para acelerar la carga de archivos en I-Vault. Para poder utilizar este proceso automatizado, I-Solutions requiere que los archivos se nombren de un modo específico.</p>
+<p class="hcp1">Formato general del archivo de índice:</p>
+<p class="hcp2">IDCLIENTE-IDSITIO.IDAPLICACIÓN.ORIGEN.IDCLIENTE-IDGRUPOAPLICACIONES.FECHA.HORA.ARD.ind</p>
+<p class="hcp1"><span class="hcp3">IDCLIENTE</span>: número de identificación del cliente.</p>
+<p class="hcp1"><span class="hcp3">IDSITIO</span>: número de identificación del sitio.</p>
+<p class="hcp1"><span class="hcp3">IDAPLICACIÓN</span>: identificador de la aplicación.</p>
+<p class="hcp1"><span class="hcp3">ORIGEN</span>: identificador del sistema del cliente que se utiliza para solucionar los problemas del sistema.</p>
+<p class="hcp1"><span class="hcp3">IDGRUPOAPLICACIONES</span>: identificador del grupo de aplicaciones.</p>
+<p class="hcp1"><span class="hcp3">FECHA</span>: formato de fecha (AAAAJJJ) con el que se creó inicialmente el archivo GLP en el sitio del cliente. El formato corresponde a los 4 dígitos del año seguidos por la fecha del calendario juliano.</p>
+<p class="hcp1"><span class="hcp3">HORA</span>: formato de hora (HHMMSS) con el que se creó inicialmente el archivo GLP en el sitio del cliente. Es un formato de 24 horas</p>
+<p class="hcp2">Ejemplo</p>
+<p class="hcp1">CUS123-CU1.CUST12301.CUST123APP.CUS123-WAUSAU.2002123.034500.ARD.ind</p>
+<p class="hcp1">Nombre de archivo de objeto</p>
+<p class="hcp1">El nombre de archivo de objeto (.ard.out) sigue la misma nomenclatura que el archivo de índice:</p>
+<p class="hcp2">IDCLIENTE-IDSITIO.IDAPLICACIÓN. ORIGEN.IDCLIENTE-IDGRUPOAPLICACIONES.FECHA.HORA.ARD.out</p>
+<p class="hcp1"><span class="hcp3">IDCLIENTE</span>: número de identificación del cliente.</p>
+<p class="hcp1"><span class="hcp3">IDSITIO</span>: número de identificación del sitio.</p>
+<p class="hcp1"><span class="hcp3">IDAPLICACIÓN</span>: identificador de la aplicación.</p>
+<p class="hcp1"><span class="hcp3">ORIGEN</span>: identificador del sistema del cliente que se utiliza para solucionar los problemas del sistema.</p>
+<p class="hcp1"><span class="hcp3">IDGRUPOAPLICACIONES</span>: identificador del grupo de aplicaciones.</p>
+<p class="hcp1"><span class="hcp3">FECHA</span>: formato de fecha (AAAAJJJ) con el que se creó inicialmente el archivo GLP en el sitio del cliente. El formato corresponde a los 4 dígitos del año seguidos por la fecha del calendario juliano.</p>
+<p class="hcp1"><span class="hcp3">HORA</span>: formato de hora (HHMMSS) con el que se creó inicialmente el archivo GLP en el sitio del cliente. Es un formato de 24 horas.</p>
+</body>
+</html>

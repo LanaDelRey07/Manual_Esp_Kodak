@@ -1,0 +1,83 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Especificación de un valor de índice predeterminado</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { font-weight:bold; }
+span.hcp2 { font-weight:bold; }
+p.hcp3 { margin-left:40px; }
+p.hcp4 { margin-left:40px;
+margin-bottom:1.5pt; }
+img.hcp5 { border:none; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>Especificación de un valor de índice predeterminado</h4>
+<p>La expresión de valor predeterminado es una expresión de texto para establecer el valor predeterminado para un campo de índice determinado. En la expresión de valor predeterminado es necesario definir el valor predeterminado usando una o más etiquetas predeterminadas (es decir, valor OCR/código de barras/detección de marca, sistema) o una cadena fija. Puede definir también varias opciones del valor predeterminado conectando etiquetas con la palabra clave OR.</p>
+<p class="hcp1">Etiquetas</p>
+<p class="hcp1">&lt;nombredeetiqueta&gt;</p>
+<p><span class="hcp2">&lt;nombredeetiqueta:expresióndetransformación&gt;</span></p>
+<p><span class="hcp2">nombredeetiqueta</span> es una expresión de datos de la zona de detección de marcas, de código de barras o de OCR predeterminada por el sistema. Las expresiones de datos incluyen la fecha, la hora, el nombre e ID de la estación, el nombre de usuario y del trabajo, ruta del grupo de trabajo y lote, el ID de página y documento, y el último valor.</p>
+<p><span class="hcp2">expresióndetransformación</span> se usa para transformar el formato del valor de detección de marcas/OCR/código de barras o sistema. Por ejemplo, si la fecha se expresa como MMddyy, <a href="Transform_Expression.htm">la expresión de transformación</a> puede cambiar el formato a MM/dd/yyyy.</p>
+<p class="hcp3">Active <span class="hcp2">Entrada doble</span> para permitir una entrada de datos adicional del campo de índice. Para obtener más información, consulte la sección titulada "Entrada doble de datos" que aparece más adelante en este capítulo. No se puede introducir un valor predeterminado al utilizar Entrada doble de datos. El Tipo de campo debe ser Valor único y no puede ser de Solo lectura ni Oculto.</p>
+<ul style="list-style: disc;">
+<li>
+<p class="hcp4">El Tipo debe ser Valor único.</p>
+</li>
+<li>
+<p class="hcp4">El campo de índice no puede ser de solo lectura, por lo que la opción Solo lectura se desactiva.</p>
+</li>
+<li>
+<p class="hcp4">El campo de índice no puede estar oculto, por lo que la opción Oculto estará desactivada.</p>
+</li>
+<li>
+<p class="hcp4">El valor predeterminado debe quedar en blanco, por lo que la opción Configuración de valor predeterminado estará desactivada.</p>
+</li>
+<li>
+<p class="hcp3">Si alguna de las configuraciones anteriores no es correcta, se desactivará la casilla de verificación Entrada doble.</p>
+</li>
+</ul>
+<p>A continuación se muestra una descripción de las expresiones transformadas.</p>
+<p><a href="Text_formats.htm">Formatos de texto</a></p>
+<p><a href="Number_formats.htm">Formatos de número</a></p>
+<p><a href="Time_formats.htm">Formatos de fecha y hora</a></p>
+<p><a href="Fixed_string_formats.htm">Formatos de cadena fija</a></p>
+<p><a href="Combining_Transform_formats.htm">Combinación de formatos de transformación</a></p>
+<p>&#160;</p>
+<p class="hcp1">Formatos de cadena fija</p>
+<p class="hcp1">"texto"</p>
+<p>texto&#160;es una cadena de texto fijo. No está permitido el carácter delimitador de cadenas " (comillas dobles) en el formato. El formato de cadena de texto fijo se combina normalmente con otros formatos.</p>
+<p class="hcp1">Uso de varias etiquetas</p>
+<p>Un valor predeterminado puede incluir más de una expresión de etiqueta combinada. Por ejemplo, puede que desee que el valor predeterminado incluya la fecha, hora e ID de la estación separados por guiones. Para ello, concaténelos.</p>
+<p class="hcp1">Por ejemplo,</p>
+<p>&lt;sys.date:ddMMyy&gt;"-"&lt;sys.time:hhmmss&gt; "-“ &lt;sys.stationid&gt;</p>
+<p class="hcp1">Uso de la palabra clave OR</p>
+<p>La palabra clave OR puede incluirse también en la expresión de valor predeterminado. Ésta puede resultar útil cuando haya un valor que no esté siempre presente. Puede que desee establecer el valor predeterminado al valor de un código de barras que aparece en el documento.</p>
+<p class="hcp1">Por ejemplo,</p>
+<p>&#160;&lt;barcode.UPI ID Number&gt;</p>
+<p>Si no se encuentra un código de barras en el documento, el campo de índice estará vacío. La palabra clave OR puede usarse para proporcionar un valor alternativo.</p>
+<p class="hcp1">Por ejemplo,</p>
+<p>&lt;barcode.UPI ID Number&gt; OR “Código de barras no encontrado en el documento:” &lt;app.documentid&gt;</p>
+<p>Puede utilizarse OR en todas las expresiones en las que sea necesario.</p>
+<p>Opción de valor predeterminado 1 OR Opción de valor predeterminado 2 OR... OR Opción de valor predeterminado n</p>
+<p>El sistema comprobará el Número de la opción de valor predeterminado de uno en uno y de izquierda a derecha, y utilizará el primer dato válido para inicializar los datos de índice.</p>
+<p><span class="hcp2">Etiquetas disponibles</span>: a continuación se muestran las etiquetas disponibles de valores predeterminados:</p>
+<p class="hcp1"><img src="Default%20Value%20Tags%20Formats.bmp" alt="" width="635" height="363" border="0" class="hcp5"></p>
+<p class="NOTE">Las zonas de detección de marcas/OCR/código de barras se mostrarán en la parte inferior de la lista de valores predeterminados.</p>
+<p class="NOTE">&#160;</p>
+<p class="Seealso"><img src="horiz_shadow_blue_sm.jpg" alt="" width="235" height="8" border="0" class="hcp5"></p>
+<p class="Seealso" style="margin-top: 0pt;">Consulte también:</p>
+<p class="Seealso" style="margin-top: 0pt; font-style: normal; font-weight: normal;"><a href="Default_value_using_LASTVALUE.htm"><span style="font-style: normal; font-weight: normal;">Valor predeterminado con LASTVALUE</span></a></p>
+<p class="NOTE">&#160;</p>
+<p class="NOTE">&#160;</p>
+<p>&#160;</p>
+</body>
+</html>

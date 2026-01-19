@@ -1,0 +1,48 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>AXXIS (Sistemas de Oficina Automatizados)</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { font-weight:bold;
+color:#000000; }
+span.hcp2 { font-weight:normal; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+
+
+<h4>AxxIS (Sistemas de Oficina Automatizados)</h4>
+<p class="NOTE" style="font-size: 9pt;"><span style="font-size: 9pt;">Esta opción no está disponible con Capture Pro Limited Edition.</span></p>
+<p>Utilice este formato de salida si desea crear lotes para utilizarlos con el software de Sistemas de Oficina Automatizados AxxIS.</p>
+<p>Durante el procesamiento, este formato crea un directorio de cola con el mismo nombre que el <a href="javascript:TextPopup(this)" id="HotSpot48303" class="glossterm">lote</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot48303', 'POPUP48303');
+//]]></script><span class="glosstext" id="POPUP48303" style="display: none;"> Conjunto de documentos o imágenes que se indexan de forma exclusiva. Una configuración de trabajo puede contener varios lotes, con hasta 999&#160;999&#160;999 documentos cada uno. El procesamiento de un lote implica su conversión a un formato de salida específico (p.&#160;ej., TIFF de una sola página, PDF o LaserFiche) y su envío a una carpeta o subdirectorio de destino de lotes. Los lotes se pueden procesar juntos o por separado.</span> procesado. Este directorio de cola será un subdirectorio del directorio raíz definido por el usuario<span style="color: #ff0000;">.</span> El directorio raíz contiene múltiples subdirectorios, uno para cada documento del lote. Estos directorios de documentos están numerados en orden ascendente, empezando por 1. Los nombres tendrán la forma DOC0, DOC1, DOC2... DOCn. Cada directorio de documentos contiene todas las imágenes digitalizadas como parte de un documento, así como un archivo de información de cola (SPOOL.TXT), un archivo de índice (00000.INX) y un archivo de opciones de <a href="javascript:TextPopup(this)" id="HotSpot47919" class="glossterm">imagen</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot47919', 'POPUP47919');
+//]]></script><span class="glosstext" id="POPUP47919" style="display: none;"> El escáner convierte las caras en imágenes. Cada imagen pertenece a un documento con un número de documento único. El software asigna un número secuencial a cada imagen en el documento. Un documento puede contener hasta 999&#160;999&#160;999 imágenes. El software distingue las imágenes procedentes del anverso o el reverso de una página. Esto permite que el software lleve a cabo un procesamiento específico de las caras (p.&#160;ej., eliminación de los reversos en blanco) cuando sea necesario. El software también distingue entre imágenes en color, escala de grises y blanco y negro, y puede realizar un procesamiento diferente entre color/escala de grises y blanco y negro. Ejemplo: El documento 250 contiene dos páginas a doble cara y genera un documento electrónico con el número 250, que contiene cuatro imágenes (1-4).</span> (00000.OPT). Los archivos de imagen se etiquetan con un número de cinco dígitos y tienen la extensión de archivo .TIF.</p>
+<p style="font-weight: bold;">Configuración del archivo de información de cola</p>
+<ul style="list-style: url(smallred.gif);">
+<li class="p">
+<p class="hcp1">Aplicación<span class="hcp2">: el archivo SPOOL.TXT tiene siete campos, cuatro de los cuales obtienen sus valores del s</span><span class="hcp2">oftware. Debe definirlo antes de realizar cualquier procesamiento de imagen.</span></p>
+</li>
+<li class="p">
+<p class="hcp1">Descripción<span class="hcp2">: debe introducir un valor en este campo. El valor predeterminado es</span> Sin información.</p>
+</li>
+<li class="p">
+<p class="hcp1">Nivel de seguridad<span class="hcp2">: debe introducir un valor en este campo. El valor predeterminado es</span> 1.</p>
+</li>
+</ul>
+<p class="Bullet" style="font-weight: bold;">Opciones de imagen<span class="hcp2">: seleccione</span> <a href="javascript:TextPopup(this)" id="HotSpot39872" class="glossterm">OCR</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot39872', 'POPUP39872');
+//]]></script><span class="glosstext" id="POPUP39872" style="display: none;"> (Optical Character Recognition, reconocimiento óptico de caracteres): proceso de reconocimiento de caracteres impresos mediante una aplicación de software.</span> <span class="hcp2">o</span> reconocimiento OCR matricial. <span class="hcp2">Es el valor predeterminado es</span> OCR. <span class="hcp2">Sólo hay disponible un archivo de opciones de imagen por documento, y siempre se denomina 00000.OPT. Esto implica que las opciones de imagen se aplicarán a todas las imágenes de un documento.</span></p>
+<p class="Bullet" style="font-weight: bold;">Orientación<span class="hcp2">: se define como</span> Vertical <span class="hcp2">u</span> Horizontal<span class="hcp2">.</span> El valor predeterminado es <span class="hcp2">Vertical</span>.</p>
+</body>
+</html>

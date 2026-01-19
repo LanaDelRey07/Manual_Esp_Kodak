@@ -1,0 +1,48 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Unisys e-Workflow e Imaging</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+
+<h4>Unisys e-Workflow e Imaging</h4>
+<p style="color: #0000ff;"><span style="font-size: 9pt;">Esta opción no está disponible con Capture Pro Limited Edition</span>.</p>
+<p>Utilice este formato de salida si desea crear lotes para utilizarlos con Unisys e-Workflow e Imaging.</p>
+<p>El formato de salida de <a href="javascript:TextPopup(this)" id="HotSpot62222" class="glossterm">lote</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot62222', 'POPUP62222');
+//]]></script><span class="glosstext" id="POPUP62222" style="display: none;"> Conjunto de documentos o imágenes que se indexan de forma exclusiva. Una configuración de trabajo puede contener varios lotes, con hasta 999&#160;999&#160;999 documentos cada uno. El procesamiento de un lote implica su conversión a un formato de salida específico (p.&#160;ej., TIFF de una sola página, PDF o LaserFiche) y su envío a una carpeta o subdirectorio de destino de lotes. Los lotes se pueden procesar juntos o por separado.</span> Unisys e-Workflow e Imaging genera un rango secuencial de archivos <a href="javascript:TextPopup(this)" id="HotSpot31914" class="glossterm">TIFF</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot31914', 'POPUP31914');
+//]]></script><span class="glosstext" id="POPUP31914" style="display: none;"> (Tagged Image File Format, formato de archivo de imágenes con etiquetas): formato de archivo gráfico de mapa de bits que se puede utilizar para imágenes en color, escala de grises y blanco y negro.</span> de una sola <a href="javascript:TextPopup(this)" id="HotSpot48163" class="glossterm">página</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot48163', 'POPUP48163');
+//]]></script><span class="glosstext" id="POPUP48163" style="display: none;"> Una página siempre está en formato de papel y forma parte de un documento de papel. Tras la digitalización, una página puede generar una imagen (página de una sola cara), dos imágenes (página a doble cara) o cuatro imágenes (tanto en color como en blanco y negro).</span> por lote. Todos los archivos TIFF se incluyen en un subdirectorio con el nombre idéntico al del nombre del lote del software.</p>
+<p>Un archivo de índice DDF contiene índices e-Workflow e Imaging versión 3.1 o versión 4.</p>
+<p>Se crea un archivo DDF y SUBMIT.STS por lote. El nombre de archivo DDF es idéntico al nombre de lote de (BATCH001 en el ejemplo de estructura de lotes). La salida de las imágenes de un documento se realiza en forma de archivos TIFF de una sola página y se nombran empezando por 00000001.TIF para el primer documento. Los nombres se incrementan de forma secuencial para todos los documentos del lote.</p>
+<p>Los nombres de archivo TIFF especificados en el archivo DDF contienen sólo el nombre de archivo, tal y como se almacenan en el mismo directorio de lotes que el archivo DDF. Todos los campos de índice de documento definidos para la configuración de trabajo, y los valores de datos correspondientes, se escribirán en el archivo DDF. La etiqueta del campo del índice es el nombre de campo del archivo DDF. En el caso de un documento concreto, si no existen valores de datos para un campo de índice, la entrada de campo se omitirá en el archivo DDF.</p>
+<p class="NOTE">e-Workflow e Imaging requiere que la salida de los campos de fecha y hora se realice con el formato dd/mm/aa.</p>
+<p><span class="hcp1">Nombre de clase</span>: (también conocido como <span style="font-style: italic;">Clase de documento</span>) se puede especificar en el <span class="hcp1">cuadro de diálogo Configuración</span> o en base a un <span class="hcp1">campo de índice de nivel de documento</span>. Al especificarse en el cuadro de diálogo Configuración de trabajo, el nombre de clase se indica una vez por archivo DDF. Cuando se basa en un campo de índice a nivel de documento, seleccione el campo de índice de documento en la lista desplegable. El nombre de clase se indica para cada documento en el archivo DDF basado en el valor del campo de índice del documento.</p>
+<p><span class="hcp1">Nombre</span> <span class="hcp1">de documento</span>: tal y como se escribe en el archivo DDF, puede ser el número de documento o basarse en un campo de índice. Si se basa en un campo de índice, seleccione el campo de índice en la lista desplegable. El nombre de documento para cada documento, tal y como está escrito en el archivo DDF, es el valor del campo de índice del documento.</p>
+<p>Como el campo de índice se utiliza para el nombre de documento, por defecto no se escribirá en el archivo DDF como datos de índice (entrada #DOCIDX o DOCFIELD). Marque la casilla <span class="hcp1">Escribir campo de índice seleccionado en</span> <span class="hcp1">archivo DDF</span> si desea incluir el campo de índice de nombre de documento como datos de índice en el archivo DDF.</p>
+<p><span class="hcp1">Formato DDF</span>:puede ser la versión 3.1 (formato anterior) o la versión 4 (formato nuevo y actual).</p>
+<p><a href="javascript:void(0);" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('Example_Version_3.1_DDF_file.htm');return false;">Ejemplo de archivo DDF de versión 3.1</a></p>
+<p><a href="javascript:void(0);" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('Example_Version_4_DDF_file.htm');return false;">Ejemplo de archivo DDF de versión 4</a></p>
+<p>&#160;</p>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+        if( typeof( FilePopupInit ) != 'function' ) FilePopupInit = new Function();
+        FilePopupInit('a1');
+        FilePopupInit('a2');
+//]]>
+</script>
+</body>
+</html>

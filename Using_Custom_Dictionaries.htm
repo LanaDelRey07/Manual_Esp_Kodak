@@ -1,0 +1,55 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Uso de diccionarios personalizados</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+ol.hcp1 { list-style:decimal; }
+span.hcp2 { font-weight:bold; }
+p.hcp3 { margin-left:48px;
+font-family:"Courier New"  , monospace;
+margin-bottom:1pt; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>Uso de diccionarios personalizados</h4>
+<p>Puede definir y usar un diccionario personalizado para mejorar la precisión en el reconocimiento de palabras únicas o poco frecuentes que aparecen en su conjunto de documentos. &#160;Por ejemplo, los documentos pueden contener términos médicos o económicos que no se encuentran en los diccionarios de idiomas.</p>
+<p>Para crear un diccionario personalizado:</p>
+<ol class="hcp1">
+<li class="p">
+<p>Seleccione el botón <span class="hcp2">Examinar</span> del diccionario personalizado. Aparecerá el cuadro de diálogo Abrir. &#160;Se creará un diccionario personalizado de muestra en la carpeta &lt;current Job&gt;\User Dictionary. Se llamará al diccionario personalizado “custom.aaaaMMdd.sud.</p>
+</li>
+<li class="p">
+<p>Puede introducir un nombre de archivo diferente si lo desea. El nombre de archivo deberá tener la extensión sud.</p>
+</li>
+<li class="p">
+<p>Haga clic en <span class="hcp2">Abrir</span>.</p>
+</li>
+<li class="p">
+<p>Navegue al archivo de diccionario personalizado que acaba de crear y ábralo con cualquier editor de texto. El editor de texto debe ser capaz de guardar el archivo con codificación UNICODE.</p>
+</li>
+<li class="p">
+<p>Introduzca las palabras o frases que desee, como se indica en el archivo, colocando un solo elemento en cada línea. Por ejemplo:</p>
+</li>
+</ol>
+<p class="hcp3">[Literal]</p>
+<p class="hcp3">Count = 3</p>
+<p class="hcp3">Item0 = Hola</p>
+<p class="hcp3">Item1 = Mundo</p>
+<p style="margin-left: 48px; font-family: 'Courier New', monospace; margin-bottom: 10pt;">Item2 = 345</p>
+<p style="margin-left: 48px;">Asegúrese de que el valor <span style="font-style: italic;">Count</span> es igual al número de elementos que ha introducido.</p>
+<ol start="6" class="hcp1">
+<li class="p">
+<p>Guarde el archivo con codificación UNICODE.</p>
+</li>
+</ol>
+<p style="color: #0000ff;">Si desea compartir un diccionario personalizado entre varios trabajos, puede colocar el archivo de diccionario personalizado *.sud en cualquier carpeta común. Por ejemplo: …\KCS Pro\Configuración de trabajo\Diccionario del usuario. Asegúrese de que ha seleccionado este diccionario personalizado en cada trabajo que tiene que usar el diccionario</p>
+</body>
+</html>

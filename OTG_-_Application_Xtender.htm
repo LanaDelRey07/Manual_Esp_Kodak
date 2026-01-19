@@ -1,0 +1,60 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>EMC - Application Xtender</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-weight:bold; }
+p.hcp2 { margin-bottom:0pt; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+
+<h4>EMC - Application Xtender</h4>
+<p style="font-size: 9pt; color: #0000ff;">Esta opción no está disponible con Capture Pro Limited Edition.</p>
+<p>Utilice este formato de salida si desea crear lotes para utilizarlos con EMC Application Xtender.</p>
+<p>El formato de salida por lotes EMC genera un rango secuencial de archivos <a href="javascript:TextPopup(this)" id="HotSpot31284" class="glossterm">TIFF</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot31284', 'POPUP31284');
+//]]></script><span class="glosstext" id="POPUP31284" style="display: none;"> (Tagged Image File Format, formato de archivo de imágenes con etiquetas): formato de archivo gráfico de mapa de bits que se puede utilizar para imágenes en color, escala de grises y blanco y negro.</span> de una sola <a href="javascript:TextPopup(this)" id="HotSpot51317" class="glossterm">página</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot51317', 'POPUP51317');
+//]]></script><span class="glosstext" id="POPUP51317" style="display: none;"> Una página siempre está en formato de papel y forma parte de un documento de papel. Tras la digitalización, una página puede generar una imagen (página de una sola cara), dos imágenes (página a doble cara) o cuatro imágenes (tanto en color como en blanco y negro).</span> por lote para importarlos a la aplicación Application Xtender de EMC. La salida de lote es compatible con Application Xtender versión 3.21.x y versión 4.0.</p>
+<p>Todos los archivos TIFF se encuentran en un subdirectorio con el mismo nombre que el lote. Se crea un archivo de texto ASCII de importación por lotes para cada lote que hace referencia a los archivos que se van a importar y que contengan también datos de índice. El archivo de texto ASCII siempre está almacenado en el directorio raíz de salida de lote (de forma predeterminada, C:\BATCHES) y su nombre es &lt;nombre de lote de Capture Pro Software&gt;.TXT.</p>
+<p>La estructura de salida que se muestra en la pestaña <span class="hcp1">Salida</span> del <a href="Destination_options_main_page.htm">cuadro de diálogo Configuración de trabajo</a> indica la estructura de lote después del procesamiento de lotes de</p>
+<p>Los lotes se pueden importar en Application Xtender de dos maneras distintas: <span class="hcp1">Importación por lotes</span> o <span class="hcp1">Importación por índices/imágenes</span>. El formato de salida de lote EMC de puede crear el archivo de texto de importación en cualquier formato.</p>
+<p style="font-weight: bold;">Delimitador de índice -</p>
+<p><span class="hcp1">Solo importación por lotes (sin datos de índice)</span>: un lote de archivos TIFF de una sola página se importa a Application Xtender sin información de índice. Application Xtender almacena el lote temporalmente hasta que un usuario está preparado para adjuntar información de índice a las páginas del lote. Estas páginas se pueden utilizar para crear documentos nuevos o agregados a documentos existentes mediante la utilidad de índice de lotes Application Xtender. Con la opción Sólo importación por lotes, la separación de documentos se debe realizar manualmente, incluso si el software efectúa automáticamente la separación durante la digitalización (por ejemplo, detección de página en blanco) para crear un archivo de texto de importación por lotes de Application Xtender. A continuación se presenta un ejemplo de archivo de texto de importación por lotes para BATCH020:</p>
+<p class="hcp2">&#160;&#160;BATCH020</p>
+<p>&#160;&#160;@C:\BATCHES\LOTE020\*.TIF</p>
+<p>Para <span class="hcp1">Importar por índices/imágenes</span>, se importa un lote de archivo de archivos TIFF de una sola página directamente a Application Xtender como documentos, según la separación de documentos llevada a cabo por el software. Todos los valores de campo de índice de documento para cada documento se escriben en el archivo de texto de importación por índices/imágenes en el orden de los campos definidos en el software. Es necesario definir todos los campos de índice de documento (longitud, <a class="glossterm">máscara</a> de entrada y salida, etc.) y ordenarlos exactamente del mismo modo que los campos definidos y ordenados en la aplicación Application Xtender.</p>
+<p>A continuación se presenta un ejemplo de archivo de texto de importación por índices/imágenes para el lote BATCH021 de El lote se compone de documentos de tres páginas (cada una con una imagen en el anverso y el reverso, lo que da como resultado seis archivos de imagen por documento) con tres campos de índice (definidos en el software como Número de cliente, ID de proveedor y Fecha de recepción):</p>
+<p class="hcp2">&#160;&#160;A474886,34208,082198</p>
+<p class="hcp2">&#160;&#160;@C:\Batches\Batch021\00000001.TIF</p>
+<p class="hcp2">&#160;&#160;@C:\Batches\Batch021\00000002.TIF</p>
+<p class="hcp2">&#160;&#160;@C:\Batches\Batch021\00000003.TIF</p>
+<p class="hcp2">&#160;&#160;@C:\Batches\Batch021\00000004.TIF</p>
+<p class="hcp2">&#160;&#160;@C:\Batches\Batch021\00000005.TIF</p>
+<p class="hcp2">&#160;&#160;@C:\Batches\Batch021\00000006.TIF</p>
+<p class="hcp2">&#160;&#160;D993876,55892,073198</p>
+<p class="hcp2">&#160;&#160;@C:\Batches\Batch021\00000007.TIF</p>
+<p class="hcp2">&#160;&#160;@C:\Batches\Batch021\00000008.TIF</p>
+<p class="hcp2">&#160;&#160;@C:\Batches\Batch021\00000009.TIF</p>
+<p class="hcp2">&#160;&#160;@C:\Batches\Batch021\00000010.TIF</p>
+<p class="hcp2">&#160;&#160;@C:\Batches\Batch021\00000011.TIF</p>
+<p class="hcp2">&#160;&#160;@C:\Batches\Batch021\00000012.TIF</p>
+<p class="hcp2">&#160;&#160;C903654,34208,081898</p>
+<p class="hcp2">&#160;&#160;@C:\Batches\Batch021\00000013.TIF</p>
+<p class="hcp2">&#160;&#160;@C:\Batches\Batch021\00000014.TIF</p>
+<p class="hcp2">&#160;&#160;@C:\Batches\Batch021\00000015.TIF</p>
+<p class="hcp2">&#160;&#160;@C:\Batches\Batch021\00000016.TIF</p>
+<p class="hcp2">&#160;&#160;@C:\Batches\Batch021\00000017.TIF</p>
+<p>&#160;&#160;@C:\Batches\Batch021\00000018.TIF</p>
+<p>La opción de importación por índices/imágenes de Application Xtender puede beneficiarse de la separación de documentos efectuada por el software. Por tanto, se recomienda que, incluso en caso de no utilizar el software para capturar información de índice de documento, haga uso de esta opción y defina un campo de índice ficticio con un <a class="glossterm">valor predeterminado</a> (como por ejemplo, nombre de lote). Después de que el lote de documentos se haya importado directamente en Application Xtender, el usuario puede recuperar y volver a indexar los documentos con ayuda de Application Xtender, sin necesidad de visualizar todas las imágenes del lote y realizar la separación de documentos manualmente.</p>
+</body>
+</html>

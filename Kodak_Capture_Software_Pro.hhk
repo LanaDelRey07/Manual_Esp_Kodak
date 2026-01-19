@@ -1,0 +1,2175 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<HTML>
+<HEAD>
+</HEAD><BODY>
+<OBJECT TYPE="text/site properties">
+</OBJECT>
+<UL>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Acceso a la configuración de página en blanco">
+      <param name="Name" value="Separación de lotes y documentos con páginas en blanco">
+      <param name="Local" value="Separating_batches_or_documents_with_blank_pages.htm">
+      <param name="Name" value="Separación de lotes y documentos con páginas en blanco">
+      <param name="Local" value="Separating_batches_or_documents_with_blank_pages.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Acceso a la configuración de trabajo">
+      <param name="Name" value="Acceso a la configuración de trabajo">
+      <param name="Local" value="accessing_job_setup.htm">
+      <param name="Name" value="Acceso a la configuración de trabajo">
+      <param name="Local" value="accessing_job_setup.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Acerca de la creación de datos adjuntos">
+      <param name="Name" value="Acerca de la creación de datos adjuntos">
+      <param name="Local" value="About_creating_attachments.htm">
+      <param name="Name" value="Acerca de la creación de datos adjuntos">
+      <param name="Local" value="About_creating_attachments.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Acerca de la dirección de imagen">
+      <param name="Name" value="Acerca de la dirección de imagen">
+      <param name="Local" value="About_image_addressing.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Acerca de la opción Dividir">
+      <param name="Name" value="Acerca de la opción Dividir">
+      <param name="Local" value="About_split_option.htm">
+      <param name="Name" value="Acerca de la opción Dividir">
+      <param name="Local" value="About_split_option.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Acerca de la separación de documentos">
+      <param name="Name" value="Acerca de la separación de documentos">
+      <param name="Local" value="About_Separating_Documents.htm">
+      <param name="Name" value="Acerca de la separación de documentos">
+      <param name="Local" value="About_Separating_Documents.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Acerca de la separación de lotes">
+      <param name="Name" value="Acerca de la separación de lotes">
+      <param name="Local" value="About_Separating_Batches.htm">
+      <param name="Name" value="Acerca de la separación de lotes">
+      <param name="Local" value="About_Separating_Batches.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Acerca de las zonas de código de barras">
+      <param name="Name" value="Acerca de las zonas de código de barras">
+      <param name="Local" value="About_bar_code_zones.htm">
+      <param name="Name" value="Acerca de las zonas de código de barras">
+      <param name="Local" value="About_bar_code_zones.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Acerca de las zonas de OCR">
+      <param name="Name" value="Acerca de las zonas OCR">
+      <param name="Local" value="About_OCR_zones.htm">
+      <param name="Name" value="Acerca de las zonas OCR">
+      <param name="Local" value="About_OCR_zones.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Acerca de los códigos de parche">
+      <param name="Name" value="Acerca de los códigos de parche">
+      <param name="Local" value="About_patch_codes.htm">
+      <param name="Name" value="Acerca de los códigos de parche">
+      <param name="Local" value="About_patch_codes.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Acerca del uso de separadores con la digitalización a color">
+      <param name="Name" value="Acerca del uso de separadores con la digitalización a color">
+      <param name="Local" value="About_using_separators_when_color_scanning.htm">
+      <param name="Name" value="Acerca del uso de separadores con la digitalización a color">
+      <param name="Local" value="About_using_separators_when_color_scanning.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Acuerdo de Licencia">
+      <param name="Name" value="Acuerdo de licencia de usuario final">
+      <param name="Local" value="End_User_License_Agreement.htm">
+      <param name="Name" value="Acuerdo de licencia de usuario final">
+      <param name="Local" value="End_User_License_Agreement.htm">
+      <param name="Name" value="Acuerdo de licencia de usuario final">
+      <param name="Local" value="End_User_License_Agreement.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Adición de un archivo de índice de documento">
+      <param name="Name" value="Adición de un archivo de índice de documentos">
+      <param name="Local" value="Adding_a_document_index_file.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Adición de un campo de índice de lote">
+      <param name="Name" value="Adición de un campo de índice de lotes">
+      <param name="Local" value="Adding_a_batch_index_field.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Adición de un trabajo">
+      <param name="Name" value="Adición de un trabajo">
+      <param name="Local" value="Adding_a_job.htm">
+      <param name="Name" value="Adición de un trabajo">
+      <param name="Local" value="Adding_a_job.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Adición de un usuario a un grupo">
+      <param name="Name" value="Adición de un usuario a un grupo">
+      <param name="Local" value="Adding_a_user_to_a_group.htm">
+      <param name="Name" value="Adición de un usuario a un grupo">
+      <param name="Local" value="Adding_a_user_to_a_group.htm">
+      <param name="Name" value="Adición de un usuario a un grupo">
+      <param name="Local" value="Adding_a_user_to_a_group.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Adición de una página a un documento">
+      <param name="Name" value="Adjuntar una página a un documento">
+      <param name="Local" value="Attaching_a_page_to_a_document.htm">
+      <param name="Name" value="Adjuntar una página a un documento">
+      <param name="Local" value="Attaching_a_page_to_a_document.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Administrador de lotes">
+      <param name="Name" value="Administrador de lotes">
+      <param name="Local" value="Batch_Manager.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Ajuste de separación mediante página en blanco">
+      <param name="Name" value="Ajuste de separación mediante página en blanco">
+      <param name="Local" value="Blank_page_separation_setting.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Ampliación de una imagen">
+      <param name="Name" value="Ampliación de una imagen">
+      <param name="Local" value="Magnifying_an_image.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Apertura de un lote">
+      <param name="Name" value="Apertura de un lote">
+      <param name="Local" value="opening_a_batch.htm">
+      <param name="Name" value="Apertura de un lote">
+      <param name="Local" value="opening_a_batch.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Apertura y cierre de un trabajo">
+      <param name="Name" value="Apertura y cierre de una configuración de trabajo">
+      <param name="Local" value="Opening_and_closing_a_job_setup.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Apertura y cierre de una configuración de trabajo">
+      <param name="Name" value="Apertura y cierre de una configuración de trabajo">
+      <param name="Local" value="Opening_and_closing_a_job_setup.htm">
+      <param name="Name" value="Apertura y cierre de una configuración de trabajo">
+      <param name="Local" value="Opening_and_closing_a_job_setup.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Archivo de índice de documento">
+      <param name="Name" value="Archivo de índice de documentos">
+      <param name="Local" value="Document_Index_File.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Archivo de índice de imagen">
+      <param name="Name" value="Archivo de índice de imágenes">
+      <param name="Local" value="Image_Index_File.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Archivo de índice de lote">
+      <param name="Name" value="Archivo de índice de lotes">
+      <param name="Local" value="Batch_Index_File.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="AXXIS (Sistemas de Oficina Automatizados)">
+      <param name="Name" value="AXXIS (Sistemas de Oficina Automatizados)">
+      <param name="Local" value="AXXIS_(Automated_Office_Systems).htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Barra de herramientas Captura">
+      <param name="Name" value="Barra de herramientas Captura">
+      <param name="Local" value="Capture_toolbar.htm">
+      <param name="Name" value="Barra de herramientas Captura">
+      <param name="Local" value="Capture_toolbar.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Barra de herramientas de Marca">
+      <param name="Name" value="Barra de herramientas de Marca">
+      <param name="Local" value="Flag_toolbar.htm">
+      <param name="Name" value="Barra de herramientas de Marca">
+      <param name="Local" value="Flag_toolbar.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Barra de herramientas Documento">
+      <param name="Name" value="Barra de herramientas Documento">
+      <param name="Local" value="Document_toolbar.htm">
+      <param name="Name" value="Barra de herramientas Documento">
+      <param name="Local" value="Document_toolbar.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Barra de herramientas Editar">
+      <param name="Name" value="Barra de herramientas Editar">
+      <param name="Local" value="Edit_Toolbar.htm">
+      <param name="Name" value="Barra de herramientas Editar">
+      <param name="Local" value="Edit_Toolbar.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Barra de herramientas Indexación">
+      <param name="Name" value="Barra de herramientas Indexación">
+      <param name="Local" value="Index_Toolbar.htm">
+      <param name="Name" value="Barra de herramientas Indexación">
+      <param name="Local" value="Index_Toolbar.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Barra de herramientas Lote">
+      <param name="Name" value="Barra de herramientas Lote">
+      <param name="Local" value="Batch_toolbar.htm">
+      <param name="Name" value="Barra de herramientas Lote">
+      <param name="Local" value="Batch_toolbar.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Barra de herramientas Navegación">
+      <param name="Name" value="Barra de herramientas Navegación">
+      <param name="Local" value="Navigation_toolbar.htm">
+      <param name="Name" value="Barra de herramientas Navegación">
+      <param name="Local" value="Navigation_toolbar.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Barra de herramientas Ver">
+      <param name="Name" value="Barra de herramientas Ver">
+      <param name="Local" value="View_toolbar.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Barra lateral Indexación">
+      <param name="Name" value="Ventana Indexación">
+      <param name="Local" value="Index_window.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Barra lateral Información">
+      <param name="Name" value="Ventana Información">
+      <param name="Local" value="Information_window.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Base de datos Adapter">
+      <param name="Name" value="Base de datos Adapter">
+      <param name="Local" value="Adapter_DB.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="cadena fija">
+      <param name="Name" value="Formatos de cadena fija de entrada">
+      <param name="Local" value="Input_fixed_string_formats.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cambio de idioma">
+      <param name="Name" value="Cambio de idioma">
+      <param name="Local" value="Changing_language.htm">
+      <param name="Name" value="Cambio de idioma">
+      <param name="Local" value="Changing_language.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cambio de la interfaz de la ventana Principal">
+      <param name="Name" value="Cambio de la interfaz de la ventana Principal">
+      <param name="Local" value="Changing_the_Main_window_interface.htm">
+      <param name="Name" value="Cambio de la interfaz de la ventana Principal">
+      <param name="Local" value="Changing_the_Main_window_interface.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cambio de nombre de un grupo">
+      <param name="Name" value="Cambio de nombre de un grupo">
+      <param name="Local" value="Renaming_a_group.htm">
+      <param name="Name" value="Cambio de nombre de un grupo">
+      <param name="Local" value="Renaming_a_group.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cambio de nombre de un lote">
+      <param name="Name" value="Cambio de nombre de un lote">
+      <param name="Local" value="Renaming_a_batch.htm">
+      <param name="Name" value="Cambio de nombre de un lote">
+      <param name="Local" value="Renaming_a_batch.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cambio de nombre, adición o eliminación de un trabajo.">
+      <param name="Name" value="Cambio de nombre de una configuración de trabajo">
+      <param name="Local" value="Renaming_a_job_setup.htm">
+      <param name="Name" value="Cambio de nombre de una configuración de trabajo">
+      <param name="Local" value="Renaming_a_job_setup.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cambio de una contraseña">
+      <param name="Name" value="Cambio de una contraseña">
+      <param name="Local" value="Changing_a_password.htm">
+      <param name="Name" value="Cambio de una contraseña">
+      <param name="Local" value="Changing_a_password.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cambio de una zona OCR">
+      <param name="Name" value="Cambio de las propiedades de zona OCR">
+      <param name="Local" value="Changing_OCR_zone_properties.htm">
+      <param name="Name" value="Cambio de las propiedades de zona OCR">
+      <param name="Local" value="Changing_OCR_zone_properties.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cambio o eliminación de una zona de código de barras">
+      <param name="Name" value="Cambio de una zona de código de barras">
+      <param name="Local" value="Changing_a_bar_code_zone.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cambios de terminología de Capture 6.x Software">
+      <param name="Name" value="Cambios de terminología de Capture 6.x Software">
+      <param name="Local" value="Terminology_changes_from_Capture_6.x_software.htm">
+      <param name="Name" value="Cambios de terminología de Capture 6.x Software">
+      <param name="Local" value="Terminology_changes_from_Capture_6.x_software.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Captaris Alchemy">
+      <param name="Name" value="Captaris Alchemy">
+      <param name="Local" value="IMR_Alchemy.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Captiva Formware">
+      <param name="Name" value="EMC Captiva Formware">
+      <param name="Local" value="Captiva_Formware.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Características del software">
+      <param name="Name" value="Características del software">
+      <param name="Local" value="Software_Features.htm">
+      <param name="Name" value="Características del software">
+      <param name="Local" value="Software_Features.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="CD de documento para búsqueda y visualización">
+      <param name="Name" value="Kodak Document CD para búsqueda y visualización">
+      <param name="Local" value="Document_CD_for_Find_and_View.htm">
+      <param name="Name" value="Kodak Document CD para búsqueda y visualización">
+      <param name="Local" value="Document_CD_for_Find_and_View.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Combinación">
+      <param name="Name" value="Formatos de combinación de entrada">
+      <param name="Local" value="Input_combination_formats.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Combinación de formatos">
+      <param name="Name" value="Combinación de formatos de transformación">
+      <param name="Local" value="Combining_Transform_formats.htm">
+      <param name="Name" value="Combinación de formatos de transformación">
+      <param name="Local" value="Combining_Transform_formats.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Configuración de contenido de índice">
+      <param name="Name" value="Configuración de contenido de índice">
+      <param name="Local" value="Index_Content_Setup.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Configuración de códigos de barras y zonas OCR para la digitalización a color">
+      <param name="Name" value="Configuración de zonas de código de barras/OCR/detección de marcas para la digitalización a color">
+      <param name="Local" value="Setting_up_bar_code_OCR_mark_detection_zones_for_color_scanning.htm">
+      <param name="Name" value="Configuración de zonas de código de barras/OCR/detección de marcas para la digitalización a color">
+      <param name="Local" value="Setting_up_bar_code_OCR_mark_detection_zones_for_color_scanning.htm">
+      <param name="Name" value="Configuración de zonas de código de barras/OCR/detección de marcas para la digitalización a color">
+      <param name="Local" value="Setting_up_bar_code_OCR_mark_detection_zones_for_color_scanning.htm">
+      <param name="Name" value="Configuración de zonas de código de barras/OCR/detección de marcas para la digitalización a color">
+      <param name="Local" value="Setting_up_bar_code_OCR_mark_detection_zones_for_color_scanning.htm">
+      <param name="Name" value="Configuración de zonas de código de barras/OCR/detección de marcas para la digitalización a color">
+      <param name="Local" value="Setting_up_bar_code_OCR_mark_detection_zones_for_color_scanning.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Configuración de grupos de usuarios">
+      <param name="Name" value="Configuración de grupos de usuarios">
+      <param name="Local" value="Setting_up_user_groups.htm">
+      <param name="Name" value="Configuración de grupos de usuarios">
+      <param name="Local" value="Setting_up_user_groups.htm">
+      <param name="Name" value="Configuración de grupos de usuarios">
+      <param name="Local" value="Setting_up_user_groups.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Configuración de los ajustes de OCR y código de barras">
+      <param name="Name" value="Configuración de valores de código de barras, OCR y detección de marcas">
+      <param name="Local" value="Bar_code_,_OCR_and_Mark_Detection_settings_setup.htm">
+      <param name="Name" value="Configuración de valores de código de barras, OCR y detección de marcas">
+      <param name="Local" value="Bar_code_,_OCR_and_Mark_Detection_settings_setup.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Configuración de parches de función">
+      <param name="Name" value="Selección de Trabajo Inteligente">
+      <param name="Local" value="Intelligent_Job_Select.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Configuración de pestaña Indexación">
+      <param name="Name" value="Configuración de pestaña Indexación">
+      <param name="Local" value="Index_tab_setup.htm">
+      <param name="Name" value="Configuración de pestaña Indexación">
+      <param name="Local" value="Index_tab_setup.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Configuración de página en blanco">
+      <param name="Name" value="Acerca de las páginas en blanco">
+      <param name="Local" value="About_blank_pages.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Configuración de separación de código de recuento">
+      <param name="Name" value="Configuración de separación de código de recuento">
+      <param name="Local" value="Count_code_separation_setting.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Configuración de separación de parche 2, 3 o T">
+      <param name="Name" value="Configuración de separación de parche 2, 3 o T">
+      <param name="Local" value="Patch_2_3_or_T_separation_settings.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Configuración de separación de zona OCR">
+      <param name="Name" value="Configuración de separación de zona OCR">
+      <param name="Local" value="OCR_Zone_separation_setting.htm">
+      <param name="Name" value="Configuración de separación de zona OCR">
+      <param name="Local" value="OCR_Zone_separation_setting.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Configuración de un código de parche">
+      <param name="Name" value="Separación de lotes o documentos con códigos de parche">
+      <param name="Local" value="Separating_batches_or_documents_with_patch_codes.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Configuración de un nuevo usuario">
+      <param name="Name" value="Configuración de un nuevo usuario">
+      <param name="Local" value="Setting_up_a_new_user.htm">
+      <param name="Name" value="Configuración de un nuevo usuario">
+      <param name="Local" value="Setting_up_a_new_user.htm">
+      <param name="Name" value="Configuración de un nuevo usuario">
+      <param name="Local" value="Setting_up_a_new_user.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Configuración general">
+      <param name="Name" value="Configuración general">
+      <param name="Local" value="General_settings.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Creación de datos adjuntos (zonas OCR)">
+      <param name="Name" value="Creación de datos adjuntos mediante zonas de OCR">
+      <param name="Local" value="Creating_attachments_with_OCR_zones.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Creación de datos adjuntos con códigos de parche">
+      <param name="Name" value="Creación de datos adjuntos con códigos de parche">
+      <param name="Local" value="Creating_an_attachment_with_a_patch_code.htm">
+      <param name="Name" value="Creación de datos adjuntos con códigos de parche">
+      <param name="Local" value="Creating_an_attachment_with_a_patch_code.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Creación de datos adjuntos con zonas de código de barras">
+      <param name="Name" value="Creación de datos adjuntos con zonas de código de barras">
+      <param name="Local" value="Creating_an_attachment_with_bar_code_zones.htm">
+      <param name="Name" value="Creación de datos adjuntos con zonas de código de barras">
+      <param name="Local" value="Creating_an_attachment_with_bar_code_zones.htm">
+      <param name="Name" value="Creación de datos adjuntos con zonas de código de barras">
+      <param name="Local" value="Creating_an_attachment_with_bar_code_zones.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Creación de un nuevo documento">
+      <param name="Name" value="Creación de un nuevo documento">
+      <param name="Local" value="Creating_a_new_document.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Creación de un nuevo lote">
+      <param name="Name" value="Creación de un nuevo lote">
+      <param name="Local" value="creating_a_new_batch.htm">
+      <param name="Name" value="Creación de un nuevo lote">
+      <param name="Local" value="creating_a_new_batch.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Crear nuevo documento">
+      <param name="Name" value="Creación de un nuevo documento">
+      <param name="Local" value="Creating_a_new_document.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Abrir">
+      <param name="Name" value="Cuadro de diálogo Abrir (archivo)">
+      <param name="Local" value="Open_(file)_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Abrir (archivo)">
+      <param name="Local" value="Open_(file)_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Abrir (archivo)">
+      <param name="Local" value="Open_(file)_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Acerca de Kodak Capture Pro Software">
+      <param name="Name" value="Acerca del cuadro de diálogo">
+      <param name="Local" value="About_dialog_box.htm">
+      <param name="Name" value="Acerca del cuadro de diálogo">
+      <param name="Local" value="About_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Administrador de botones">
+      <param name="Name" value="Cuadro de diálogo Administrador de botones">
+      <param name="Local" value="Button_Manager_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Buscar carpeta">
+      <param name="Name" value="Cuadro de diálogo Buscar carpeta">
+      <param name="Local" value="Browse_for_folder_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Cambiar contraseña">
+      <param name="Name" value="Cuadro de diálogo Cambiar contraseña">
+      <param name="Local" value="Change_Password_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Cambiar contraseña">
+      <param name="Local" value="Change_Password_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Cambiar contraseña sysadmin">
+      <param name="Name" value="Cuadro de diálogo Cambiar contraseña sysadmin">
+      <param name="Local" value="Change_Password_sysadmin_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Cambiar contraseña sysadmin">
+      <param name="Local" value="Change_Password_sysadmin_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Cambiar contraseña sysadmin">
+      <param name="Local" value="Change_Password_sysadmin_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Cambiar nombre (de configuración de página)">
+      <param name="Name" value="Cuadro de diálogo Cambiar nombre (de configuración de página)">
+      <param name="Local" value="Rename_(page_setup)_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Cambiar nombre (de configuración de trabajo)">
+      <param name="Name" value="Cuadro de diálogo Cambiar nombre (de configuración de trabajo)">
+      <param name="Local" value="Rename_(Job_Setup)_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Cambiar nombre (de grupo)">
+      <param name="Name" value="Cuadro de diálogo Cambiar nombre (de grupo)">
+      <param name="Local" value="Rename_(group)_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Cambiar nombre de grupo">
+      <param name="Name" value="Cuadro de diálogo Cambiar nombre (de grupo)">
+      <param name="Local" value="Rename_(group)_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Cambiar nombre de lote">
+      <param name="Name" value="Cuadro de diálogo Cambiar nombre de lote">
+      <param name="Local" value="Rename_Batch_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Cambiar nombre de lote">
+      <param name="Local" value="Rename_Batch_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Cambiar nombre de lote">
+      <param name="Local" value="Rename_Batch_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Cambiar nombre de página">
+      <param name="Name" value="Cuadro de diálogo Cambiar nombre (de configuración de página)">
+      <param name="Local" value="Rename_(page_setup)_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Cambiar nombre de trabajo">
+      <param name="Name" value="Cuadro de diálogo Cambiar nombre (de configuración de trabajo)">
+      <param name="Local" value="Rename_(Job_Setup)_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de Capture Software 6.x">
+      <param name="Name" value="Cuadro de diálogo Configuración de Capture Software 6.x">
+      <param name="Local" value="Capture_Software_6.x_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de código de barras">
+      <param name="Name" value="Cuadro de diálogo Configuración de zona de código de barras">
+      <param name="Local" value="Bar_Code_Zone_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de diseño personalizado">
+      <param name="Name" value="Cuadro de diálogo Configuración de disposición personalizada">
+      <param name="Local" value="Customized_Layout_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de estación de trabajo">
+      <param name="Name" value="Cuadro de diálogo Configuración de estación de trabajo">
+      <param name="Local" value="Workstation_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración de estación de trabajo">
+      <param name="Local" value="Workstation_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de formato de 16 bits HVCS">
+      <param name="Name" value="Cuadro de diálogo Configuración de formato de 16 bits HVCS">
+      <param name="Local" value="HVCS_16-bit_Format_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de fórmula">
+      <param name="Name" value="Cuadro de diálogo Configuración de fórmula">
+      <param name="Local" value="Formula_Configuration_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de impresión">
+      <param name="Name" value="">
+      <param name="Local" value="Print_Setting_dialog_box.htm">
+      <param name="Name" value="">
+      <param name="Local" value="Print_Setting_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de incremento de desplazamiento">
+      <param name="Name" value="Cuadro de diálogo Configuración de incremento de desplazamiento">
+      <param name="Local" value="Pan_Step_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de incremento de zoom">
+      <param name="Name" value="Cuadro de diálogo Configuración de incremento de zoom">
+      <param name="Local" value="zoom_step_setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración de incremento de zoom">
+      <param name="Local" value="zoom_step_setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de lista (indexación)">
+      <param name="Name" value="Cuadro de diálogo Configuración de lista (indexación)">
+      <param name="Local" value="List_Setup_(index)_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración de lista (indexación)">
+      <param name="Local" value="List_Setup_(index)_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de mensaje">
+      <param name="Name" value="Cuadro de diálogo Configuración de mensaje">
+      <param name="Local" value="Message_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de mensaje.">
+      <param name="Name" value="Cuadro de diálogo Configuración de mensaje">
+      <param name="Local" value="Message_Configuration_dialog_box..htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de método abreviado">
+      <param name="Name" value="Cuadro de diálogo Configuración de método abreviado">
+      <param name="Local" value="Shortcut_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de OCR">
+      <param name="Name" value="Cuadro de diálogo Configuración de zona OCR">
+      <param name="Local" value="OCR_Zone_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de PDF">
+      <param name="Name" value="Cuadro de diálogo Configuración de PDF">
+      <param name="Local" value="PDF_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración de PDF">
+      <param name="Local" value="PDF_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración de PDF">
+      <param name="Local" value="PDF_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de PDF con capacidad de búsqueda">
+      <param name="Name" value="Cuadro de diálogo Configuración de PDF con capacidad de búsqueda">
+      <param name="Local" value="Searchable_PDF_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración de PDF con capacidad de búsqueda">
+      <param name="Local" value="Searchable_PDF_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración de PDF con capacidad de búsqueda">
+      <param name="Local" value="Searchable_PDF_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de página">
+      <param name="Name" value="Cuadro de diálogo Configuración de página">
+      <param name="Local" value="Page_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración de página">
+      <param name="Local" value="Page_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración de página">
+      <param name="Local" value="Page_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de página: pestaña Dividir">
+      <param name="Name" value="Pestaña Dividir">
+      <param name="Local" value="Split_tab.htm">
+      <param name="Name" value="Pestaña Dividir">
+      <param name="Local" value="Split_tab.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de página: pestaña Eliminación automática">
+      <param name="Name" value="Pestaña Eliminación automática">
+      <param name="Local" value="AutoDelete_tab.htm">
+      <param name="Name" value="Pestaña Eliminación automática">
+      <param name="Local" value="AutoDelete_tab.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de página: pestaña Fusionar">
+      <param name="Name" value="Pestaña Fusionar del cuadro de diálogo Configuración de página">
+      <param name="Local" value="Merge_tab_Page_Setup_dialog_box.htm">
+      <param name="Name" value="Pestaña Fusionar del cuadro de diálogo Configuración de página">
+      <param name="Local" value="Merge_tab_Page_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de página: pestaña Imagen">
+      <param name="Name" value="Cuadro de diálogo Configuración de página: pestaña Imagen">
+      <param name="Local" value="Image_tab_Page_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración de página: pestaña Imagen">
+      <param name="Local" value="Image_tab_Page_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración de página: pestaña Imagen">
+      <param name="Local" value="Image_tab_Page_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de tamaño de imagen en miniatura">
+      <param name="Name" value="Cuadro de diálogo Configuración de tamaño de imagen en miniatura">
+      <param name="Local" value="Thumbnail_Image_Size_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración de tamaño de imagen en miniatura">
+      <param name="Local" value="Thumbnail_Image_Size_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de texto (delimitado)">
+      <param name="Name" value="Cuadro de diálogo Configuración de texto (delimitado)">
+      <param name="Local" value="Text_(delimited)_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración de texto (delimitado)">
+      <param name="Local" value="Text_(delimited)_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de TIFF">
+      <param name="Name" value="Cuadro de diálogo Configuración de TIFF">
+      <param name="Local" value="TIFF_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración de TIFF">
+      <param name="Local" value="TIFF_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de trabajo">
+      <param name="Name" value="Cuadro de diálogo Configuración de trabajo">
+      <param name="Local" value="Job_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración de trabajo">
+      <param name="Local" value="Job_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración de trabajo">
+      <param name="Local" value="Job_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de trabajo: pestaña Captura, configuración de lote">
+      <param name="Name" value="Configuración de los ajustes de lote">
+      <param name="Local" value="Batch_settings_setup.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de trabajo: pestaña Captura, configuración general">
+      <param name="Name" value="Configuración general">
+      <param name="Local" value="General_settings.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de trabajo: pestaña Captura, cuatro valores de configuración de separación">
+      <param name="Name" value="Descripción general de los valores de configuración de separación">
+      <param name="Local" value="Overview_of_Separation_Settings.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de ubicación">
+      <param name="Name" value="Ubicación: cuadro de diálogo Configuración de nombre de archivo">
+      <param name="Local" value="Location_-_Filename_Setup_dialog_box.htm">
+      <param name="Name" value="Ubicación: cuadro de diálogo Configuración de nombre de archivo">
+      <param name="Local" value="Location_-_Filename_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de usuario">
+      <param name="Name" value="Cuadro de diálogo Configuración de usuario">
+      <param name="Local" value="User_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración de usuario">
+      <param name="Local" value="User_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de usuario: pestaña Grupos">
+      <param name="Name" value="Pestaña Grupos">
+      <param name="Local" value="Groups_tab.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración de usuario: pestaña Usuario">
+      <param name="Name" value="Pestaña Usuario">
+      <param name="Local" value="User_tab.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración del campo de texto CC de correo electrónico">
+      <param name="Name" value="Cuadro de diálogo Configuración del campo de texto Cc de correo electrónico">
+      <param name="Local" value="cc_Text_Field_Email_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración del campo de texto Cc de correo electrónico">
+      <param name="Local" value="cc_Text_Field_Email_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración del campo de texto Cc de correo electrónico">
+      <param name="Local" value="cc_Text_Field_Email_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración del campo de texto CCO de correo electrónico">
+      <param name="Name" value="Cuadro de diálogo Configuración del campo de texto Cco de correo electrónico">
+      <param name="Local" value="bcc_Text_Field_Email_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración del campo de texto Cco de correo electrónico">
+      <param name="Local" value="bcc_Text_Field_Email_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración del campo de texto Cco de correo electrónico">
+      <param name="Local" value="bcc_Text_Field_Email_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración del campo de texto Cuerpo del correo electrónico">
+      <param name="Name" value="Cuadro de diálogo Configuración del campo de texto del cuerpo de correo electrónico">
+      <param name="Local" value="Email_Body_Text_Field_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración del campo de texto del cuerpo de correo electrónico">
+      <param name="Local" value="Email_Body_Text_Field_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración del campo de texto Nombre de datos adjuntos de correo electrónico">
+      <param name="Name" value="Cuadro de diálogo Configuración del campo de texto Nombre de datos adjuntos de correo electrónico">
+      <param name="Local" value="Attachment_Name_Text_Field_Email_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración del campo de texto Nombre de datos adjuntos de correo electrónico">
+      <param name="Local" value="Attachment_Name_Text_Field_Email_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración del campo de texto Nombre de datos adjuntos de correo electrónico">
+      <param name="Local" value="Attachment_Name_Text_Field_Email_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración del campo de texto Nombre de datos adjuntos de correo electrónico">
+      <param name="Local" value="Attachment_Name_Text_Field_Email_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración del campo de texto Para del correo electrónico">
+      <param name="Name" value="Cuadro de diálogo Configuración de correo electrónico - Campo En texto">
+      <param name="Local" value="To_Text_Field_Email_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración de correo electrónico - Campo En texto">
+      <param name="Local" value="To_Text_Field_Email_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración del trabajo, pestaña Captura - Valores de configuración de OCR y código de barras">
+      <param name="Name" value="Configuración de valores de código de barras, OCR y detección de marcas">
+      <param name="Local" value="Bar_code_,_OCR_and_Mark_Detection_settings_setup.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración del título predeterminado de correo electrónico">
+      <param name="Name" value="Título predeterminado del cuadro de diálogo de configuración del correo electrónico">
+      <param name="Local" value="Default_title_of_e-mail_Setup_dialog_box.htm">
+      <param name="Name" value="Título predeterminado del cuadro de diálogo de configuración del correo electrónico">
+      <param name="Local" value="Default_title_of_e-mail_Setup_dialog_box.htm">
+      <param name="Name" value="Título predeterminado del cuadro de diálogo de configuración del correo electrónico">
+      <param name="Local" value="Default_title_of_e-mail_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración del valor de campo fijo">
+      <param name="Name" value="Cuadro de diálogo Configuración del valor de campo fijo">
+      <param name="Local" value="Fixed_Field_Value_Configuration_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración del valor predeterminado">
+      <param name="Name" value="Cuadro de diálogo Configuración del valor predeterminado">
+      <param name="Local" value="Default_Value_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración del valor predeterminado">
+      <param name="Local" value="Default_Value_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración estándar">
+      <param name="Name" value="Cuadro de diálogo Valores de configuración estándar">
+      <param name="Local" value="Standard_Settings_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración JPEG">
+      <param name="Name" value="Cuadro de diálogo Configuración JPEG">
+      <param name="Local" value="JPEG_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración JPEG">
+      <param name="Local" value="JPEG_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración JPEG">
+      <param name="Local" value="JPEG_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración JPEG2000">
+      <param name="Name" value="Cuadro de diálogo Configuración JPEG2000">
+      <param name="Local" value="JPEG2000_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración JPEG2000">
+      <param name="Local" value="JPEG2000_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración JPEG2000">
+      <param name="Local" value="JPEG2000_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configuración XML">
+      <param name="Name" value="Cuadro de diálogo Configuración XML">
+      <param name="Local" value="XML_Setup_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configuración XML">
+      <param name="Local" value="XML_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Configurar contador">
+      <param name="Name" value="Cuadro de diálogo Configurar contador">
+      <param name="Local" value="Set_Counter_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Configurar contador">
+      <param name="Local" value="Set_Counter_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Copiar imagen a la configuración de trabajo">
+      <param name="Name" value="Copiar imagen a cuadro de diálogo Configuración del trabajo">
+      <param name="Local" value="Copy_image_to_job_setup_dialog_box.htm">
+      <param name="Name" value="Copiar imagen a cuadro de diálogo Configuración del trabajo">
+      <param name="Local" value="Copy_image_to_job_setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Digitalizar imagen">
+      <param name="Name" value="Cuadro de diálogo Digitalizar imagen">
+      <param name="Local" value="Scan_Image_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Digitalizar imagen">
+      <param name="Local" value="Scan_Image_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Digitalizar imagen">
+      <param name="Local" value="Scan_Image_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Dirección de imagen">
+      <param name="Name" value="Cuadro de diálogo Dirección de imagen">
+      <param name="Local" value="Image_Address_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Dirección de imagen">
+      <param name="Local" value="Image_Address_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Dirección de imagen">
+      <param name="Local" value="Image_Address_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Documento: agregar campo de índice">
+      <param name="Name" value="Cuadro de diálogo Documento: agregar campo de índice">
+      <param name="Local" value="Document_Add_Index_Field_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Documento: agregar campo de índice">
+      <param name="Local" value="Document_Add_Index_Field_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Documento: editar campo de índice">
+      <param name="Name" value="Cuadro de diálogo Documento: editar campo de índice">
+      <param name="Local" value="Document_Edit_Index_Field_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Documento: editar campo de índice">
+      <param name="Local" value="Document_Edit_Index_Field_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Eliminar documentos del intervalo">
+      <param name="Name" value="Cuadro de diálogo Eliminar documentos del intervalo">
+      <param name="Local" value="Delete_Documents_in_Range_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Eliminar documentos del intervalo">
+      <param name="Local" value="Delete_Documents_in_Range_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Eliminar imágenes en blanco">
+      <param name="Name" value="Cuadro de diálogo Eliminar imágenes en blanco">
+      <param name="Local" value="Remove_Blank_Images_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Eliminar imágenes en blanco">
+      <param name="Local" value="Remove_Blank_Images_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Eliminar imágenes en blanco">
+      <param name="Local" value="Remove_Blank_Images_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Exportar">
+      <param name="Name" value="Cuadro de diálogo Exportar (configuración del trabajo)">
+      <param name="Local" value="Export_(job_setup)_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Factor de ampliación">
+      <param name="Name" value="Cuadro de diálogo Factor de ampliación">
+      <param name="Local" value="Magnification_Ratio_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Factor de ampliación">
+      <param name="Local" value="Magnification_Ratio_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Guardar como">
+      <param name="Name" value="Cuadro de diálogo Guardar como (configuración de página)">
+      <param name="Local" value="Save_as_(page_setup)_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Guardar como (configuración de página)">
+      <param name="Local" value="Save_as_(page_setup)_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Guardar como (configuración de página)">
+      <param name="Name" value="Cuadro de diálogo Guardar como (configuración de página)">
+      <param name="Local" value="Save_as_(page_setup)_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Guardar como (configuración de trabajo)">
+      <param name="Name" value="Cuadro de diálogo Guardar como (configuración de trabajo)">
+      <param name="Local" value="Save_As_(job_setup)_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Guardar como (grupo)">
+      <param name="Name" value="Cuadro de diálogo Guardar como (grupo)">
+      <param name="Local" value="Save_As_(group)_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Guardar como (grupo)">
+      <param name="Local" value="Save_As_(group)_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Guardar como (grupo)">
+      <param name="Local" value="Save_As_(group)_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Guardar como PDF">
+      <param name="Name" value="Cuadro de diálogo Guardar como PDF">
+      <param name="Local" value="Save_as_PDF_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Guardar como PDF">
+      <param name="Local" value="Save_as_PDF_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Guardar como PDF">
+      <param name="Local" value="Save_as_PDF_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Importar">
+      <param name="Name" value="Cuadro de diálogo Importar (configuración de trabajo)">
+      <param name="Local" value="Import_job_setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Importar configuración de trabajo">
+      <param name="Name" value="Cuadro de diálogo Importar (configuración de trabajo)">
+      <param name="Local" value="Import_job_setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Ir a documento">
+      <param name="Name" value="Cuadro de diálogo Ir a documento">
+      <param name="Local" value="go_to_document_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Ir a documento">
+      <param name="Local" value="go_to_document_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Ir a imagen">
+      <param name="Name" value="Cuadro de diálogo Ir a imagen">
+      <param name="Local" value="go_to_image_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Ir a imagen">
+      <param name="Local" value="go_to_image_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Lista de configuraciones de página">
+      <param name="Name" value="Cuadro de diálogo Lista de configuraciones de página">
+      <param name="Local" value="Page_Setup_List_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Lista de configuraciones de página">
+      <param name="Local" value="Page_Setup_List_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Lote: agregar campo de índice">
+      <param name="Name" value="Cuadro de diálogo Lote: agregar campo de índice">
+      <param name="Local" value="Batch_Add_Index_Field_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Lote: agregar campo de índice">
+      <param name="Local" value="Batch_Add_Index_Field_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Lote: editar campo de índice">
+      <param name="Name" value="Cuadro de diálogo Lote: editar campo de índice">
+      <param name="Local" value="Batch_Edit_Index_Field_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Lote: editar campo de índice">
+      <param name="Local" value="Batch_Edit_Index_Field_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Mostrar opciones">
+      <param name="Name" value="Cuadro de diálogo Mostrar opciones">
+      <param name="Local" value="Show_Options_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Mostrar opciones">
+      <param name="Local" value="Show_Options_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Nuevo lote">
+      <param name="Name" value="Cuadro de diálogo Nuevo lote">
+      <param name="Local" value="New_Batch_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Nuevo lote">
+      <param name="Local" value="New_Batch_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Nuevo usuario">
+      <param name="Name" value="Cuadro de diálogo Nuevo usuario">
+      <param name="Local" value="New_User_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Nuevo usuario">
+      <param name="Local" value="New_User_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Opciones de cierre">
+      <param name="Name" value="Cuadro de diálogo Opciones de cierre">
+      <param name="Local" value="Shutdown_Options_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Opciones de cierre">
+      <param name="Local" value="Shutdown_Options_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Opciones de cierre">
+      <param name="Local" value="Shutdown_Options_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Probar imagen">
+      <param name="Name" value="Cuadro de diálogo Probar imagen">
+      <param name="Local" value="Test_Image_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Probar imagen">
+      <param name="Local" value="Test_Image_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Propiedades generales de código de barras y OCR">
+      <param name="Name" value="Cuadro de diálogo Propiedades generales de código de barras y OCR">
+      <param name="Local" value="General_Bar_Code_and_OCR_Properties_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Propiedades generales de código de barras y OCR">
+      <param name="Local" value="General_Bar_Code_and_OCR_Properties_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Propiedades generales de código de barras y OCR">
+      <param name="Local" value="General_Bar_Code_and_OCR_Properties_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Propiedades generales de código de barras y OCR">
+      <param name="Local" value="General_Bar_Code_and_OCR_Properties_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Seleccionar escáner">
+      <param name="Name" value="Configuración de destino de Microsoft SharePoint">
+      <param name="Local" value="Select_Source_dialog_box.htm">
+      <param name="Name" value="Configuración de destino de Microsoft SharePoint">
+      <param name="Local" value="Select_Source_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Sustituir caracteres">
+      <param name="Name" value="Cuadro de diálogo Sustituir caracteres">
+      <param name="Local" value="Substitute_Characters_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Valores de OCR y código de barras">
+      <param name="Name" value="Cuadro de diálogo Valores de OCR, código de barras y detección de marcas">
+      <param name="Local" value="Bar_Code_,_OCR_and_Mark_Detection_Values_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Valores de OCR, código de barras y detección de marcas">
+      <param name="Local" value="Bar_Code_,_OCR_and_Mark_Detection_Values_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Valores de OCR, código de barras y detección de marcas">
+      <param name="Local" value="Bar_Code_,_OCR_and_Mark_Detection_Values_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadro de diálogo Vista previa del suavizado de color de fondo">
+      <param name="Name" value="Cuadro de diálogo Vista previa del suavizado de color de fondo">
+      <param name="Local" value="Background_Color_Smoothing_Preview_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Vista previa del suavizado de color de fondo">
+      <param name="Local" value="Background_Color_Smoothing_Preview_dialog_box.htm">
+      <param name="Name" value="Cuadro de diálogo Vista previa del suavizado de color de fondo">
+      <param name="Local" value="Background_Color_Smoothing_Preview_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Cuadros de diálogo de Acceso a la separación por parche">
+      <param name="Name" value="Separación de lotes o documentos con códigos de parche">
+      <param name="Local" value="Separating_batches_or_documents_with_patch_codes.htm">
+      <param name="Name" value="Separación de lotes o documentos con códigos de parche">
+      <param name="Local" value="Separating_batches_or_documents_with_patch_codes.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Definición del rango para el tamaño de imagen">
+      <param name="Name" value="Definición del rango para el tamaño de imagen">
+      <param name="Local" value="Setting_the_range_for_image_size.htm">
+      <param name="Name" value="Definición del rango para el tamaño de imagen">
+      <param name="Local" value="Setting_the_range_for_image_size.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Definición del rango para el tamaño de imagen OCR">
+      <param name="Name" value="Definición del rango para el tamaño de imagen OCR">
+      <param name="Local" value="Setting_the_range_for_OCR_image_size.htm">
+      <param name="Name" value="Definición del rango para el tamaño de imagen OCR">
+      <param name="Local" value="Setting_the_range_for_OCR_image_size.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Descargos de responsabilidad de código de barras y OCR">
+      <param name="Name" value="Descargos de responsabilidad de código de barras y OCR">
+      <param name="Local" value="Bar_Code_and_OCR_Disclaimers.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Descripción del producto">
+      <param name="Name" value="Descripción del producto">
+      <param name="Local" value="Product_Description.htm">
+      <param name="Name" value="Descripción del producto">
+      <param name="Local" value="Product_Description.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Descripción general de la pestaña Captura">
+      <param name="Name" value="Descripción general de la pestaña Captura">
+      <param name="Local" value="Overview_of_Capture_tab.htm">
+      <param name="Name" value="Descripción general de la pestaña Captura">
+      <param name="Local" value="Overview_of_Capture_tab.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Descripción general de los formatos de salida">
+      <param name="Name" value="Formatos de salida">
+      <param name="Local" value="Output_formats.htm">
+      <param name="Name" value="Formatos de salida">
+      <param name="Local" value="Output_formats.htm">
+      <param name="Name" value="Formatos de salida">
+      <param name="Local" value="Output_formats.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Desplazamiento a una imagen específica">
+      <param name="Name" value="Desplazamiento a una imagen específica">
+      <param name="Local" value="Going_to_a_specific_image.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Detención del escáner en Capture Pro Software">
+      <param name="Name" value="Detención del scanner desde el software">
+      <param name="Local" value="Stopping_the_scanner_within_the_the_software.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Dibujo y eliminación de una región">
+      <param name="Name" value="Dibujo y eliminación de una región">
+      <param name="Local" value="Drawing_and_deleting_a_region.htm">
+      <param name="Name" value="Dibujo y eliminación de una región">
+      <param name="Local" value="Drawing_and_deleting_a_region.htm">
+      <param name="Name" value="Dibujo y eliminación de una región">
+      <param name="Local" value="Drawing_and_deleting_a_region.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Dibujo y selección de zonas de código de barras">
+      <param name="Name" value="Dibujo y selección de una zona de código de barras">
+      <param name="Local" value="Drawing_and_selecting_a_bar_code_zone.htm">
+      <param name="Name" value="Dibujo y selección de una zona de código de barras">
+      <param name="Local" value="Drawing_and_selecting_a_bar_code_zone.htm">
+      <param name="Name" value="Dibujo y selección de una zona de código de barras">
+      <param name="Local" value="Drawing_and_selecting_a_bar_code_zone.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Dibujo y selección de zonas de OCR">
+      <param name="Name" value="Dibujo y selección de una zona de OCR">
+      <param name="Local" value="Drawing_and_selecting_an_OCR_zone.htm">
+      <param name="Name" value="Dibujo y selección de una zona de OCR">
+      <param name="Local" value="Drawing_and_selecting_an_OCR_zone.htm">
+      <param name="Name" value="Dibujo y selección de una zona de OCR">
+      <param name="Local" value="Drawing_and_selecting_an_OCR_zone.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Digitalización de una imagen para la configuración de código de barras">
+      <param name="Name" value="Digitalización de una imagen para la configuración de código de barras">
+      <param name="Local" value="Scanning_an_image_for_bar_code_setup.htm">
+      <param name="Name" value="Digitalización de una imagen para la configuración de código de barras">
+      <param name="Local" value="Scanning_an_image_for_bar_code_setup.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Digitalización de una imagen para la configuración de OCR">
+      <param name="Name" value="Digitalización de una imagen para la configuración de OCR">
+      <param name="Local" value="Scanning_an_image_for_OCR_setup.htm">
+      <param name="Name" value="Digitalización de una imagen para la configuración de OCR">
+      <param name="Local" value="Scanning_an_image_for_OCR_setup.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="División de un documento">
+      <param name="Name" value="División de un documento">
+      <param name="Local" value="Splitting_a_document.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="División de una imagen">
+      <param name="Name" value="División de una imagen">
+      <param name="Local" value="Spliting_an_image.htm">
+      <param name="Name" value="División de una imagen">
+      <param name="Local" value="Spliting_an_image.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Doc-X Import (Minolta MI3MS 3000)">
+      <param name="Name" value="Minolta MI3MS 3000 Doc-X Import">
+      <param name="Local" value="Doc-X_Import_(Minolta_MI3MS_3000).htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="DocuWare (ALOS)">
+      <param name="Name" value="DocuWare (ALOS)">
+      <param name="Local" value="DocuWare_(ALOS).htm">
+      <param name="Name" value="DocuWare (ALOS)">
+      <param name="Local" value="DocuWare_(ALOS).htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Ejemplos de nombre de archivo de entrada definido por el usuario">
+      <param name="Name" value="User_defined_input_file_name_examplesEjemplos de nombre de archivo de entrada definido por el usuario">
+      <param name="Local" value="User_defined_input_file_name_examples.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Eliminación de imágenes en blanco">
+      <param name="Name" value="Eliminación de imágenes en blanco de un lote">
+      <param name="Local" value="Removing_blank_images_from_a_batch.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Eliminación de imágenes en blanco de un lote">
+      <param name="Name" value="Eliminación de imágenes en blanco de un lote">
+      <param name="Local" value="Removing_blank_images_from_a_batch.htm">
+      <param name="Name" value="Eliminación de imágenes en blanco de un lote">
+      <param name="Local" value="Removing_blank_images_from_a_batch.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Eliminación de un campo de índice de documento">
+      <param name="Name" value="Eliminación de un campo de índice de documentos">
+      <param name="Local" value="Deleting_a_document_index_field.htm">
+      <param name="Name" value="Eliminación de un campo de índice de documentos">
+      <param name="Local" value="Deleting_a_document_index_field.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Eliminación de un campo de índice de lote">
+      <param name="Name" value="Eliminación de un campo de índice de lotes">
+      <param name="Local" value="Deleting_a_batch_index_field.htm">
+      <param name="Name" value="Eliminación de un campo de índice de lotes">
+      <param name="Local" value="Deleting_a_batch_index_field.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Eliminación de un intervalo de documentos">
+      <param name="Name" value="Eliminación de un intervalo de documentos">
+      <param name="Local" value="Deleting_a_range_of_documents.htm">
+      <param name="Name" value="Eliminación de un intervalo de documentos">
+      <param name="Local" value="Deleting_a_range_of_documents.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Eliminación de un lote">
+      <param name="Name" value="Eliminación de un lote">
+      <param name="Local" value="Deleting_a_batch.htm">
+      <param name="Name" value="Eliminación de un lote">
+      <param name="Local" value="Deleting_a_batch.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Eliminación de un trabajo">
+      <param name="Name" value="Eliminación de una configuración de trabajo">
+      <param name="Local" value="Deleting_a_job_setup.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Eliminación de una configuración de trabajo">
+      <param name="Name" value="Eliminación de una configuración de trabajo">
+      <param name="Local" value="Deleting_a_job_setup.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Eliminación de una zona de código de barras">
+      <param name="Name" value="Eliminación de una zona de código de barras">
+      <param name="Local" value="Deleting_a_bar_code_zone.htm">
+      <param name="Name" value="Eliminación de una zona de código de barras">
+      <param name="Local" value="Deleting_a_bar_code_zone.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Eliminación de una zona OCR">
+      <param name="Name" value="Eliminación de una zona OCR">
+      <param name="Local" value="Deleting_an_OCR_zone.htm">
+      <param name="Name" value="Eliminación de una zona OCR">
+      <param name="Local" value="Deleting_an_OCR_zone.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Eliminar un grupo">
+      <param name="Name" value="Eliminación de un grupo">
+      <param name="Local" value="Deleting_a_group.htm">
+      <param name="Name" value="Eliminación de un grupo">
+      <param name="Local" value="Deleting_a_group.htm">
+      <param name="Name" value="Eliminación de un grupo">
+      <param name="Local" value="Deleting_a_group.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Eliminar un usuario">
+      <param name="Name" value="Eliminación de un usuario">
+      <param name="Local" value="Deleting_a_user.htm">
+      <param name="Name" value="Eliminación de un usuario">
+      <param name="Local" value="Deleting_a_user.htm">
+      <param name="Name" value="Eliminación de un usuario">
+      <param name="Local" value="Deleting_a_user.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="EMC - Application Xtender">
+      <param name="Name" value="EMC - Application Xtender">
+      <param name="Local" value="OTG_-_Application_Xtender.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="EMC Captiva Formware">
+      <param name="Name" value="EMC Captiva Formware">
+      <param name="Local" value="Captiva_Formware.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="eMedia Filer (Optika)">
+      <param name="Name" value="eMedia Filer (Optika)">
+      <param name="Local" value="eMedia_Filer_(Optika).htm">
+      <param name="Name" value="eMedia Filer (Optika)">
+      <param name="Local" value="eMedia_Filer_(Optika).htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="emPower (FYI)">
+      <param name="Name" value="emPower (FYI)">
+      <param name="Local" value="emPower_(FYI).htm">
+      <param name="Name" value="emPower (FYI)">
+      <param name="Local" value="emPower_(FYI).htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Escáner Kodak Digital Science 3520">
+      <param name="Name" value="Scanner Kodak Digital Science 3520">
+      <param name="Local" value="Kodak_Digital_Science_3520_Scanner.htm">
+      <param name="Name" value="Scanner Kodak Digital Science 3520">
+      <param name="Local" value="Kodak_Digital_Science_3520_Scanner.htm">
+      <param name="Name" value="Scanner Kodak Digital Science 3520">
+      <param name="Local" value="Kodak_Digital_Science_3520_Scanner.htm">
+      <param name="Name" value="Scanner Kodak Digital Science 3520">
+      <param name="Local" value="Kodak_Digital_Science_3520_Scanner.htm">
+      <param name="Name" value="Scanner Kodak Digital Science 3520">
+      <param name="Local" value="Kodak_Digital_Science_3520_Scanner.htm">
+      <param name="Name" value="Scanner Kodak Digital Science 3520">
+      <param name="Local" value="Kodak_Digital_Science_3520_Scanner.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Escáner Kodak i1400">
+      <param name="Name" value="Scanners de la serie i1400 de  Kodak">
+      <param name="Local" value="Kodak_i1400_Series_Scanners.htm">
+      <param name="Name" value="Scanners de la serie i1400 de  Kodak">
+      <param name="Local" value="Kodak_i1400_Series_Scanners.htm">
+      <param name="Name" value="Scanners de la serie i1400 de  Kodak">
+      <param name="Local" value="Kodak_i1400_Series_Scanners.htm">
+      <param name="Name" value="Scanners de la serie i1400 de  Kodak">
+      <param name="Local" value="Kodak_i1400_Series_Scanners.htm">
+      <param name="Name" value="Scanners de la serie i1400 de  Kodak">
+      <param name="Local" value="Kodak_i1400_Series_Scanners.htm">
+      <param name="Name" value="Scanners de la serie i1400 de  Kodak">
+      <param name="Local" value="Kodak_i1400_Series_Scanners.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Escáner Kodak i1860">
+      <param name="Name" value="Escáneres Kodak de la serie i1800">
+      <param name="Local" value="Kodak_i1800_Series_Scanners.htm">
+      <param name="Name" value="Escáneres Kodak de la serie i1800">
+      <param name="Local" value="Kodak_i1800_Series_Scanners.htm">
+      <param name="Name" value="Escáneres Kodak de la serie i1800">
+      <param name="Local" value="Kodak_i1800_Series_Scanners.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Escáner Kodak i280">
+      <param name="Name" value="Scanners de la serie Kodak i200">
+      <param name="Local" value="Kodak_i280_Series_Scanners.htm">
+      <param name="Name" value="Scanners de la serie Kodak i200">
+      <param name="Local" value="Kodak_i280_Series_Scanners.htm">
+      <param name="Name" value="Scanners de la serie Kodak i200">
+      <param name="Local" value="Kodak_i280_Series_Scanners.htm">
+      <param name="Name" value="Scanners de la serie Kodak i200">
+      <param name="Local" value="Kodak_i280_Series_Scanners.htm">
+      <param name="Name" value="Scanners de la serie Kodak i200">
+      <param name="Local" value="Kodak_i280_Series_Scanners.htm">
+      <param name="Name" value="Scanners de la serie Kodak i200">
+      <param name="Local" value="Kodak_i280_Series_Scanners.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Escáner Kodak i600">
+      <param name="Name" value="Scanners Kodak serie i600">
+      <param name="Local" value="Kodak_i600_Series_Scanners.htm">
+      <param name="Name" value="Scanners Kodak serie i600">
+      <param name="Local" value="Kodak_i600_Series_Scanners.htm">
+      <param name="Name" value="Scanners Kodak serie i600">
+      <param name="Local" value="Kodak_i600_Series_Scanners.htm">
+      <param name="Name" value="Scanners Kodak serie i600">
+      <param name="Local" value="Kodak_i600_Series_Scanners.htm">
+      <param name="Name" value="Scanners Kodak serie i600">
+      <param name="Local" value="Kodak_i600_Series_Scanners.htm">
+      <param name="Name" value="Scanners Kodak serie i600">
+      <param name="Local" value="Kodak_i600_Series_Scanners.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Escáner Kodak i700">
+      <param name="Name" value="Scanners Kodak serie i700">
+      <param name="Local" value="Kodak_i700_Series_Scanners.htm">
+      <param name="Name" value="Scanners Kodak serie i700">
+      <param name="Local" value="Kodak_i700_Series_Scanners.htm">
+      <param name="Name" value="Scanners Kodak serie i700">
+      <param name="Local" value="Kodak_i700_Series_Scanners.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Escáner Kodak i800">
+      <param name="Name" value="Scanners Kodak serie i800">
+      <param name="Local" value="Kodak_i800_Series_Scanners.htm">
+      <param name="Name" value="Scanners Kodak serie i800">
+      <param name="Local" value="Kodak_i800_Series_Scanners.htm">
+      <param name="Name" value="Scanners Kodak serie i800">
+      <param name="Local" value="Kodak_i800_Series_Scanners.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Escáneres compatibles con Kodak Capture Pro Software">
+      <param name="Name" value="Escáneres compatibles">
+      <param name="Local" value="Supported_scanners.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Especificación de un valor de índice predeterminado">
+      <param name="Name" value="Especificación de un valor de índice predeterminado">
+      <param name="Local" value="Index_default_value_specification.htm">
+      <param name="Name" value="Especificación de un valor de índice predeterminado">
+      <param name="Local" value="Index_default_value_specification.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Exención de responsabilidad">
+      <param name="Name" value="Descargos de responsabilidad de código de barras y OCR">
+      <param name="Local" value="Bar_Code_and_OCR_Disclaimers.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Explorador de lotes">
+      <param name="Name" value="Explorador de lotes">
+      <param name="Local" value="Batch_Explorer.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Exportación de un trabajo">
+      <param name="Name" value="Exportación de un trabajo">
+      <param name="Local" value="Exporting_a_job.htm">
+      <param name="Name" value="Exportación de un trabajo">
+      <param name="Local" value="Exporting_a_job.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="File Magic Plus/Fortis">
+      <param name="Name" value="File Magic Plus/Fortis">
+      <param name="Local" value="File_Magic_Plus_Fortis.htm">
+      <param name="Name" value="File Magic Plus/Fortis">
+      <param name="Local" value="File_Magic_Plus_Fortis.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="FilePower (Optika)">
+      <param name="Name" value="FilePower (Optika)">
+      <param name="Local" value="FilePower_(Optika).htm">
+      <param name="Name" value="FilePower (Optika)">
+      <param name="Local" value="FilePower_(Optika).htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Formatos de cadena fija">
+      <param name="Name" value="Formatos de cadena fija">
+      <param name="Local" value="Fixed_string_formats.htm">
+      <param name="Name" value="Formatos de cadena fija">
+      <param name="Local" value="Fixed_string_formats.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Formatos de cadena fija de entrada">
+      <param name="Name" value="Formatos de cadena fija de entrada">
+      <param name="Local" value="Input_fixed_string_formats.htm">
+      <param name="Name" value="Formatos de cadena fija de entrada">
+      <param name="Local" value="Input_fixed_string_formats.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Formatos de combinación de entrada">
+      <param name="Name" value="Formatos de combinación de entrada">
+      <param name="Local" value="Input_combination_formats.htm">
+      <param name="Name" value="Formatos de combinación de entrada">
+      <param name="Local" value="Input_combination_formats.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Formatos de fecha y hora">
+      <param name="Name" value="Formatos de fecha y hora">
+      <param name="Local" value="Time_formats.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Formatos de fecha y hora de entrada">
+      <param name="Name" value="Formatos de fecha y hora de entrada">
+      <param name="Local" value="Input_time_formats.htm">
+      <param name="Name" value="Formatos de fecha y hora de entrada">
+      <param name="Local" value="Input_time_formats.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Formatos de número">
+      <param name="Name" value="Formatos de número">
+      <param name="Local" value="Number_formats.htm">
+      <param name="Name" value="Formatos de número">
+      <param name="Local" value="Number_formats.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Formatos de número de entrada">
+      <param name="Name" value="Formatos de número de entrada">
+      <param name="Local" value="Input_number_formats.htm">
+      <param name="Name" value="Formatos de número de entrada">
+      <param name="Local" value="Input_number_formats.htm">
+      <param name="Name" value="Formatos de número de entrada">
+      <param name="Local" value="Input_number_formats.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Formatos de texto">
+      <param name="Name" value="Formatos de texto">
+      <param name="Local" value="Text_formats.htm">
+      <param name="Name" value="Formatos de texto">
+      <param name="Local" value="Text_formats.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Formatos de texto de entrada">
+      <param name="Name" value="Formatos de texto de entrada">
+      <param name="Local" value="Input_text_formats.htm">
+      <param name="Name" value="Formatos de texto de entrada">
+      <param name="Local" value="Input_text_formats.htm">
+      <param name="Name" value="Formatos de texto de entrada">
+      <param name="Local" value="Input_text_formats.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Fusión de imágenes">
+      <param name="Name" value="Fusión de imágenes">
+      <param name="Local" value="Merging_images.htm">
+      <param name="Name" value="Fusión de imágenes">
+      <param name="Local" value="Merging_images.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="High Performance Image Import (FileNet)">
+      <param name="Name" value="High Performance Image Import (FileNet)">
+      <param name="Local" value="High_Performance_Image_Import_(FileNet).htm">
+      <param name="Name" value="High Performance Image Import (FileNet)">
+      <param name="Local" value="High_Performance_Image_Import_(FileNet).htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="i-Vault">
+      <param name="Name" value="i-Vault!">
+      <param name="Local" value="i-Vault!.htm">
+      <param name="Name" value="i-Vault!">
+      <param name="Local" value="i-Vault!.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Idiomas admitidos por la indexación OCR">
+      <param name="Name" value="Idiomas admitidos por la indexación OCR">
+      <param name="Local" value="Languages_supported_by_OCR_Indexing.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Importación y exportación de trabajos">
+      <param name="Name" value="Importación de una configuración de trabajo">
+      <param name="Local" value="Importing_a_job_setup.htm">
+      <param name="Name" value="Importación de una configuración de trabajo">
+      <param name="Local" value="Importing_a_job_setup.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="IMR Alchemy">
+      <param name="Name" value="Captaris Alchemy">
+      <param name="Local" value="IMR_Alchemy.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Imágenes de salida en color/escala de grises">
+      <param name="Name" value="Imágenes de salida en color/escala de grises">
+      <param name="Local" value="Color_Grayscale_output_images.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Indexación de lotes (procesamiento de imágenes Eastman para Unix)">
+      <param name="Name" value="">
+      <param name="Local" value="Batch_Index_(Eastman_Imaging_for_Unix).htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Indexación del primer lote del día">
+      <param name="Name" value="Indización del primer lote del día">
+      <param name="Local" value="Batch_indexing_first_batch_of_the_day.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Información de texto reconocible mediante OCR">
+      <param name="Name" value="Información de texto reconocible mediante OCR">
+      <param name="Local" value="OCR-recognizable_text_information.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Información del sistema">
+      <param name="Name" value="Información del sistema">
+      <param name="Local" value="System_Information.htm">
+      <param name="Name" value="Información del sistema">
+      <param name="Local" value="System_Information.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Inicio del escáner en Capture Pro Software">
+      <param name="Name" value="Iniciación del scanner desde el software">
+      <param name="Local" value="Starting_the_scanner_within_the_software.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Ir a una imagen o documento específicos">
+      <param name="Name" value="Desplazamiento a un documento específico">
+      <param name="Local" value="Going_to_a_specific_document.htm">
+      <param name="Name" value="Desplazamiento a un documento específico">
+      <param name="Local" value="Going_to_a_specific_document.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Keyfile Document">
+      <param name="Name" value="Documento Keyfile">
+      <param name="Local" value="Keyfile_Document.htm">
+      <param name="Name" value="Documento Keyfile">
+      <param name="Local" value="Keyfile_Document.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="KODAK Digital Archive Services">
+      <param name="Name" value="KODAK Digital Archive Services">
+      <param name="Local" value="KODAK_Digital_Archive_Services.htm">
+      <param name="Name" value="KODAK Digital Archive Services">
+      <param name="Local" value="KODAK_Digital_Archive_Services.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Kodak Document CD para búsqueda y visualización">
+      <param name="Name" value="Kodak Document CD para búsqueda y visualización">
+      <param name="Local" value="Document_CD_for_Find_and_View.htm">
+      <param name="Name" value="Kodak Document CD para búsqueda y visualización">
+      <param name="Local" value="Document_CD_for_Find_and_View.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Kofax Ascent">
+      <param name="Name" value="Kofax Ascent">
+      <param name="Local" value="Kofax_Ascent.htm">
+      <param name="Name" value="Kofax Ascent">
+      <param name="Local" value="Kofax_Ascent.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="LaserFiche">
+      <param name="Name" value="LaserFiche">
+      <param name="Local" value="LaserFiche.htm">
+      <param name="Name" value="LaserFiche">
+      <param name="Local" value="LaserFiche.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Lote Minolta MI3MS 3000 (imágenes de marca)">
+      <param name="Name" value="Lote Minolta MI3MS 3000 (imágenes de marca)">
+      <param name="Local" value="Minolta_MI3MS_3000_batch_(mark_imaging).htm">
+      <param name="Name" value="Lote Minolta MI3MS 3000 (imágenes de marca)">
+      <param name="Local" value="Minolta_MI3MS_3000_batch_(mark_imaging).htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="MacroImage - Preloaded Indexes (MacroSoft)">
+      <param name="Name" value="MacroImage - Preloaded Indexes (MacroSoft)">
+      <param name="Local" value="MacroImage_-_Preloaded_Indexes_(MacroSoft).htm">
+      <param name="Name" value="MacroImage - Preloaded Indexes (MacroSoft)">
+      <param name="Local" value="MacroImage_-_Preloaded_Indexes_(MacroSoft).htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Marcado de imágenes">
+      <param name="Name" value="Marcado de imágenes">
+      <param name="Local" value="Flagging_images.htm">
+      <param name="Name" value="Marcado de imágenes">
+      <param name="Local" value="Flagging_images.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Menú Archivo">
+      <param name="Name" value="Menú Archivo">
+      <param name="Local" value="File_menu.htm">
+      <param name="Name" value="Menú Archivo">
+      <param name="Local" value="File_menu.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Menú Ayuda">
+      <param name="Name" value="Menú Ayuda">
+      <param name="Local" value="Help_menu.htm">
+      <param name="Name" value="Menú Ayuda">
+      <param name="Local" value="Help_menu.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Menú Captura">
+      <param name="Name" value="Menú Captura">
+      <param name="Local" value="Capture_menu.htm">
+      <param name="Name" value="Menú Captura">
+      <param name="Local" value="Capture_menu.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Menú contextual de imagen">
+      <param name="Name" value="Menú contextual de imagen">
+      <param name="Local" value="image_context-sensitive_menu.htm">
+      <param name="Name" value="Menú contextual de imagen">
+      <param name="Local" value="image_context-sensitive_menu.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Menú contextual de Imagen (configuración de OCR y código de barras)">
+      <param name="Name" value="Menú contextual de las ventanas Código de barras, OCR y Detección de marcas">
+      <param name="Local" value="Bar_Code_,_OCR_and_Mark_Detection_windows_context-sensitive_menu.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Menú contextual de las ventanas Código de barras y OCR">
+      <param name="Name" value="Menú contextual de las ventanas Código de barras, OCR y Detección de marcas">
+      <param name="Local" value="Bar_Code_,_OCR_and_Mark_Detection_windows_context-sensitive_menu.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Menú contextual del Explorador de lotes">
+      <param name="Name" value="Menú contextual del Explorador de lotes">
+      <param name="Local" value="Batch_Explorer_context-sensitive_menu.htm">
+      <param name="Name" value="Menú contextual del Explorador de lotes">
+      <param name="Local" value="Batch_Explorer_context-sensitive_menu.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Menú contextual del Visor de miniaturas">
+      <param name="Name" value="Menú contextual del Visor de miniaturas">
+      <param name="Local" value="Thumbnail_Viewer_context-sensitive_menu.htm">
+      <param name="Name" value="Menú contextual del Visor de miniaturas">
+      <param name="Local" value="Thumbnail_Viewer_context-sensitive_menu.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Menú Documento">
+      <param name="Name" value="Menú Documento">
+      <param name="Local" value="Document_menu.htm">
+      <param name="Name" value="Menú Documento">
+      <param name="Local" value="Document_menu.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Menú Editar">
+      <param name="Name" value="Menú Editar">
+      <param name="Local" value="Edit_menu.htm">
+      <param name="Name" value="Menú Editar">
+      <param name="Local" value="Edit_menu.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Menú Herramientas">
+      <param name="Name" value="Menú Herramientas">
+      <param name="Local" value="Tools_menu.htm">
+      <param name="Name" value="Menú Herramientas">
+      <param name="Local" value="Tools_menu.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Menú Indexación">
+      <param name="Name" value="Menú Indexación">
+      <param name="Local" value="Index_menu.htm">
+      <param name="Name" value="Menú Indexación">
+      <param name="Local" value="Index_menu.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Menú Lote">
+      <param name="Name" value="Menú Lote">
+      <param name="Local" value="Batch_menu.htm">
+      <param name="Name" value="Menú Lote">
+      <param name="Local" value="Batch_menu.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Menú Ver">
+      <param name="Name" value="Menú Ver">
+      <param name="Local" value="View_menu.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Meta File">
+      <param name="Name" value="Meta File">
+      <param name="Local" value="Meta_File.htm">
+      <param name="Name" value="Meta File">
+      <param name="Local" value="Meta_File.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Mobius">
+      <param name="Name" value="Mobius">
+      <param name="Local" value="Mobius.htm">
+      <param name="Name" value="Mobius">
+      <param name="Local" value="Mobius.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Modificación de un campo de índice de documento">
+      <param name="Name" value="">
+      <param name="Local" value="Changing_a_document_index_field.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Modificación de un campo de índice de lote">
+      <param name="Name" value="Modificación de un campo de índice de lotes">
+      <param name="Local" value="Changing_a_batch_index_field.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Nirv2 (Inception Technologies)">
+      <param name="Name" value="Nirv2 (Inception Technologies)">
+      <param name="Local" value="Nirv2_(Inception_Technologies).htm">
+      <param name="Name" value="Nirv2 (Inception Technologies)">
+      <param name="Local" value="Nirv2_(Inception_Technologies).htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="OCR de varias líneas">
+      <param name="Name" value="OCR de varias líneas">
+      <param name="Local" value="Multi-line_OCR.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Opciones avanzadas: pestaña Salida">
+      <param name="Name" value="Opciones avanzadas: pestaña Salida">
+      <param name="Local" value="Advanced_options_-_output_tab.htm">
+      <param name="Name" value="Opciones avanzadas: pestaña Salida">
+      <param name="Local" value="Advanced_options_-_output_tab.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Opciones de destino: color/escala de grises">
+      <param name="Name" value="Imágenes de salida en color/escala de grises">
+      <param name="Local" value="Color_Grayscale_output_images.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Opciones de destino: imágenes en blanco y negro">
+      <param name="Name" value="Imágenes de salida en blanco y negro">
+      <param name="Local" value="Black_and_white_output_images.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Opciones de destino: página principal">
+      <param name="Name" value="Opciones de destino: página principal">
+      <param name="Local" value="Destination_options_main_page.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Opciones de destino: todas las imágenes">
+      <param name="Name" value="Imágenes de salida de todos los tipos">
+      <param name="Local" value="All_types_output_images.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Opción Invocar: pestaña Salida">
+      <param name="Name" value="Opción Invocar: pestaña Salida">
+      <param name="Local" value="Invoke_option_-_Output_tab.htm">
+      <param name="Name" value="Opción Invocar: pestaña Salida">
+      <param name="Local" value="Invoke_option_-_Output_tab.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="PaperVision (Digitech)">
+      <param name="Name" value="PaperVision (Digitech)">
+      <param name="Local" value="PaperVision_(Digitech).htm">
+      <param name="Name" value="PaperVision (Digitech)">
+      <param name="Local" value="PaperVision_(Digitech).htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Para ir a una imagen específica">
+      <param name="Name" value="Desplazamiento a una imagen específica">
+      <param name="Local" value="Going_to_a_specific_image.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="PC DOCS">
+      <param name="Name" value="PC DOCS">
+      <param name="Local" value="PC_DOCS.htm">
+      <param name="Name" value="PC DOCS">
+      <param name="Local" value="PC_DOCS.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Pestaña Dividir">
+      <param name="Name" value="Pestaña Dividir">
+      <param name="Local" value="Split_tab.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Pestaña Eliminación automática">
+      <param name="Name" value="Pestaña Eliminación automática">
+      <param name="Local" value="AutoDelete_tab.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Pestaña Fusionar del cuadro de diálogo Configuración de página">
+      <param name="Name" value="Pestaña Fusionar del cuadro de diálogo Configuración de página">
+      <param name="Local" value="Merge_tab_Page_Setup_dialog_box.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Pestaña Grupos">
+      <param name="Name" value="Pestaña Grupos">
+      <param name="Local" value="Groups_tab.htm">
+      <param name="Name" value="Pestaña Grupos">
+      <param name="Local" value="Groups_tab.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Pestaña Imagen del escáner i800">
+      <param name="Name" value="Pestaña Imagen del escáner i800">
+      <param name="Local" value="Image_address_tab_i800_scanner.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Pestaña Lote del escáner i800">
+      <param name="Name" value="Ficha Lote del scanner i800">
+      <param name="Local" value="Batch_tab_i800_scanner.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Pestaña Parche (escáner i800)">
+      <param name="Name" value="Pestaña Parche (escáner i800)">
+      <param name="Local" value="Patch_tab_i800_scanner.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Pestaña Sobreimpresión del escáner i800">
+      <param name="Name" value="Pestaña Sobreimpresión del escáner i800">
+      <param name="Local" value="Imprinter_tab_i800_scanner.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Pestaña Usuario">
+      <param name="Name" value="Pestaña Usuario">
+      <param name="Local" value="User_tab.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Por código de recuento">
+      <param name="Name" value="Configuración de separación de código de recuento">
+      <param name="Local" value="Count_code_separation_setting.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Por parche 2, 3 o T">
+      <param name="Name" value="Configuración de separación de parche 2, 3 o T">
+      <param name="Local" value="Patch_2_3_or_T_separation_settings.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Por página en blanco">
+      <param name="Name" value="Ajuste de separación mediante página en blanco">
+      <param name="Local" value="Blank_page_separation_setting.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Por zona de código de barras">
+      <param name="Name" value="Separación de zona de código de barras">
+      <param name="Local" value="Bar_code_zone_separation_setting.htm">
+      <param name="Name" value="Separación de zona de código de barras">
+      <param name="Local" value="Bar_code_zone_separation_setting.htm">
+      <param name="Name" value="Separación de zona de código de barras">
+      <param name="Local" value="Bar_code_zone_separation_setting.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Por zona OCR">
+      <param name="Name" value="Configuración de separación de zona OCR">
+      <param name="Local" value="OCR_Zone_separation_setting.htm">
+      <param name="Name" value="Configuración de separación de zona OCR">
+      <param name="Local" value="OCR_Zone_separation_setting.htm">
+      <param name="Name" value="Configuración de separación de zona OCR">
+      <param name="Local" value="OCR_Zone_separation_setting.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Procesamiento de lotes">
+      <param name="Name" value="Salida (procesamiento) de un lote">
+      <param name="Local" value="Outputting_(processing)_a_batch.htm">
+      <param name="Name" value="Salida (procesamiento) de un lote">
+      <param name="Local" value="Outputting_(processing)_a_batch.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Prueba de códigos de barra">
+      <param name="Name" value="Prueba de una zona de código de barras individual">
+      <param name="Local" value="Testing_an_individual_bar_code_zone.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Prueba de todos los códigos de barra">
+      <param name="Name" value="Prueba de todas las zonas de código de barras">
+      <param name="Local" value="Testing_all_bar_code_zones.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Prueba de una zona OCR individual">
+      <param name="Name" value="Prueba de una zona OCR individual">
+      <param name="Local" value="Testing_an_individual_OCR_zone.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Prueba de zonas OCR">
+      <param name="Name" value="Prueba de zonas OCR">
+      <param name="Local" value="Testing_OCR_zones.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Puesta en blanco de una imagen">
+      <param name="Name" value="Puesta en blanco de una imagen">
+      <param name="Local" value="Blanking_an_image.htm">
+      <param name="Name" value="Puesta en blanco de una imagen">
+      <param name="Local" value="Blanking_an_image.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Recorte de una imagen">
+      <param name="Name" value="Recorte de una imagen">
+      <param name="Local" value="Cropping_an_image.htm">
+      <param name="Name" value="Recorte de una imagen">
+      <param name="Local" value="Cropping_an_image.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Recuperación de un atasco de papel">
+      <param name="Name" value="Recuperación de un atasco de papel">
+      <param name="Local" value="recovering_from_a_paper_jam.htm">
+      <param name="Name" value="Recuperación de un atasco de papel">
+      <param name="Local" value="recovering_from_a_paper_jam.htm">
+      <param name="Name" value="Recuperación de un atasco de papel">
+      <param name="Local" value="recovering_from_a_paper_jam.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Reinicio de la digitalización en caso de agotarse el tiempo de espera del transporte">
+      <param name="Name" value="Reinicio de la digitalización en caso de agotarse el tiempo de espera del transporte">
+      <param name="Local" value="restarting_scan_if_a_transport_timeout_occurs.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Reinicio en caso de agotarse el tiempo de espera del transporte">
+      <param name="Name" value="Reinicio de la digitalización en caso de agotarse el tiempo de espera del transporte">
+      <param name="Local" value="restarting_scan_if_a_transport_timeout_occurs.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Restablecimiento de una contraseña">
+      <param name="Name" value="Restablecimiento de una contraseña">
+      <param name="Local" value="Resetting_a_password.htm">
+      <param name="Name" value="Restablecimiento de una contraseña">
+      <param name="Local" value="Resetting_a_password.htm">
+      <param name="Name" value="Restablecimiento de una contraseña">
+      <param name="Local" value="Resetting_a_password.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Rotación de las imágenes">
+      <param name="Name" value="Rotación de una imagen">
+      <param name="Local" value="Rotating_an_image.htm">
+      <param name="Name" value="Rotación de una imagen">
+      <param name="Local" value="Rotating_an_image.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Salida (procesamiento) de un lote">
+      <param name="Name" value="Salida (procesamiento) de un lote">
+      <param name="Local" value="Outputting_(processing)_a_batch.htm">
+      <param name="Name" value="Salida (procesamiento) de un lote">
+      <param name="Local" value="Outputting_(processing)_a_batch.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Salida de Capture Pro Software">
+      <param name="Name" value="Salida de la aplicación">
+      <param name="Local" value="Exiting_the_software.htm">
+      <param name="Name" value="Salida de la aplicación">
+      <param name="Local" value="Exiting_the_software.htm">
+      <param name="Name" value="Salida de la aplicación">
+      <param name="Local" value="Exiting_the_software.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Salida de lotes">
+      <param name="Name" value="Salida (procesamiento) de un lote">
+      <param name="Local" value="Outputting_(processing)_a_batch.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Separación de documentos (zonas de código de barras)">
+      <param name="Name" value="Separación de documentos mediante zonas de código de barras">
+      <param name="Local" value="Separating_documents_with_bar_code_zones.htm">
+      <param name="Name" value="Separación de documentos mediante zonas de código de barras">
+      <param name="Local" value="Separating_documents_with_bar_code_zones.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Separación de documentos mediante zonas OCR">
+      <param name="Name" value="Separación de documentos mediante zonas OCR">
+      <param name="Local" value="Separating_documents_with_OCR_zones.htm">
+      <param name="Name" value="Separación de documentos mediante zonas OCR">
+      <param name="Local" value="Separating_documents_with_OCR_zones.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Separación de lotes (zonas OCR)">
+      <param name="Name" value="Separación de lotes mediante zonas de OCR">
+      <param name="Local" value="Separating_batches_with_OCR_zones.htm">
+      <param name="Name" value="Separación de lotes mediante zonas de OCR">
+      <param name="Local" value="Separating_batches_with_OCR_zones.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Separación de lotes mediante zonas de código de barras">
+      <param name="Name" value="Separación de lotes mediante zonas de código de barras">
+      <param name="Local" value="Separating_batches_with_bar_code_zones.htm">
+      <param name="Name" value="Separación de lotes mediante zonas de código de barras">
+      <param name="Local" value="Separating_batches_with_bar_code_zones.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Separación de lotes o documentos con códigos de parche">
+      <param name="Name" value="Separación de lotes o documentos con códigos de parche">
+      <param name="Local" value="Separating_batches_or_documents_with_patch_codes.htm">
+      <param name="Name" value="Separación de lotes o documentos con códigos de parche">
+      <param name="Local" value="Separating_batches_or_documents_with_patch_codes.htm">
+      <param name="Name" value="Separación de lotes o documentos con códigos de parche">
+      <param name="Local" value="Separating_batches_or_documents_with_patch_codes.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Separación de lotes y documentos con páginas en blanco">
+      <param name="Name" value="Separación de lotes y documentos con páginas en blanco">
+      <param name="Local" value="Separating_batches_or_documents_with_blank_pages.htm">
+      <param name="Name" value="Separación de lotes y documentos con páginas en blanco">
+      <param name="Local" value="Separating_batches_or_documents_with_blank_pages.htm">
+      <param name="Name" value="Separación de lotes y documentos con páginas en blanco">
+      <param name="Local" value="Separating_batches_or_documents_with_blank_pages.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Separación de zona de código de barras">
+      <param name="Name" value="Separación de zona de código de barras">
+      <param name="Local" value="Bar_code_zone_separation_setting.htm">
+      <param name="Name" value="Separación de zona de código de barras">
+      <param name="Local" value="Bar_code_zone_separation_setting.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Sugerencias de uso de los códigos de barras">
+      <param name="Name" value="Sugerencias de uso de los códigos de barras">
+      <param name="Local" value="Tips_for_using_bar_codes.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Sugerencias de uso de zonas OCR">
+      <param name="Name" value="Sugerencias de uso de zonas OCR">
+      <param name="Local" value="Tips_for_using_OCR_zones.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="TIFF de una página RBE de eiStream WMS">
+      <param name="Name" value="TIFF de una página RBE de eiStream WMS">
+      <param name="Local" value="eiStream_WMS_RBE_Single-Page_TIFF.htm">
+      <param name="Name" value="TIFF de una página RBE de eiStream WMS">
+      <param name="Local" value="eiStream_WMS_RBE_Single-Page_TIFF.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="TIFF de varias páginas RBE de eiStream WMS">
+      <param name="Name" value="TIFF de varias páginas RBE de eiStream WMS">
+      <param name="Local" value="eiStream_WMS_RBE_Multi-Page_TIFF.htm">
+      <param name="Name" value="TIFF de varias páginas RBE de eiStream WMS">
+      <param name="Local" value="eiStream_WMS_RBE_Multi-Page_TIFF.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Tipos de código de barras">
+      <param name="Name" value="Tipos de código de barras">
+      <param name="Local" value="Bar_code_types.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Transferencia de una imagen a la ventana de código de barras">
+      <param name="Name" value="Transferencia de una imagen a la ventana de código de barras">
+      <param name="Local" value="Transferring_an_image_to_the_bar_code_window.htm">
+      <param name="Name" value="Transferencia de una imagen a la ventana de código de barras">
+      <param name="Local" value="Transferring_an_image_to_the_bar_code_window.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Transferencia de una imagen a la ventana OCR">
+      <param name="Name" value="Transferencia de una imagen a la ventana OCR">
+      <param name="Local" value="Transferring_an_image_to_the_OCR_window.htm">
+      <param name="Name" value="Transferencia de una imagen a la ventana OCR">
+      <param name="Local" value="Transferring_an_image_to_the_OCR_window.htm">
+      <param name="Name" value="Transferencia de una imagen a la ventana OCR">
+      <param name="Local" value="Transferring_an_image_to_the_OCR_window.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Unisys e-Workflow e Imaging">
+      <param name="Name" value="Unisys e-Workflow e Imaging">
+      <param name="Local" value="Unisys_e-Workflow_and_Imaging.htm">
+      <param name="Name" value="Unisys e-Workflow e Imaging">
+      <param name="Local" value="Unisys_e-Workflow_and_Imaging.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Ventana Eliminar imágenes en blanco">
+      <param name="Name" value="Ventana Eliminar imágenes en blanco">
+      <param name="Local" value="Remove_Blank_Images_window.htm">
+      <param name="Name" value="Ventana Eliminar imágenes en blanco">
+      <param name="Local" value="Remove_Blank_Images_window.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Ventana Estado del lote de Kodak Capture Pro">
+      <param name="Name" value="Ventana Estado del lote">
+      <param name="Local" value="The_Batch_Status_window.htm">
+      <param name="Name" value="Ventana Estado del lote">
+      <param name="Local" value="The_Batch_Status_window.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Ventana Estado del lote de salida">
+      <param name="Name" value="Ventana Estado del lote">
+      <param name="Local" value="The_Batch_Status_window.htm">
+      <param name="Name" value="Ventana Estado del lote">
+      <param name="Local" value="The_Batch_Status_window.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Ventana Indexación">
+      <param name="Name" value="Ventana Indexación">
+      <param name="Local" value="Index_window.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Ventana Información">
+      <param name="Name" value="Ventana Información">
+      <param name="Local" value="Information_window.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Ventana Información de archivos">
+      <param name="Name" value="Ventana Información de archivos">
+      <param name="Local" value="Files_Information_window.htm">
+      <param name="Name" value="Ventana Información de archivos">
+      <param name="Local" value="Files_Information_window.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Ventana principal">
+      <param name="Name" value="Ventana principal">
+      <param name="Local" value="Main_window.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Visor de miniaturas">
+      <param name="Name" value="Visor de miniaturas">
+      <param name="Local" value="Thumbnail_Viewer.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Visualización de una vista detallada de una imagen">
+      <param name="Name" value="Ampliación de una imagen">
+      <param name="Local" value="Magnifying_an_image.htm">
+      </OBJECT></LI>
+    <LI> <OBJECT type="text/sitemap">
+      <param name="Keyword" value="Área de visualización de imágenes">
+      <param name="Name" value="Área de visualización de imágenes">
+      <param name="Local" value="image_Viewer.htm">
+      </OBJECT></LI>
+</UL></BODY></HTML>

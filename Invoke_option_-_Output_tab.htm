@@ -1,0 +1,79 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Opción Invocar: pestaña Salida</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-weight:bold; }
+p.hcp2 { margin-bottom:0pt; }
+p.hcp3 { margin-left:80px; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+
+<h4>Opción Invocar otro programa</h4>
+<p style="margin-left: 0px; color: #0000ff; font-size: 9pt;"><span style="color: #0000ff; font-size: 9pt;">Esta opción no está disponible con Capture Pro Limited Edition.</span></p>
+<p>La opción <span class="hcp1">Invocar otro programa</span> de la pestaña Salida permite utilizar una aplicación que no sea este software para realizar cambios en la salida. Seleccione la casilla de verificación para activar esta opción.</p>
+<p><span class="hcp1">Nombre de programa</span>: introduzca el nombre de la aplicación. Si es necesario, haga clic en <span class="hcp1">Examinar</span> para buscar la aplicación.</p>
+<p><span class="hcp1">Parámetros</span>: los parámetros pueden ser cualquier combinación de cadenas de texto literales y valores variables que se determinan en el momento de generar el lote. Los valores variables se definen al hacer clic en <span class="hcp1">Seleccionar</span>.</p>
+<p>Las cadenas de texto literal se pueden escribir en el cuadro de texto Parámetros o en la ventana fórmula de Parámetro del cuadro de diálogo Configuración de parámetro. Las cadenas literales deben separarse por espacios. Las cadenas literales que incluyen espacios deben incluirse entre comillas dobles.</p>
+<p>Para agregar un parámetro variable:</p>
+<ol style="list-style: decimal;">
+<li class="p">
+<p>Haga clic en <span class="hcp1">Seleccionar</span> para visualizar el cuadro de diálogo Configuración de parámetros y poder configurar los parámetros variables.</p>
+</li>
+<li class="p">
+<p>Seleccione el parámetro que desee agregar en la lista <span style="font-style: italic;">Parámetros disponibles</span>.</p>
+</li>
+<li class="p">
+<p>Haga clic en <span class="hcp1">Agregar elemento</span>.</p>
+</li>
+</ol>
+<p><span style="color: #0000ff;">También puede introducir cadenas literales en el cuadro de diálogo Fórmula de parámetros. Los parámetros variables se añaden a la fórmula incluidos entre las marcas &lt;&gt; (por ejemplo, &lt;NOMBRE_LOTE&gt;).</span></p>
+<p>Cuando se envía el lote, se sustituye el valor actual y el valor pasa como un parámetro.</p>
+<p>Por ejemplo, la fórmula de parámetro &lt;BATCH_NAME&gt; one two "three four" produce los cuatro parámetros siguientes:</p>
+<p class="hcp2">/BATCH_NAME=Batch99999</p>
+<p class="hcp2">one</p>
+<p class="hcp2">two</p>
+<p>three four</p>
+<p><span class="hcp1">Omitir los identificadores “/nombredeetiqueta=” en los parámetros</span>: de forma predeterminada, los parámetros se pasarán a la aplicación invocada precedidos de una cadena en el formato “/nombredeetiqueta=”, donde “/nombredeetiqueta=” identifica el tipo de parámetro (p.&#160;ej., /NOMBRE_LOTE=Lote001). Si se selecciona esta opción, se omitirá este identificador y el programa tendrá que conocer el número y secuencia de parámetros aprobados para interpretarlos adecuadamente.</p>
+<p>Por ejemplo, si se ha seleccionado Omitir identificadores “/nombredeetiqueta=” en los parámetros, la fórmula: &lt;BATCH_NAME&gt; one two "three four" produciría los siguientes parámetros:</p>
+<p class="hcp2">Batch99999</p>
+<p class="hcp2">one</p>
+<p class="hcp2">two</p>
+<p>three four</p>
+<p><span class="hcp1">Crear un archivo de salida y enviar su ruta como parámetro</span>: si selecciona esta opción se genera un archivo XML que contiene los parámetros. La ruta de este archivo pasará al programa invocado como el único parámetro.</p>
+<p><span class="hcp1">Ubicación</span>: haga clic en <span class="hcp1">Configuración</span> para especificar la fórmula de la ruta y el nombre del archivo para el archivo de salida.</p>
+<p>En el archivo XML, los literales de cadena estarán en un elemento PARAM_LIST que contiene un elemento PARAM por literal.</p>
+<p>Los parámetros variables estarán presentes en elementos que identifican el tipo de parámetro (como &lt;BATCH_NAME&gt;).</p>
+<p>Se puede utilizar el archivo de esquema <a href="javascript:void(0);" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('KCCustomApplication.xsd.htm');return false;">KCCustomApplication.xsd</a> para validar los archivos XML resultantes y como referencia durante el desarrollo de códigos.</p>
+<p>Por ejemplo, la fórmula de ubicación y nombre de archivo &lt;EXPORT_PATH&gt;"\"&lt;BATCH_NAME&gt;"\" y Parameters.XML &#160;ha generado el parámetro C:\BatchesPro\Batch001033841\Parameters.XML.</p>
+<p>El archivo Parameters.XML tenía el siguiente contenido:</p>
+<p>&#160;&#160;&lt;?xml version="1.0" encoding="UTF-8" standalone="no" ?&gt;</p>
+<p>- &lt;KCCustomApplication xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="<span class="hcp1">KCCustomApplication.xsd</span>"&gt;</p>
+<p style="margin-left: 40px;">- &lt;PARAM_LIST&gt;</p>
+<p class="hcp3">&lt;PARAM&gt;<span class="hcp1">one</span>&lt;/PARAM&gt;</p>
+<p class="hcp3">&lt;PARAM&gt;<span class="hcp1">two</span>&lt;/PARAM&gt;</p>
+<p class="hcp3">&lt;PARAM&gt;<span class="hcp1">three four</span>&lt;/PARAM&gt;</p>
+<p>&#160;&#160;&lt;/PARAM_LIST&gt;</p>
+<p>&#160;&#160;&lt;BATCH_NAME&gt;<span class="hcp1">Batch001033841</span>&lt;/BATCH_NAME&gt;</p>
+<p>&lt;/KCCustomApplication&gt;</p>
+<p class="Seealso"><img src="horiz_shadow_blue_sm.jpg" alt="" style="border: none;" width="235" height="8" border="0"></p>
+<p class="Seealso" style="margin-top: 0pt;">Consulte también:</p>
+<p><a href="Destination_options_main_page.htm">Opciones de destino</a>: <span style="color: #0000ff; text-decoration: underline;">pestaña Salida</span></p>
+<p class="Seealso" style="margin-top: 0pt;">&#160;</p>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+        if( typeof( FilePopupInit ) != 'function' ) FilePopupInit = new Function();
+        FilePopupInit('a1');
+//]]>
+</script>
+</body>
+</html>

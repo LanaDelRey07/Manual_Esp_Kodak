@@ -1,0 +1,64 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Base de datos ODBC</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-style:italic; }
+span.hcp2 { font-weight:bold; }
+ol.hcp3 { list-style:decimal; }
+p.hcp4 { margin-left:36px; }
+p.hcp5 { margin-left:0px; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>Base de datos ODBC</h4>
+<p>Utilice este destino de salida del sistema si desea guardar los datos de índice en una fuente de datos compatibles con ODBC, como SQL Server y Microsoft Access.&#160;En la salida, se utilizarán los campos de índice de documento y de lote para crear un nuevo registro para cada documento y se introducirán en la base de datos.</p>
+<p>Se proporcionan tres campos de índice adicionales que contienen la ruta de almacenamiento de las imágenes del documento.&#160;Si almacena todas las imágenes en una única ubicación, el campo <span class="hcp1">Ubicación de imágenes: todas</span> contendrá la ruta de las imágenes de cada documento.&#160;Si almacena imágenes en color/escala de grises y en blanco y negro en ubicaciones diferentes, los campos <span class="hcp1">Ubicación de imágenes: blanco y negro</span> y <span class="hcp1">Ubicación de imágenes: color/escala de grises</span> contendrán la ruta los respectivos tipos de imágenes.&#160;Estos campos pueden utilizarse en la base de datos para asociar la imagen almacenada a los datos de índice de documento.</p>
+<p><span class="hcp2">Archivos de salida compatibles/agrupamiento</span>: multipágina, por documento, todos los tipos de imagen</p>
+<p><span class="hcp2">Canales permitidos</span>: Todos, Blanco y negro; Color/escala de grises</p>
+<ol class="hcp3">
+<li class="p">
+<p>Acceda al destino de salida del sistema de <span class="hcp2">base de datos ODBC</span>.</p>
+</li>
+</ol>
+<p class="hcp4"><span class="hcp2">Nombre de fuente de datos</span>: acceda o cree una nueva fuente de datos de equipo o archivo.</p>
+<p class="hcp4"><span class="hcp2">Tabla de base de datos</span>: seleccione el control desplegable para mostrar una lista de las tablas disponibles para la fuente de datos seleccionada.&#160;Seleccione la tabla en la que desea almacenar los datos de campos de índice.</p>
+<ol start="2" class="hcp3">
+<li class="p">
+<p>Seleccione los campos que desee completar.</p>
+</li>
+</ol>
+<p class="hcp4">Comprobará que la columna izquierda de la rejilla de datos se ha rellenado con los nombres actuales de campos de índice de documento y lote. También hay tres campos de índice de documento adicionales: <span class="hcp1">Ubicación de imágenes: todas, Ubicación de imágenes: blanco y negro</span> y <span class="hcp1">Ubicación de imágenes – color/escala de grises</span>.</p>
+<ol start="3" class="hcp3">
+<li class="p">
+<p class="hcp5">Seleccione un campo de índice que desee asignar a la base de datos mediante un clic en la columna derecha de la misma fila que el índice.</p>
+</li>
+<li class="p">
+<p class="hcp5">Haga clic en la flecha de control&#160;desplegable para mostrar una lista de los campos de tabla de datos disponibles y seleccionar un campo.</p>
+</li>
+</ol>
+<ul style="list-style: url(smallred.gif);">
+<li class="p">
+<p class="hcp4">Si se activó la casilla de verificación <span class="hcp2">Todas</span> en la ficha Sistema de salida (1)/(2), el campo <span class="hcp1">Ubicación de imágenes: todas</span> contendrá la ruta de archivo y el nombre de la imagen.&#160;La ruta de archivo se creará agregando "\nombre de lote" y "\All" a la ruta de salida raíz.&#160;El nombre de la imagen será el número de secuencia del documento antecedido de ceros hasta alcanzar una longitud de ocho caracteres. La extensión del archivo estará determinada por el tipo de imagen seleccionado para la salida (tif, pdf, txt, etc.). Por ejemplo: “C:\BatchesPro\Lote001\All\00000001.tif”.</p>
+</li>
+<li class="p">
+<p class="hcp4">Si seleccionó <span class="hcp2">Blanco y negro,</span> la parte "\All" de la ruta de archivo se sustituirá por "\BW".</p>
+</li>
+<li class="p">
+<p class="hcp4">Si seleccionó <span class="hcp2">Color/escala de grises,</span> la parte "\All" de la ruta de archivo se sustituirá por "\CG".</p>
+</li>
+</ul>
+<p class="Seealso"><img src="horiz_shadow_blue_sm.jpg" alt="" style="border: none;" width="235" height="8" border="0"></p>
+<p class="Seealso" style="margin-top: 0pt;">Consulte también:</p>
+<p class="Seealso" style="font-weight: normal; font-style: normal;"><a href="Multiple_records_per_document.htm" style="font-weight: normal; font-style: normal;">Varios registros por documento</a></p>
+<p class="hcp4">&#160;</p>
+</body>
+</html>

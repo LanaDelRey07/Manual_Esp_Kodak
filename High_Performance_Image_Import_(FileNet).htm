@@ -1,0 +1,33 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>High Performance Image Import (FileNet)</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>High Performance Image Import (FileNet)</h4>
+<p style="margin-left: 0px; color: #0000ff; font-size: 9pt;"><span style="color: #0000ff; font-size: 9pt;">Esta opción no está disponible con Capture Pro Limited Edition.</span></p>
+<p>Utilice este formato de salida para crear formatos de salida de lotes para utilizarlos con la importación de imágenes de alto rendimiento de FileNet. &#160;</p>
+<p>Durante el procesamiento de un lote, este formato de salida creará la siguiente estructura de directorios como subdirectorio del directorio raíz de salida definido por el usuario. Justo en la raíz habrá un directorio cuyo nombre dependerá de la aplicación <a class="glossterm">aplicación</a>. Este directorio contendrá el archivo de ‘nombreLote’.eob del lote y un directorio de secuencia con un nombre que corresponderá a la fecha en la que se creó el lote. &#160;El directorio secuencial contendrá un directorio con el mismo nombre que el lote. Este directorio del lote contendrá el archivo transact.dat e imágenes del lote.</p>
+<p>El usuario puede definir tres parámetros de configuración:</p>
+<ul style="list-style: url(smallred.gif);">
+<li class="p">
+<p>El campo Clase de documento debe definirse con dos dígitos y un valor comprendido entre 01 y 99. &#160;00 no es una clase de documento válida. El <a style="font-style: normal; 
+         color: #000000;">valor predeterminado</a> es 01.</p>
+</li>
+<li class="p-Bullet">
+<p class="Bullet">Debe definirse Delimitador de campos. Sólo puede tener una longitud de un carácter. El valor predeterminado es dos puntos.</p>
+</li>
+<li class="p-Bullet">
+<p class="Bullet">Debe definirse Delimitador de elemento. Sólo puede tener una longitud de un carácter. El valor predeterminado es una coma.</p>
+</li>
+</ul>
+<p>Si se infringen las condiciones anteriores, se mostrarán mensajes de error.</p>
+<p>Actualmente los campos de índice de documentos del software no utilizan sus tipos de campo correspondientes. Por ello, los campos de índice no pueden declararse como tipos de fecha. <a class="glossterm">De este modo, los valores de índice que deben ser fechas no reciben ninguna validación especial y no se intentan igualar con la definición de máscara de fecha </a>para el índice de FileNet correspondiente.</p>
+</body>
+</html>

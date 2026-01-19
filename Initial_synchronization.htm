@@ -1,0 +1,33 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Sincronización inicial</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+li.hcp1 { font-size:10pt; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>Sincronización inicial</h4>
+<p>El cliente de Network Edition se sincroniza con el servidor de administración remota cuando se inicia por primera vez. Este proceso puede llevar varios minutos.</p>
+<p>Durante la sincronización:</p>
+<ul style="list-style: url(smallred.gif);">
+<li class="hcp1">Cualquier configuración en el servidor que no exista en el cliente se copiará al cliente.</li>
+<li class="hcp1">Cualquier configuración en el cliente que no exista en el servidor se copiará al servidor.</li>
+<li class="hcp1">Si la configuración está duplicada, la configuración del servidor sobrescribirá la configuración del cliente.</li>
+</ul>
+<p>&#160;</p>
+<p>Cuando esta operación concluya satisfactoriamente, se mantendrán las configuraciones en común entre todas las estaciones de trabajo mediante actualizaciones periódicas y no será necesario volver a sincronizar durante el reinicio de la aplicación.</p>
+<p>Si hay algún error durante la sincronización, el cliente abandonará el proceso y la operación volverá a comenzar.</p>
+<p style="font-weight: bold;">Actualizaciones de configuración</p>
+<p>Una vez sincronizados, los clientes de Network Edition consultarán periódicamente al servidor de administración remota en busca de actualizaciones.</p>
+<p>Cada configuración específica se asocia a una versión y se mantiene una base datos para cada cliente en la que se indica cada configuración y la versión actual. Si se detecta en el servidor una nueva configuración o una nueva versión de una configuración existente, se descargará automáticamente al cliente.</p>
+</body>
+</html>

@@ -1,0 +1,32 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Cuadro de diálogo Configuración de páginas de zona</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>Cuadro de diálogo Configuración de páginas de zona</h4>
+<p>De forma predeterminada, la zona de código de barras (OCR, detección de marcas) solo se aplicará a la primera página de un documento. Para leer códigos de barras (extraer texto o comprobar marcas) en páginas adicionales, utilice el cuadro de diálogo Configuración de páginas de zona para seleccionar una página específica o un rango de páginas. El cuadro de diálogo Configuración de páginas de zona se muestra al seleccionar el icono <span class="hcp1">Seleccionar páginas para aplicar</span> a todas las zonas, ubicado en la esquina inferior derecha del cuadro de diálogo Configuración de trabajo de código de barras, OCR y detección de marcas. El cuadro de diálogo Configuración de páginas de zona le permite seleccionar de forma independiente la página o páginas a las que aplicar el código de barras, OCR o zona de detección definidos.</p>
+<p><span class="hcp1">Páginas para leer zonas OCR</span>: se utiliza para seleccionar la página o páginas para aplicar las zonas de OCR definidas. Se pueden introducir varias páginas separando los números mediante comas ",". Por ejemplo: "3-8". Para cada zona OCR definida, se comprobará la página o páginas especificadas en busca de texto válido. Si se encuentra texto válido en la zona, se asignará el texto leído a la zona. Cualquier texto válido dentro de la zona en una página siguiente sustituirá el texto leído anteriormente.</p>
+<p>Si un documento tiene un número de páginas inferior al introducido, el valor de zona permanecerá vacío. Por ejemplo, si un documento tiene 6 páginas y el número de páginas para leer está establecido en "8, 11-15", el valor de zona permanecerá vacío incluso si las 6 primeras páginas contienen texto válido dentro de la zona.</p>
+<p>Si necesita leer siempre el valor de la zona en la última página del documento y el documento puede contener un número de páginas variable, puede utilizar un asterisco "*" para leer todas las páginas del documento. El valor leído en la última página será el valor final asignado a la zona.</p>
+<p style="color: #0000ff;">Si el valor de la última página no es legible o es inválido, se asignará a la zona un valor válido de una página anterior.</p>
+<p>Si <span class="hcp1">Páginas para leer código de barras</span> está vacío, no se leerá ninguna zona OCR.</p>
+<p><span class="hcp1">Páginas para leer código de barras</span>: se utiliza para seleccionar la página o páginas para aplicar las zonas de código de barras definidas. Se pueden introducir varias páginas separando los números mediante comas ",". &#160;Por ejemplo: "1,2,5,6". &#160;Se puede introducir un rango de páginas introduciendo el primer número de página, un guión "-" y el último número de página. Por ejemplo: "3-8". Para cada zona de código de barras definida, se comprobará la página o páginas especificadas en busca de un código de barras válido. Si se encuentra un código de barras válido en la zona, se asignará el valor de código de barras leído a esta zona. &#160;Cualquier código de barras válido dentro de la zona en una página siguiente sustituirá el código de barras leído anteriormente.</p>
+<p>Si un documento tiene un número de páginas inferior al introducido, el valor de zona permanecerá vacío. &#160;Por ejemplo, si un documento tiene 6 páginas y el número de páginas para leer está establecido en "8, 11-15", el valor de zona permanecerá vacío incluso si las 6 primeras páginas contienen uno o varios códigos de barras válidos dentro de la zona.</p>
+<p>Si necesita leer siempre el valor de la zona en la última página del documento y el documento puede contener un número de páginas variable, puede utilizar un asterisco "*" para leer todas las páginas del documento. El valor leído en la última página será el valor final asignado a la zona.</p>
+<p>Si el valor de la última página no es legible o es inválido, se asignará a la zona un valor válido de una página anterior.</p>
+<p>Si el campo <span style="font-style: italic;">Páginas para leer código de barras</span> está vacío, no se leerá ninguna zona de código de barras.</p>
+<p><span class="hcp1">Páginas para leer zonas OMR:</span> especificar varias páginas para aplicar la detección de zonas de marcas no suele resultar útil. Si la zona de detección de marcas está definida como "Sin marco", la última página especificada en el rango de páginas determinará el valor de la zona de detección de marcas. &#160;Incluso las zonas de detección de marcas definidas como con "Marco" pueden producir resultados insatisfactorios.</p>
+</body>
+</html>

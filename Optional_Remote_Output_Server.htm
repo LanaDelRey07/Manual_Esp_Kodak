@@ -1,0 +1,23 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Servidor de salida remota opcional</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>Servidor de salida remota opcional</h4>
+<p>El servidor de salida remota opcional transfiere lotes al completo a servidores remotos para el procesamiento de salida. Esta función libera la carga asociada a tareas de alta intensidad para el procesador (como la creación de archivos PDF) en estaciones de trabajo de cliente. En el banco de pruebas se demostró que la salida remota mejora la salida general del sistema de forma significativa en trabajos de salida de alta intensidad para el procesador, comparada con el procesamiento local o los grupos de trabajo basados en carpetas compartidas.</p>
+<p>La salida remota se selecciona individualmente en cada trabajo mediante el menú Configuración. Se pueden asignar trabajos a servidores específicos, o se pueden seleccionar servidores por turnos en una lista.</p>
+<p>Cuando se produce la salida remota de un lote:</p>
+<p>el procesador de salida local detecta que se trata de un lote remoto, lo transfiere al servidor de salida remota, envía una señal al servidor remoto y establece el estado local en "procesado";</p>
+<p>el servidor de salida remota procesa el lote y actualiza el archivo de información del lote; y</p>
+<p>el servidor de salida remota detecta el cambio en el estado del lote remoto en el cliente de procedencia y transfiere la información de estado y los registros al cliente. Si el lote se elimina después del procesamiento, también se eliminará en la estación de trabajo de procedencia. Sin embargo, el historial del lote se mantendrá en el servidor del software Capture Pro hasta que se elimine expresamente.</p>
+<p>Si ocurre algún error durante el procesamiento, se deberán llevar a cabo correcciones en la estación de trabajo de procedencia y se deberá volver a enviar el lote al completo. El servidor no dispone de interfaz de usuario del cliente.</p>
+<p>Los servidores de salida remota no se autoconfiguran. Muchas configuraciones de trabajo dependen de complementos, rutas y directorios específicos, diccionarios de usuario, y otros parámetros opcionales de configuración manual. El administrador del sistema debe configurar el servidor de salida remota de manera que todo el soporte de software necesario y el resto de configuraciones sean adecuados para realizar la mezcla de trabajos que se pretende procesar en el servidor.</p>
+</body>
+</html>

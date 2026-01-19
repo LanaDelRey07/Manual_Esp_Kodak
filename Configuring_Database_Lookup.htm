@@ -1,0 +1,132 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Configuración de la búsqueda en la base de datos</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+ol.hcp1 { list-style:decimal; }
+span.hcp2 { font-weight:bold; }
+span.hcp3 { font-style:italic; }
+p.hcp4 { margin-left:0px; }
+ul.hcp5 { list-style:url(smallred.gif); }
+p.hcp6 { margin-left:24px; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>Configuración de la búsqueda en la base de datos</h4>
+<p>La configuración de la búsqueda en la base de datos siempre empieza definiendo el lote y los campos de indexación del documento que se utilizarán en la búsqueda. &#160;Las búsquedas en la base de datos se configuran para cada trabajo.</p>
+<p class="NOTE">La definición de campos de indexación en Configuración de trabajo no ha cambiado con respecto a versiones anteriores del software.</p>
+<p>Para añadir o editar una nueva búsqueda:</p>
+<ol class="hcp1">
+<li class="p">
+<p>Haga clic en <span class="hcp2">Archivo&gt;Configuración de trabajo</span>. Se mostrará el cuadro de diálogo Configuración de trabajo.</p>
+</li>
+<li class="p">
+<p>Seleccione una configuración de trabajo en la lista desplegable <span class="hcp3">Nombre de trabajo</span>. Se mostrará la configuración de trabajo.</p>
+</li>
+<li class="p">
+<p>Seleccione la pestaña <span class="hcp2">Indexación</span>.</p>
+</li>
+<li class="p">
+<p>Seleccione la pestaña <span class="hcp2">Búsqueda en la base de datos</span>. Se mostrará la tabla Búsquedas con los siguientes campos: <span class="hcp2">Nombre, Entrada de campo de indexación, Salida de campo de indexación (lote)</span> y <span class="hcp2">Salida de campo de indexación (documento)</span> para cada Búsqueda.</p>
+</li>
+<li class="p">
+<p>Haga clic en <span class="hcp2">Añadir.</span> Aparecerá el asistente de Búsquedas en la base de datos.</p>
+</li>
+<li class="p">
+<p>Introduzca un nombre para la búsqueda en el campo <span class="hcp3">Nombre de búsqueda</span>.</p>
+</li>
+<li class="p" style="list-style: decimal;">
+<p class="hcp4">Haga clic en <span class="hcp2">Explorar</span> para abrir el cuadro de diálogo Seleccionar fuente de datos.</p>
+</li>
+</ol>
+<ul class="hcp5">
+<li class="p">
+<p class="hcp6">Seleccione una <span class="hcp3">Fuente de datos de archivo</span> existente o <span class="hcp3">Máquina de fuente de datos</span>, o haga clic en <span class="hcp2">Nueva</span> para crear una nueva fuente de datos. &#160;Dependiendo del tipo de fuente de datos que haya seleccionado, se le pedirá información adicional.</p>
+</li>
+<li class="p">
+<p class="hcp6">Haga clic en <span class="hcp2">Aceptar</span> cuando haya introducido toda la información necesaria.</p>
+</li>
+</ul>
+<ol start="8" class="hcp1">
+<li class="p">
+<p>Seleccione de la lista desplegable <span class="hcp3">Tabla de base de datos</span> la tabla o el archivo que contenga los datos que se vayan a usar para completar o validar los campos de indexación.</p>
+</li>
+<li class="p">
+<p>Haga clic en <span class="hcp2">Siguiente</span> para definir como quiere realizar la búsqueda de datos.</p>
+</li>
+</ol>
+<ul class="hcp5">
+<li class="p">
+<p class="hcp6">Seleccione el botón de opción <span class="hcp2">Validar campos de indexación a partir de los resultados de búsqueda</span> si quiere validar uno o más campos de indexación con datos de la búsqueda. <span style="mso-fareast-font-family: Calibri; mso-fareast-theme-font: minor-latin; mso-bidi-font-family: 'Times New Roman'; mso-ansi-language: EN-US; mso-fareast-language: EN-US; mso-bidi-language: AR-SA; font-family: Arial, sans-serif;">Si desea guardar los resultados de validación para otros procesamientos, seleccione la casilla de verificación para la opción correspondiente.</span>&#160;</p>
+</li>
+<li class="p">
+<p class="hcp6">Seleccione el botón de opción <span class="hcp2">Completar campos de indexación a partir de los resultados de búsqueda</span> si quiere completar uno o más campos de indexación con datos de la búsqueda.</p>
+</li>
+</ul>
+<ol start="10" class="hcp1">
+<li class="p">
+<p>En la lista desplegable Campo de indexación de búsqueda seleccione los campos de indexación que se van a usar en la búsqueda para encontrar valores coincidentes en la base de datos seleccionada. Esta lista contiene todos campos de indexación de lote y de documento definidos. Si se utiliza un único campo de indexación para la búsqueda, debe ser en la columna de la izquierda, antes de “Y”. Si se indican dos campos de indexación de búsqueda, solo se encontrarán los registros de la base de datos que contengan ambos valores. Al momento de la entrada de datos de indexación, si no conoce uno de los valores, puede reemplazarse con un asterisco (*).</p>
+</li>
+<li class="p">
+<p>En la lista desplegable <span class="hcp3">Columna de tabla de búsqueda</span> seleccione las columnas de la tabla en las que se van a buscar valores coincidentes con el campo de indexación de la búsqueda. Esta lista contiene todos nombres de columnas de tabla de la tabla seleccionada en la base de datos.</p>
+</li>
+<li class="p">
+<p>Para cada campo de indexación de documento o de lote que quiera completar o validad, seleccione la columna de la base de datos que contenga los datos que desee. &#160;Haga clic en la columna de la derecha del nombre del campo de indexación y seleccione la columna de la base de datos de la lista desplegable.</p>
+</li>
+<li class="p">
+<p>Haga clic en <span class="hcp2">Siguiente</span> para elegir las opciones de búsqueda de la base de datos.</p>
+</li>
+<li class="p">
+<p>Seleccione las opciones de búsqueda que desee:</p>
+</li>
+</ol>
+<ul class="hcp5">
+<li class="p-Bullet">
+<p class="Bullet" style="margin-left: 24px;"><span class="hcp2">Deshabilitar búsqueda</span>: si se activa, no se realizarán búsquedas durante la digitalización. Esto puede mejorar el rendimiento con bases de datos grandes o remotas. &#160;Las búsquedas se seguirán realizando en modo Editar indexación y cuando se procese/salga el lote.</p>
+</li>
+<li class="p-Bullet">
+<p class="Bullet" style="margin-left: 24px;"><span class="hcp2">Mostrar múltiples resultados de búsqueda, si hay más de un resultado</span>: si se activa esta opción, durante la digitalización no se mostrará la tabla Múltiples resultados de búsqueda. Los resultados múltiples de la búsqueda se resolverán en modo Editar búsqueda, lo que permite que la digitalización prosiga de forma ininterrumpida.</p>
+</li>
+<li class="p-Bullet">
+<p class="Bullet" style="margin-left: 24px;"><span class="hcp2">La búsqueda sobrescribirá el valor de indexación actual</span>: si se activa, la búsqueda siempre completará un campo de indexación con el valor de búsqueda de la base de datos, siempre que la entrada de la base de datos tenga un valor (es decir, que no esté vacía ni sea nula). Si quiere que los usuarios sean capaces de introducir manualmente datos en un campo de indexación que esté completando la búsqueda en la base de datos, esta opción debe estar desactivada o deshabilitada.</p>
+</li>
+</ul>
+<p class="NOTE" style="margin-left: 60px;">Las búsquedas en la base de datos nunca sobrescriben los datos durante la salida del lote.</p>
+<ul class="hcp5">
+<li class="p-Bullet">
+<p class="Bullet" style="margin-left: 24px;"><span class="hcp2">Deshabilitar búsqueda durante salida:</span> cuando está activada esta opción, no se realizarán búsquedas (completar o validar) durante la salida. Si no está activada, los campos vacíos se completarán y se ignorarán los registros múltiples o que falten. La validación no se llevará a cabo correctamente si no se encuentra ningún registro coincidente.</p>
+</li>
+<li class="p-Bullet">
+<p class="Bullet" style="margin-left: 24px;"><span class="hcp2">Máximo de resultados múltiples que se van a mostrar:</span> cuando se encuentren varios resultados, éstos se mostrarán en una tabla en la que podrá seleccionar el adecuado. El valor introducido limitará la longitud de la tabla.</p>
+</li>
+</ul>
+<ol start="15" class="hcp1">
+<li class="p">
+<p class="hcp4">Haga clic en <span class="hcp2">Siguiente</span> para probar la búsqueda.</p>
+</li>
+<li class="p">
+<p class="hcp4">Haga clic en <span class="hcp2">Probar solicitud</span>. Ser mostrará el cuadro de diálogo Probar solicitud.</p>
+</li>
+<li class="p">
+<p class="hcp4">Introduzca un valor válido para el parámetro que se use para realizar la búsqueda. Si deja el valor en blanco, se mostrarán los primeros 25 registros de la tabla.</p>
+</li>
+<li class="p">
+<p class="hcp4">Haga clic en <span class="hcp2">Aceptar</span>.</p>
+</li>
+</ol>
+<p class="Seealso"><img src="horiz_shadow_blue_sm.jpg" alt="" style="border: none;" width="235" height="8" border="0"></p>
+<p class="Seealso" style="margin-top: 0pt;">Consulte también:</p>
+<p class="Seealso" style="margin-top: 0pt; font-style: normal; font-weight: normal;"><a href="Using_Database_Lookup.htm">Uso de Búsqueda en la base de datos</a></p>
+<p class="seealso">&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+</body>
+</html>

@@ -1,0 +1,102 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Formatos de texto</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { color:#000000; }
+span.hcp2 { font-weight:bold; }
+p.hcp3 { color:#000000;
+font-weight:bold; }
+img.hcp4 { border:none; }
+span.hcp5 { font-style:italic; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>Formatos de texto de salida (transformación)</h4>
+<p class="hcp1"><span style="color: #000000;">[inicio]</span></p>
+<p class="hcp1">[inicio, fin]</p>
+<p class="hcp1">[índice, ‘delimitador’]</p>
+<p class="hcp1">[inicio, lon]</p>
+<p class="hcp1">Estos formatos se utilizan para extraer una subcadena del valor de índice original.</p>
+<p class="hcp1"><span class="hcp2">[inicio]</span>: se usa para extraer una subcadena que comience en la posición de inicio hasta fin del valor original.</p>
+<p class="hcp1">Si inicio es un número positivo, la posición de inicio se contará a partir del principio del valor original.</p>
+<p class="hcp1">Si inicio es un número negativo, la posición de inicio se contará a partir del final del valor original.</p>
+<p class="hcp1">Si inicio es 0 o *, la posición de inicio será el principio del valor original.</p>
+<p class="hcp3">Ejemplos</p>
+<p class="hcp3">[5]</p>
+<p class="hcp1">Descripción: obtener la subcadena del quinto carácter hasta el final del valor original.</p>
+<p class="hcp1">“ABCDEFGHIJKL” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “EFGHIJKL”</p>
+<p class="hcp1">“1234567890” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “567890”</p>
+<p class="hcp1">“1234” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “”</p>
+<p class="hcp3">[*]</p>
+<p class="hcp1"><span class="hcp5">Descripción</span>: obtener una cadena completa</p>
+<p class="hcp1">“ABCEDFG” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “ABCDEFG”</p>
+<p class="hcp1">“1234567” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “1234567”</p>
+<p class="hcp1"><span class="hcp2">[inicio]</span>: se usa para extraer una subcadena que comience en la posición de inicio y finalice en la posición fin del valor original.</p>
+<ul style="list-style: disc;">
+<li class="p" style="color: #000000;">
+<p class="hcp1">Si fin es un número positivo, la posición fin se contará a partir del principio del valor original.</p>
+</li>
+<li class="p" style="color: #000000;">
+<p class="hcp1">Si fin es un número negativo la posición fin se contará a partir del final del valor original.</p>
+</li>
+<li class="p" style="color: #000000;">
+<p class="hcp1">Si fin es 0 o *, la posición de fin será el final del valor original.</p>
+</li>
+<li class="p" style="color: #000000;">
+<p class="hcp1">Si la posición de inicio se encuentra después de la posición de fin, la subcadena tendrá el orden inverso del valor original.</p>
+</li>
+</ul>
+<p class="hcp3">Ejemplos</p>
+<p class="hcp3">[1, 2]</p>
+<p class="hcp1"><span class="hcp5">Descripción:</span> obtener la subcadena del primer carácter al segundo del valor original.</p>
+<p class="hcp1">“ABCDEFG” <span class="hcp2"><img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"></span> “AB”</p>
+<p class="hcp1">“123456” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> 12”</p>
+<p class="hcp3">[-4, -1]</p>
+<p class="hcp1"><span class="hcp5">Descripción:</span> obtener la subcadena del cuarto carácter al último del valor original.</p>
+<p class="hcp1">“ABCDEFGHIJK” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “HIJK”</p>
+<p class="hcp1">“1234567890” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “7890”</p>
+<p class="hcp3">[*, 5]</p>
+<p class="hcp1"><span class="hcp5">Descripción:</span> obtener la subcadena del primer carácter al quinto del valor original.</p>
+<p class="hcp1">“ABCDEFGHIJK” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “ABCDE”</p>
+<p class="hcp3">[5,2]</p>
+<p class="hcp1"><span class="hcp5">Descripción:</span> obtener la subcadena del quinto carácter al segundo en orden inverso del valor original.</p>
+<p class="hcp1">“ABCDEFGHIJK” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4">“EDCB”</p>
+<p class="hcp1">“1234567890” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “5432”</p>
+<p class="hcp3">[2, -2]</p>
+<p class="hcp1"><span class="hcp5">Descripción:</span> obtener la subcadena del segundo carácter al penúltimo del valor original.</p>
+<p class="hcp1">“ABCDEFGHIJ” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “BCDEFGHI”</p>
+<p class="hcp1">“1234567890” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “23456789”</p>
+<p class="hcp1">“AB” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “BA”</p>
+<p class="hcp1">“A” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “A”</p>
+<p class="hcp1"><span class="hcp2">[índice, ‘delimitador’]</span>: se usa para extraer el elemento en la posición especificada por índice en el que cada elemento de los datos del índice está separada el carácter delimitador. El primer elemento es el índice 1.</p>
+<p class="NOTE">Esta expresión se transformación es especialmente útil cuando se asignan elementos de datos en un código de barras PDF417 en distintos campos de índice. También lo es cuando se asignan distintas líneas de resultados OCR de varias líneas a distintos campos de índice. El elemento delimitador del OCR de varias líneas es el carácter ^.</p>
+<p class="hcp3">Ejemplos</p>
+<p class="hcp3">[2, ‘^’]</p>
+<p class="hcp1"><span class="hcp5">Descripción</span>: obtenga el segundo elemento en el OCR de varias líneas en donde los elementos están separados por el carácter ‘^’.</p>
+<p class="hcp1">“Francisco Pérez^Calle principal 1^Ciudad” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “Calle principal 1”</p>
+<p class="hcp3">[3, ‘*’]</p>
+<p class="hcp1"><span class="hcp5">Descripción</span>: obtenga el tercer elemento del código de barras PDF417 en donde los elementos están separados por el carácter ‘*’.</p>
+<p class="hcp1">“Francisco Pérez*Calle principal 1*Ciudad” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “Ciudad”</p>
+<p class="hcp1">[inicio; lon]: se usa para extraer una subcadena de la posición de inicio para los caracteres de longitud.</p>
+<p class="hcp3">Ejemplos</p>
+<p class="hcp3">[2;3]</p>
+<p class="hcp1"><span class="hcp5">Descripción</span>: obtenga la subcadena del segundo carácter con una longitud de 3 caracteres.</p>
+<p class="hcp1">“ABCDEFGHIJ” <span class="hcp2"><img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"></span> “BCD”</p>
+<p class="hcp1">“1234567890” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “234”</p>
+<p class="hcp1">“AB” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “B”</p>
+<p class="hcp1">“A” <img src="gray_right.jpg" alt="" width="24" height="19" border="0" class="hcp4"> “”</p>
+<p class="hcp1">&#160;</p>
+<p class="Seealso"><img src="horiz_shadow_blue_sm.jpg" alt="" width="235" height="8" border="0" class="hcp4"></p>
+<p class="Seealso" style="margin-top: 0pt;">Consulte también:</p>
+<p class="Seealso" style="margin-top: 0pt; font-style: normal; font-weight: normal;"><a href="Output_formats.htm"><span style="font-style: normal; font-weight: normal;">Formatos de salida</span></a></p>
+</body>
+</html>

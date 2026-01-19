@@ -1,0 +1,64 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Configuración de grupos de zonas de detección de marcas</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+ol.hcp1 { list-style:decimal; }
+span.hcp2 { font-size:10pt; }
+ul.hcp3 { list-style:url(smallred.gif); }
+li.hcp4 { font-size:10pt; }
+p.hcp5 { margin-left:24px; }
+span.hcp6 { font-weight:bold; }
+span.hcp7 { font-style:italic; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h1 style="color: #000080; font-size: 12pt;">Configuración de grupos de zonas de detección de marcas</h1>
+<p>Por cada marca prevista en una página, se crea y configura una zona de detección de marcas. Cada zona de detección de marcas devolverá un valor que dependerá de si el área de marcas está "completada" o "sin completar". Esto funciona bien para preguntas simples que se responden con "Sí" o "No". Para una pregunta con varias respuestas posibles, en donde se desea una única respuesta, las zonas de detección de marcas pueden "agruparse".</p>
+<p>Por ejemplo, la pregunta "¿Qué asiento prefiere al viajar en avión?" puede tener tres respuestas posibles: "Pasillo", "Ventanilla" o "Me da lo mismo". Por lo tanto, se crearían tres zonas de detección de marcas, una por cada una de las tres respuestas posibles. Las tres zonas de detección de marcas se añadirían a un nuevo grupo de detección de marcas. Se crearía un único campo de índice para la respuesta a esta pregunta y el grupo de detección de marcas se utilizaría como valor predeterminado para el campo de índice. Consulte <a href="Adding_a_document_index_file.htm">Adición de un campo de índice de documentos</a>.</p>
+<p>Para añadir una zona de detección de marcas a un grupo:</p>
+<ol class="hcp1">
+<li><span class="hcp2">Seleccione</span> <span style="font-size: 10pt; font-weight: bold;">Añadir zona a un grupo</span><span class="hcp2">. Se mostrará una lista de los grupos de detección de marcas existentes. Seleccione el grupo al que desee añadir la zona de detección de marcas.</span></li>
+</ol>
+<ul class="hcp3">
+<li class="hcp4">
+<p class="hcp5">Si no hay ningún grupo de detección de marcas existente, se mostrará el cuadro de diálogo Crear nuevo grupo de zonas.</p>
+</li>
+<li class="hcp4">
+<p class="hcp5">Escriba un nombre para el nuevo grupo y haga clic en <span class="hcp6">Aceptar</span>.</p>
+</li>
+</ul>
+<ol start="2" class="hcp1">
+<li class="hcp4">
+<p>Seleccione <span class="hcp6">Añadir/Editar grupo</span>. Se mostrará el cuadro de diálogo Configuración de grupo de zonas de detección de marcas.</p>
+</li>
+</ol>
+<ul class="hcp3">
+<li class="hcp4">
+<p class="hcp5"><span class="hcp6">Lista de grupos</span>: muestra el nombre del grupo de detección de marcas actual. Haga clic en la lista desplegable para ver otros grupos de detección de marcas.</p>
+</li>
+<li class="hcp4">
+<p class="hcp5"><span class="hcp6">Valor sin selección</span>: el grupo devolverá este valor si no se detecta ninguna marca en ninguna de las zonas de detección de marcas que conforman el grupo. El valor puede ser un valor simple, como "0", o un valor con varios caracteres, como "Sin selección". El valor también puede dejarse vacío.</p>
+</li>
+<li class="hcp4">
+<p class="hcp5"><span class="hcp6">Propiedades del grupo</span>: mediante el botón <span class="hcp6">-&gt;</span>, seleccione las zonas de detección de marcas que desee incluir en el grupo y muévalas de la lista <span class="hcp7">Zonas que no están en el grupo</span> a la lista <span class="hcp7">Zonas del grupo</span>.</p>
+</li>
+</ul>
+<ol start="3" class="hcp1">
+<li class="hcp4">
+<p>Mediante el botón <span class="hcp6">&lt;-</span>, seleccione las zonas de detección de marcas que no desee incluir en el grupo y muévalas de la lista <span class="hcp7">Zonas del grupo</span> a la lista <span class="hcp7">Zonas que no están en el grupo</span>.</p>
+</li>
+<li class="hcp4">
+<p><span class="hcp6">Haga clic en <span class="hcp6">Aceptar</span>.</span></p>
+</li>
+</ol>
+</body>
+</html>

@@ -1,0 +1,42 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Cuadro de diálogo Configuración de zona de detección de marcas</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-weight:bold; }
+li.hcp2 { font-size:10pt; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h1 style="color: #000080; font-size: 12pt;">Cuadro de diálogo Configuración de zona de detección de marcas</h1>
+<p>Utilice este cuadro de diálogo para asignar un nombre a la zona de detección de marcas, describir cómo se detecta la marca y, si lo desea, agrupar varias zonas para obtener un único resultado.</p>
+<p><span class="hcp1">Nombre de la zona</span>: introduzca el nombre para la nueva zona de detección de marcas. Este nombre identifica el área de marcas y aparece en la configuración de índices como MD_[nombredezona] en la lista de valores predeterminados.</p>
+<p><span class="hcp1">Valor completado</span>: la zona devolverá este valor cuando se detecte que está "completada". El valor puede ser un valor simple, como "1", o un valor con varios caracteres, como "Esta casilla de verificación está marcada". El valor también puede dejarse vacío.</p>
+<p>Si la zona se añade a un grupo de zonas de detección de marcas, este valor se incluirá en el valor devuelto por el grupo de zonas.</p>
+<p><span class="hcp1">Valor sin completar</span>: la zona devolverá este valor cuando se detecte que está "sin completar" o vacía. El valor puede ser un valor simple, como "0", o un valor con varios caracteres, como "Esta casilla de verificación no está marcada". El valor también puede dejarse vacío.</p>
+<p>Si la zona se añade a un grupo de zonas de detección de marcas, este valor no se utiliza. El valor sin completar devuelto por un grupo de zonas se define en la configuración del grupo.</p>
+<p><span class="hcp1">Lado: Anverso o reverso</span>: seleccione si el área de marcas está ubicada en el anverso o el reverso de una imagen.</p>
+<p><span class="hcp1">Estructura: Con estructura o Sin estructura</span>: una estructura puede ser un rectángulo, un círculo, una elipse, etc., en donde se espera que se coloque la marca. Las dimensiones de la estructura deben ser como mínimo de 50 píxeles en cada dirección, 4 mm (0,2 pulgadas) en el caso de la resolución de 300 ppp.</p>
+<ul style="list-style: url(smallred.gif);">
+<li class="hcp2">
+<p>Si se selecciona <span class="hcp1">Estructura</span>, esta puede completarse con cualquier forma, como una X, una tilde, un sombreado no homogéneo, líneas horizontales o verticales, etc. La forma recomendada para completarla es con una X o con una tilde. Si hay una pequeña cantidad de píxeles negros contiguos dentro del área de la estructura, esto hará que el valor sea "completado" para la zona de detección de marcas.</p>
+</li>
+<li class="hcp2">
+<p>Si se selecciona <span class="hcp1">Sin</span> <span class="hcp1">estructura</span>, cualquier marca de varios píxeles negros contiguos hará que el valor sea "completado" para la zona de detección de marcas. Si el formulario contiene estructuras para las marcas, pero la estructura se excluirá mediante exclusión de color, se debe seleccionar la opción <span class="hcp1">Sin estructura</span>.</p>
+</li>
+</ul>
+<p><span class="hcp1">Sensibilidad a marcas: Baja o alta</span>: para los formularios bien impresos y de alta calidad, la sensibilidad debe configurarse como <span class="hcp1">Alta</span>. Cuando se selecciona <span class="hcp1">Alta</span>, las marcas pequeñas de tan solo unos pocos píxeles negros continuos producen un valor de "completado". Para los formularios de baja calidad, una sensibilidad menor permitirá ignorar las manchitas o fibras visibles del papel para lograr un procesamiento exitoso.</p>
+<p><span class="hcp1">Añadir zona a un grupo</span>: seleccione esta opción si esta zona de detección de marcas está relacionada con otras zonas de detección de marcas y se desea obtener un único resultado para el grupo de zonas relacionadas. Por ejemplo, un formulario contiene una pregunta con tres casillas de verificación: "Me gusta", "No me gusta" y "Me da lo mismo". Se definen tres zonas de detección de marcas, una por cada respuesta posible. Las tres zonas de detección de marcas tendrían esta opción seleccionada y se añadirían al mismo grupo.</p>
+<p><img src="horiz_shadow_blue_sm.jpg" alt="" style="border: none;" width="235" height="8" border="0"></p>
+<p class="Seealso" style="margin-top: 0pt;">Consulte también:</p>
+<p class="Seealso" style="margin-top: 0pt; font-weight: normal; font-style: normal;"><a href="Mark_Detection_Zone_Group_Setup.htm">Configuración de grupos de zonas de detección de marcas</a></p>
+</body>
+</html>

@@ -1,0 +1,24 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Valor predeterminado con LASTVALUE</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-weight:bold; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>Valor predeterminado con LASTVALUE</h4>
+<p>Al seleccionar <span class="hcp1">lastvalue</span> como valor predeterminado, el software utiliza de forma automática el último valor asignado para un campo de índice del documento anterior (para índices de documentos) o el lote anterior (para índices de lotes) cada vez que se crea un nuevo documento o lote. Esto resulta muy útil, por ejemplo, en una aplicación de trabajo pendiente, al digitalizar carpetas de documentos con la misma fecha. Al comenzar la digitalización en un nuevo lote (sin que se tenga que asignar ningún valor de índice), escriba la fecha una vez y se mantendrá igual para todos los documentos hasta que la modifique.</p>
+<p><span class="hcp1">lastvalue</span> es también de gran utilidad al realizar la indización de códigos de barras cuando algunos documentos no disponen de éstos. Por ejemplo, una expresión de valor predeterminada:</p>
+<p>&lt;barcode.Patient ID&gt; OR &lt;app.lastvalue&gt;</p>
+<p>significa que, al digitalizar un documento nuevo, se asigna el valor de campo de índice al valor de la zona del código de barras "ID de paciente" &#160;&lt;barcode.Patient ID&gt;. No obstante, si el documento no dispone de código de barras, se asigna el campo de índice en lugar del valor del documento anterior o &lt;app.lastvalue&gt;.</p>
+</body>
+</html>

@@ -1,0 +1,40 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>User_defined_input_file_name_examplesEjemplos de nombre de archivo de entrada definido por el usuario</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { margin-bottom:0pt; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<br>
+<h4><br>
+Ejemplos de nombre de archivo de entrada definido por el usuario</h4>
+<p>A continuación se presentan algunos ejemplos válidos de un nombre de archivo de entrada definido por el usuario y el valor de su contador al crear el primer archivo de entrada. Se asume una extensión de TXT:</p>
+<p style="margin-left: 0px; margin-bottom: 0pt;">* 00000001.TXT</p>
+<p class="hcp1">INV* INV00001.TXT</p>
+<p class="hcp1">CHECK* CHECK001.TXT</p>
+<p class="hcp1">? 1.TXT</p>
+<p class="hcp1">??? 001.TXT</p>
+<p class="hcp1">INV?? INV01.TXT</p>
+<p>INV???? INV0001.TXT</p>
+<p>&#160;</p>
+<p>A continuación se muestran algunos ejemplos no válidos de un nombre de archivo de entrada definido por el usuario y el motivo por el cual no son válidos:</p>
+<p class="hcp1">*?</p>
+<p>Sólo se puede emplear un tipo de comodín.</p>
+<p class="hcp1">*INV</p>
+<p>Los caracteres constantes no preceden al carácter comodín.</p>
+<p class="hcp1">?CHECK</p>
+<p>Los caracteres constantes no preceden al carácter comodín.</p>
+<p class="hcp1">I?N?V</p>
+<p>Los caracteres constantes no preceden a todos los caracteres comodín; el uso el comodín "?" debe ser continuo.</p>
+</body>
+</html>

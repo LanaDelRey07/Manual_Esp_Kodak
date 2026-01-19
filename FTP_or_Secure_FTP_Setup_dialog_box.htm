@@ -1,0 +1,52 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Cuadro de diálogo de FTP o Configuración de FTP seguro</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { font-weight:bold; }
+span.hcp2 { font-weight:bold; }
+p.hcp3 { font-size:10pt; }
+span.hcp4 { font-style:italic; }
+span.hcp5 { font-weight:normal; }
+p.hcp6 { color:#0000ff; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h1 style="color: #000080; font-size: 12pt;">Cuadro de diálogo de FTP/Configuración de FTP seguro</h1>
+<p class="hcp1">Información de conexión</p>
+<p><span class="hcp2">Protocolo de archivo</span>: seleccione <span class="hcp2">FTP</span> estándar o <span class="hcp2">SFTP</span> seguro de la lista desplegable.</p>
+<p><span class="hcp2">Anónimo</span>: seleccione si su servidor FTP acepta el inicio de sesión anónimo y si desea utilizarlo.</p>
+<p><span class="hcp2">Sitio FTP/sFTP</span>: introduzca el nombre o la dirección IP del servidor FTP.</p>
+<p><span class="hcp2">Puerto</span>: introduzca el número de puerto del servidor que se utilizará para establecer la conexión. &#160;En general, se utiliza el puerto 21 para FTP y el puerto 22 para FTP seguro.</p>
+<p><span class="hcp2">ID de usuario</span>: introduzca el nombre de usuario que se utilizará para acceder al servidor.</p>
+<p><span class="hcp2">Contraseña</span>: si se necesita, introduzca la contraseña asociada para acceder al servidor. En general, se requiere una contraseña para las cuentas de FTP. Puede que se requiera una contraseña para una cuenta de FTP seguro si la autenticación por contraseña está habilitada en el servidor FTP seguro.</p>
+<p><span class="hcp2">Clave</span> <span class="hcp2">de host</span>: la Clave de host es la firma del servidor FTP seguro y se proporciona para verificar que esté conectado al servidor correcto. &#160;Se recomienda verificar el valor inicial de Clave de host con el administrador del servidor seguro. Cada vez que se establece una conexión con el servidor seguro, la clave de host del servidor se compara con el valor de Clave de host almacenado. &#160;Si las claves no coinciden, se mostrará un mensaje de error.</p>
+<p class="hcp3"><span class="hcp2">Archivo de clave pública</span>: proporcione la ruta completa y el nombre del archivo de clave pública. Este valor puede dejarse en blanco cuando se utilice la autenticación por contraseña.</p>
+<p class="hcp3"><span class="hcp2">Archivo de clave privada</span>: proporcione la ruta completa y el nombre del archivo de clave privada. Este valor puede dejarse en blanco cuando se utilice la autenticación por contraseña.</p>
+<p style="color: #0000ff; margin-left: 48px;">La clave privada debe ser una clave de OpenSSH.&#160;Es recomendable utilizar PuTTY Key Generator para generar un par de clave pública/clave privada. Después de generar el par de claves, seleccione <span class="hcp2">Conversiones</span> y <span class="hcp2">Exportar clave OpenSSH</span> para convertir y guardar una clave privada compatible con OpenSSH.</p>
+<p><span class="hcp2">Directorio raíz</span>:&#160;el nombre de una carpeta para colocar los archivos en el servidor de FTP. Si la carpeta no existe en el servidor, se la creará. El campo <span class="hcp4">Directorio raíz</span> puede dejarse en blanco.</p>
+<p class="hcp1">&#160;</p>
+<p class="hcp1">Opciones</p>
+<p class="hcp1">Comprimir archivos antes de enviar<span class="hcp5">: cuando se verifican, los archivos del lote se comprimirán en un archivo individual. La estructura del archivo de cualquier subcarpeta se actualizará en el servidor de FTP.</span></p>
+<ul style="list-style: url(smallred.gif);">
+<li style="font-size: 10pt;">
+<p><span class="hcp2">Proteger archivo comprimido con contraseña</span><span>: para mayor seguridad, el archivo comprimido (zip) puede protegerse con una contraseña. Marque esta opción y, luego, escriba la contraseña en el campo</span> <span class="hcp4">Contraseña</span><span>. &#160;Un archivo protegido con contraseña no se descomprimirá cuando llegue al servidor de FTP.</span></p>
+</li>
+</ul>
+<p><span class="hcp2"><span class="hcp2">C</span>ree una carpeta de lote</span>: una carpeta con el nombre &lt;BATCH_NAME&gt; se creará en el servidor de FTP, y los archivos transmitidos se colocarán en esta carpeta.</p>
+<p><span class="hcp2">Eliminar lote después del envío</span>: cuando esta opción está activada, los archivos del lote de Archivo 1 o Archivo 2 relacionados con los archivos transmitidos al servidor FTP se eliminarán una vez que los archivos se hayan transmitido con éxito. &#160;</p>
+<p>&#160;</p>
+<p class="hcp6">Cuando exista un archivo con el mismo nombre en el servidor FTP, se lo sobrescribirá con el archivo transmitido más recientemente. Para evitar que se sobrescriban los archivos, seleccione <span class="hcp2">Crear carpeta de lote</span> o verifique que los nombre de las carpetas y los archivos sean únicos.</p>
+<p class="hcp6">&#160;</p>
+<p style="color: #000000;"><span class="hcp2">Configuración de Archivo(1) o Archivo(2)</span>: la ruta de salida del FTP generará los archivos creados ya sea por la ruta de salida del Archivo(1) o Archivo(2). Al configurar el Archivo(1)/Archivo(2), asegúrese de que la ruta de "Ubicación" contenga un subdirectorio del lote. Por ejemplo, "C:\BatchesPro\&lt;BATCH_NAME&gt;\...". El contenido del subdirectorio del lote se transferirá al sitio del FTP.</p>
+<p style="color: #000000; font-weight: bold;">Configuración del Sistema(1) o Sistema(2)<span class="hcp5">: al seleccionar el destino de salida del sistema</span> FTP/Secure FTP <span class="hcp5">para la ruta de salida del Sistema(1) o Sistema(2),</span> <span class="hcp5">asegúrese de que la</span> Ubicación de los archivos a cargar <span class="hcp5">coincidan la ubicación del subdirectorio del lote del Archivo(1) o Archivo(2). Para el ejemplo antes mostrado, la ubicación sería "C:\BatchesPro\".</span></p>
+</body>
+</html>

@@ -1,0 +1,165 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Cuadro de diálogo Configuración de zona de código de barras</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-weight:bold; }
+span.hcp2 { font-style:italic; }
+p.hcp3 { font-weight:normal; }
+span.hcp4 { font-weight:normal; }
+p.hcp5 { font-weight:bold; }
+p.hcp6 { color:#000000; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+
+<h4>Cuadro de diálogo Configuración de zona de código de barras</h4>
+<p>Utilice este cuadro para nombrar su zona de código de barras y modificar sus ajustes. Para obtener una descripción detallada de cada campo, haga clic en el nombre de campo de color verde.</p>
+<p><a class="expandspot" href="javascript:TextPopup(this)" id="a1" style="font-weight: normal;"><span class="hcp1">Nombre de zona</span>: </a><span class="expandtext" id="POPUP320953542" style="display: none;">este nombre identifica el código de barras y aparece en la lista de valores predeterminados de la configuración de indexación como BC_[nombredezona].<br>
+<br>
+La <span class="hcp2">Etiqueta</span> de código de barras no define ni identifica un campo de índice. En el <a href="Job_Setup_dialog_box.htm">cuadro de diálogo Configuración de trabajo</a>, es necesario definir todos los campos de índice en la pestaña Indexación. Para utilizar un código de barras para un campo de índice, deberá asignar el BC_[nombredezona] adecuado como valor predeterminado del campo de índice.</span>Introduzca el nombre de la nueva zona de código de barras.</p>
+<p><span class="hcp1">Delantera o trasera</span>: seleccione una opción mediante los botones de opción.</p>
+<p class="step"><a class="expandspot" href="javascript:TextPopup(this)" id="a2" style="font-weight: normal; color: #008000; 
+                                                                                 font-style: italic;"><span class="hcp1">Conservar códigos de barras con máscara</span>: </a><span class="expandtext" id="POPUP321264027" style="display: none;">la opción <span class="hcp1">Conservar códigos de barras con máscara</span> debe utilizarse si se han definido una o más zonas de código de barras <span class="hcp1">Cualquier lugar</span>. El valor de código de barras solo se almacena para la zona definida cuando cumple con la máscara especificada en el campo <span class="hcp1">Conservar códigos de barras con máscara</span>. De esta forma, se garantiza de que los valores de código de barras que se leen en una página se asignan a la zona de código de barras adecuada.<br>
+<br>
+Esta opción también resulta útil cuando hay más de una zona de código de barras en la misma ubicación física de una página, pero dichas zonas tienen distintos valores y significados (por ejemplo, una zona definida para una hoja de encabezado de lote frente a una zona definida para una hoja de encabezado de documento). Para cumplir con una máscara específica, cada carácter del valor del código de barras debe coincidir con la sintaxis que la posición de ese carácter tiene en la máscara<br>
+.<br>
+Por ejemplo, una máscara de <span class="hcp1">A&lt;8&gt;</span> almacenará un valor de código de barras que puede alcanzar ocho caracteres alfabéticos, sin sobrepasarlos:<br>
+<br>
+Valor de código de barras ¿Almacenado?<br>
+CIRUGÍA &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;Sí<br>
+ADMISIÓN &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;No<br>
+&#160;</span>Introduzca un valor de máscara, si corresponde.</p>
+<p class="hcp3"><a class="expandspot" href="javascript:TextPopup(this)" id="a3" style="font-weight: normal;"><span class="hcp1">Longitud mínima</span><span class="hcp4">:</span></a><span class="expandtext" id="POPUP321153607" style="display: none;">de forma predeterminada, la opción <span class="hcp1">Longitud mínima</span> está establecida en la longitud del valor de código de barras probado. Si no se encuentra un valor o si el valor es igual o mayor que seis caracteres, el valor predeterminado se definirá como "6". Se recomienda que el parámetro <span class="hcp1">Longitud mínima</span> se defina como seis caracteres o menos para que el software almacene los valores de códigos de barras en caso de una lectura parcial.<br>
+<br>
+Si la opción <span class="hcp1">Lectura parcial</span> no es obligatoria o no está activada, los ajustes de máscara y longitud mínima podrán utilizarse juntos para restringir los códigos de código de barras que se almacenan.<br>
+<br>
+Por ejemplo,<br>
+<br>
+Máscara: &#160;&#160;9(10)<br>
+Cantidad mínima de bytes: &#160;&#160;6<br>
+almacena valores de código de barras de entre seis y diez dígitos, mientras que<br>
+Máscara: &#160;&#160;9(10)<br>
+Longitud mínima: &#160;&#160;10<br>
+almacena valores de código de barras únicamente si estos tienen exactamente diez dígitos.</span> <span class="hcp4">Introduzca un número para la longitud mínima del valor de código de barras.</span></p>
+<p class="hcp5"><a class="expandspot" href="javascript:TextPopup(this)" id="a4">Anchura y altura de código de barras </a><span class="expandtext" id="POPUP320221542" style="display: none;">Si introduce algún valor en estos campos, aumentará el rendimiento de la lectura de código de barras. Si una de las dimensiones es variable, introduzca "0". La anchura y altura predeterminadas del código de barras es "0".<br>
+<br>
+Las dimensiones del código de barras pueden variar dependiendo de lo inclinado que esté. Por ello, se recomienda que introduzca estos valores únicamente cuando esté seguro de las dimensiones del código de barras.<br>
+<br>
+Debe especificar para los códigos de barras una altura inferior a 40 píxeles (por ejemplo, a 200 dpi, 40 píxeles corresponderán a 20/100 pulgadas).<br>
+<br>
+Cuando especifique una anchura o altura de código de barras, la tolerancia será de ±10&#160;% (es decir, si especifica 20/100 de altura de código de barras, se detectará cualquier código de barras de entre 18/100 y 22/100 pulgadas). Los valores que introduzca en estos campos limitarán las imágenes de las que se leerán los códigos de barras o el texto de <a href="javascript:TextPopup(this)" id="HotSpot47594">OCR</a><script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+TextPopupInit('HotSpot47594', 'POPUP47594');
+//]]></script><span class="glosstext" id="POPUP47594" style="display: none;"> (Optical Character Recognition, reconocimiento óptico de caracteres): proceso de reconocimiento de caracteres impresos mediante una aplicación de software.</span> a únicamente aquellos cuyo tamaño se incluya entre estos valores. Esto resulta útil cuando para separar documentos e indizar se utilizan hojas de encabezado de código de barras que son bastante más pequeñas que el resto de las páginas del documento.<br>
+<br>
+Esta opción puede aumentar el rendimiento de la digitalización en la aplicación de código de barras/OCR. Cuando se activa esta opción, el valor mínimo predeterminado es de 1000&#160;bytes y el valor máximo predeterminado es de 100&#160;000 bytes.</span><span class="hcp4">Si el código de barras tiene una longitud o altura fijas, introduzca estos valores en centésimas de pulgada.</span></p>
+<p class="hcp3"><a class="expandspot" href="javascript:TextPopup(this)" id="a5" style="font-weight: normal;"><span class="hcp1">Tipo de código de barras</span>: </a><span class="expandtext" id="POPUP321290674" style="display: none;">también puede seleccionar tipos de códigos de barras adicionales que se considerarán válidos para esta zona de códigos de barras. Aunque es raro que haya más de un tipo de código de barras en una zona, es posible seleccionar múltiples tipos de códigos de barras. Para ver una lista de los tipos de código de barras, <a href="Bar_code_types.htm">haga clic aquí</a>.<br>
+<br>
+Cuantos más tipos de códigos de barras seleccione, más lento será el rendimiento de la digitalización.<br>
+<br>
+Cuando dibuja la ubicación de una zona de código de barras, el software busca la ubicación de todos los tipos de códigos de barras. Si se realiza con éxito, el software define Tipo de código de barras como el tipo encontrad<span class="hcp1">o</span>. De lo contrario, no se seleccionará ningún tipo de código de barras. &#160;<span style="margin-left: 0px;">Hay dos excepciones a esta regla:</span><br>
+<br>
+Para los códigos de barras Código 39 Extendido y Código 39 HIBC, el software puede definir <span class="hcp1">Tipo de código de barras</span> como Código 39. Como resultado, es posible que tenga que seleccionar Código 39 Extendido y Código 39 HIBC manualmente.<br>
+<br>
+En los códigos de barras MSIPH, el software puede definir <span class="hcp1">Tipo de código de barras</span> como MSI. En consecuencia, puede que tenga que seleccionar manualmente MSIPH</span>. Seleccione uno o más tipos de código de barras.</p>
+<p class="hcp3"><a class="expandspot" href="javascript:TextPopup(this)" id="a6" style="font-style: italic; 
+                                                                                                                 font-weight: normal;"><span class="hcp1">Verificar suma de comprobación</span>: </a><span class="expandtext" id="POPUP320965610" style="display: none;">los caracteres de suma de comprobación ayudan a asegurar la precisión de la lectura de código de barras. No todos los tipos de código de barras admiten la verificación de suma de comprobación. Entre los tipos de código de barras que pueden admitir la verificación mediante suma de comprobación se incluyen:<br>
+<br>
+Code 3 of 9<br>
+CODABAR<br>
+Interleaved 2 of 5<br>
+<br>
+Algunos tipos de código de barras como PDF417, UPC y EAN tienen un procedimiento integrado de suma de comprobación que no puede desactivarse.<br>
+Si desactiva <span class="hcp1">Verificar suma de comprobación</span> para los códigos de barras que contienen una suma de comprobación, el valor de suma de comprobación (que es normalmente el último carácter del código de barras) aparecerá en el valor de código de barras; de lo contrario, el dígito de comprobación permanecerá oculto.<br>
+<br>
+Si la verificación de suma de comprobación falla durante la digitalización, no se generará un valor de código de barras, con lo que fallarán auditorías de campo de índice del software:</span>active la casilla de verificación si el código de barras contiene un carácter de suma de comprobación. Para obtener más información sobre el modo en que el software lee los caracteres de suma de comprobación obligatorios y opcionales, <a class="expandspot" href="javascript:TextPopup(this)" id="a16">haga clic aquí</a><span class="expandtext" id="POPUP320960198" style="display: none;">Algunos tipos de código de barras, como el Código 128, tienen caracteres de suma de comprobación obligatorios.&#160;&#160;El código siempre está presente y se debe corregir con el fin de leerlo. &#160;Otros códigos como el Código 39 tienen caracteres opcionales de suma de comprobación, que añaden un código adicional cuando aparecen.<br>
+<br>
+Para leer símbolos no válidos del Código 128, puede seleccionar la opción <span class="hcp1">Caracteres</span> <span class="hcp1">de lectura mínima</span> <span class="hcp1">parcial</span>.&#160;&#160;Comunicará los caracteres de datos aunque se produzca un error de suma de comprobación. No se devolverá la suma de comprobación no válida. &#160;Si el código de barras tiene una suma de comprobación opcional, el software no la validará. Funcionará en función de la especificación de código de barras.<br>
+<br>
+Si selecciona <span class="hcp1">Caracteres de lectura mínima parcial</span> para un código de barras con una suma de comprobación opcional, devolverá los resultados, tanto si son buenos como malos. Habrá ocasiones en las que el código de barras devuelva el resultado correcto, pero la suma de comprobación falle. Como la suma de comprobación es implícita, no se devolverá y no podrá comprobarse directamente.</span></p>
+<p class="hcp5"><a class="expandspot" href="javascript:TextPopup(this)" id="a7"><span class="hcp1">Caracteres de lectura mínima parcial</span></a><span class="expandtext" id="POPUP321157291" style="display: none;">: si la opción <span class="hcp1">Caracteres de lectura mínima parcial</span> está activada, introduzca el número mínimo de caracteres que se admitirán para una lectura parcial. Es útil para los códigos de barras que solo se utilizan para separar documentos o lotes en los que el valor absoluto es menos crítico.<br>
+<br>
+Para crear índices, es recomendable que defina las máscaras de campo y las longitudes mínimas. El software no generará ningún valor de código de barras si el código de barras está incompleto y el campo <span class="hcp1">Caracteres de lectura mínima parcial</span> está desactivado.<br>
+<br>
+La opción <span class="hcp1">Caracteres de lectura mínima parcial</span> no debe utilizarse la opción <span class="hcp1">Verificar suma de comprobación</span> está activada, ya que puede provocar que se genere un valor de código de barras cuando falle la verificación de suma de comprobación.</span><span class="hcp4">:</span> <span class="hcp4">active esta casilla de verificación cuando desee que el software genere un valor de código de barras incluso cuando el código de barras esté incompleto.</span></p>
+<p class="hcp5">Filtrado: <span class="hcp4">cuando se leen códigos de barras de máquinas de fax u otros dispositivos con píxeles CCD defectuosos, la aplicación de un filtro puede mejorar la tasa de lectura en el caso de barras a las que les falten píxeles. Si se selecciona Filtro1, se rellenará un espacio de una barra de 1 píxel. Filtro2 rellenará un espacio de 2 píxeles, etc.</span></p>
+<p class="hcp5"><span style="font-style: italic; color: #008000;">Procesar código de barras mediante</span>— <span class="hcp4">cuando esta opción está establecida en</span> Automático<span class="hcp4">, el código de barras se leerá en el escáner siempre que sea posible. Si el escáner alcanza el número máximo de códigos de barras o el código de barras no es compatible con el escáner, el código de barras se leerá en Capture Pro. Cuando esta opción está establecida en</span> Capture Pro<span class="hcp4">, el código de barras se leerá en el software.</span></p>
+<p class="hcp6"><span class="dropspot" style="font-weight: bold;"><a class="expandspot" href="javascript:TextPopup(this)" id="a8">Orientación</a><span class="expandtext" id="POPUP321144950" style="display: none;"><span style="margin-left: 40px;">: si los códigos de barras comparten la misma orientación (todos son horizontales o verticales), se recomienda que indique la orientación específica, ya que aumentará el rendimiento de digitalización y de lectura de códigos de barras.</span><br>
+<br>
+Si casi todos los códigos de barras tienen la misma orientación (p.&#160;ej., horizontal) pero de vez en cuando aparecen códigos de barras con la dirección opuesta (p.&#160;ej., vertical), se recomienda que utilice la orientación "y" adecuada (p.&#160;ej., <span class="hcp1">Horizontal y vertical</span>). De esta forma se mejora el rendimiento de lectura de códigos de barras de estos tipos de aplicaciones de código de barras. &#160;<br>
+<br>
+Cuando se crea una zona de código de barras por primera vez, el software define automáticamente la orientación de acuerdo con la del código de barras, si la encuentra. De lo contrario, se seleccionará <span class="hcp1">Horizontal</span> de forma predeterminada.</span></span> : elija una opción de orientación en la lista desplegable.</p>
+<p class="hcp6"><a class="expandspot" href="javascript:TextPopup(this)" id="a9" style="font-weight: normal;"><span class="hcp1">Fiabilidad</span>: </a><span class="expandtext" id="POPUP320573563" style="display: none;">utilice esta opción cuando desee restringir lo que el software debe considerar como una lectura de código de barras correcta.</span>Introduzca un número del factor de confianza para restringir lo que el software considera una lectura de códigos de barras correcta. Por ejemplo, cuanto mayor sea el valor que introduzca, más se reducirán las opciones de no lectura de los códigos de barras.</p>
+<p class="hcp6"><a class="expandspot" href="javascript:TextPopup(this)" id="a10" style="font-weight: normal;"><span class="hcp1">Calidad</span>: </a><span class="expandtext" id="POPUP320576038" style="display: none;">los códigos de barras de máxima calidad se imprimen mediante una impresora láser o vienen preimpresos con una impresora de offset. Los códigos de barras de menor calidad se imprimen con impresoras de inyección de tinta o matriciales.<br>
+<br>
+Defina el nivel de <span class="hcp1">Calidad</span> en función de la calidad de los códigos de barras que vayan a digitalizarse. Cuanto mayor sea el ajuste de calidad, más rápido será el rendimiento de lectura de código de barras</span>: seleccione un ajuste de calidad entre <span class="hcp1">Peor</span> y <span class="hcp1">Mejor.</span></p>
+<p style="margin-left: 0px; font-weight: bold;">Posición: <span class="hcp4">seleccione</span> <a class="expandspot" href="javascript:TextPopup(this)" id="a11">Cualquier lugar</a><span class="expandtext" id="POPUP321134006" style="display: none;">cuando desee crear una zona para un código de barras <span class="hcp1">Cualquier lugar</span>. Para ello, dibuje una ubicación alrededor de un código de barras de la página y seleccione la opción <span class="hcp1">Cualquier lugar</span>. Esto normalmente ocurre cuando hay códigos de barras en documentos.<br>
+<br>
+Cuando se buscan código de barras en Cualquier lugar, el software busca códigos de barra horizontales y verticales en la imagen empezando desde la parte superior hacia la inferior. Este orden de búsqueda es importante para comprender si hay más de un código de barras de tipo Cualquier lugar en una página o zona.</span> <span class="hcp4">o</span><a class="expandspot" href="javascript:TextPopup(this)" id="a14">Zona</a><span class="expandtext" id="POPUP321158514" style="display: none;">. La opción <span class="hcp1">Zona</span> aumenta el rendimiento de lectura de códigos de barras y es el ajuste predeterminado</span><span class="hcp4">.</span></p>
+<p class="Bullet" style="margin-left: 0px;"><span class="hcp1">Buscar de forma alternativa en reverso</span>: si se activa esta opción, se aumenta la separación de documento/lote y la precisión de indexación cuando se da la vuelta a las páginas accidentalmente antes de la digitalización.</p>
+<p class="Bullet"><span class="hcp1"><a class="expandspot" href="javascript:TextPopup(this)" id="a12">Buscar alternativamente en imágenes giradas 180°</a><span class="expandtext" id="POPUP321157358" style="display: none;">Si la lectura de código de barras no se realiza correctamente, el software también buscará la zona tras girar la imagen 180 grados. Esto ralentiza la lectura de código de barras, pero evita fallos de lectura debidos a que la página se haya digitalizado en sentido inverso. La imagen no se gira de forma permanente a no ser que la opción <span class="hcp1">Girar según código de barras</span>esté seleccionada.</span></span> Solo se puede utilizar cuando la opción <span class="hcp1">Zona</span> está activada.</p>
+<p class="Bullet"><a class="expandspot" href="javascript:TextPopup(this)" id="a13"><span class="hcp1">Girar según código de barras</span></a><span class="expandtext" id="POPUP321164411" style="display: none;">: para girar un documento, todas las páginas del documento se girarán de la misma forma que la página inicial que contiene la zona de código de barras. Si es obligatorio, solo una zona de código de barras debe tener la opción <span class="hcp1">Girar según código de barras</span> activada. &#160;<span class="hcp2"><br></span><br>
+El software puede determinar si un código de barras está girado 180 grados y girar la página del código de barras 180° para mostrarla en la orientación correcta.<br>
+<br>
+El software no admite la rotación de lotes</span>: gira el documento con la misma orientación que el código de barras.</p>
+<p class="Bullet"><span class="hcp1">Leer todos los códigos de barras:</span> cuando esta opción está activada y la <span class="hcp2">Posición</span> es <span class="hcp1">Cualquier lugar</span>, se leerán todos los códigos de barras de la página. Los valores de código de barras se separarán con el carácter ^. El orden de los valores será el orden en que se encontraron los códigos de barra al buscar de izquierda a derecha y de arriba hacia abajo en la página.</p>
+<p class="hcp6"><span class="hcp1"><a class="expandspot" href="javascript:TextPopup(this)" id="a17">Separación</a><span class="expandtext" id="POPUP321177116" style="display: none;"><span class="hcp1">Crear nuevo lote</span>: después de la separación, todas las imágenes se incluyen en un documento nuevo de un lote nuevo.<span class="hcp1"><br>
+<br>
+Crear nuevo documento: después de la separación, todas las imágenes se incluyen en un documento nuevo del lote actual</span>.<span class="hcp1"><br>
+<br>
+La página siguiente se mantiene en el documento actual</span>: después de la separación, la página siguiente permanece en el documento actual.<span class="hcp1"><br>
+<br>
+Separar solo cuando el valor cambie<br>
+<br>
+Sin separación</span></span></span>: selecciona una casilla de verificación de las cinco opciones.</p>
+<p class="Bullet">Si ha seleccionado la <span class="hcp1">opción Sin separación</span> en <span class="hcp1">Separación</span>, indique el nivel de las zonas de código de barras. Es posible encontrar códigos de barras en uno de los siguientes niveles:</p>
+<ul style="list-style: disc;">
+<li class="p-Bullet">
+<p class="Bullet"><a class="expandspot" href="javascript:TextPopup(this)" id="a15" style="font-weight: bold;">Nivel de lote</a><span class="expandtext" id="POPUP321466362" style="display: none;">: los códigos de barras <span class="hcp1">Nivel de lote</span> se leen únicamente cuando aparecen en una página Encabezado de lote.<br>
+<br>
+Hay una página Encabezado de lote siempre que se define una separación de lotes mediante código de parche o de barras o (al menos una zona de código de barras de la aplicación está configurada para la separación de lotes).</span> Los códigos de barras que se encuentran a nivel de <span class="hcp1">Lote</span> o lotes independientes están disponibles para la indexación de lotes y documentos.</p>
+</li>
+<li class="p-Bullet">
+<p class="Bullet"><span class="hcp1">Nivel de documento:</span> códigos de barras que se encuentran a nivel de <span class="hcp1">Documento</span> o lotes independientes disponibles para la indexación de documentos. No están disponibles para la indexación de lotes.</p>
+</li>
+</ul>
+<p class="hcp6"><span class="hcp1">Aceptar</span>: permite cerrar el cuadro de diálogo y volver a la ventana Código de barras. &#160;</p>
+<p class="Seealso"><img src="horiz_shadow_blue_sm.jpg" alt="" style="border: none;" width="235" height="8" border="0"></p>
+<p class="Seealso" style="margin-top: 0pt;">Consulte también:</p>
+<p><a href="Bar_code_zone_separation_setting.htm">Configuración de separación de código de barras</a></p>
+<p><a href="About_bar_code_zones.htm">Acerca de las zonas de código de barras</a></p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( TextPopupInit ) != 'function' ) TextPopupInit = new Function();
+	TextPopupInit('a1','POPUP320953542');
+	TextPopupInit('a2','POPUP321264027');
+	TextPopupInit('a3','POPUP321153607');
+	TextPopupInit('a4','POPUP320221542');
+	TextPopupInit('a5','POPUP321290674');
+	TextPopupInit('a6','POPUP320965610');
+	TextPopupInit('a16','POPUP320960198');
+	TextPopupInit('a7','POPUP321157291');
+	TextPopupInit('a8','POPUP321144950');
+	TextPopupInit('a9','POPUP320573563');
+	TextPopupInit('a10','POPUP320576038');
+	TextPopupInit('a11','POPUP321134006');
+	TextPopupInit('a14','POPUP321158514');
+	TextPopupInit('a12','POPUP321157358');
+	TextPopupInit('a13','POPUP321164411');
+	TextPopupInit('a17','POPUP321177116');
+	TextPopupInit('a15','POPUP321466362');
+//]]></script>
+</body>
+</html>

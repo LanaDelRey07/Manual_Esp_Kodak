@@ -1,0 +1,56 @@
+﻿NAME=Adjunto
+Todas las páginas de un documento que aparecen detrás de la primera página. Por ejemplo, al digitalizar un documento de tres páginas, la segunda y la tercera página se consideran adjuntos.
+NAME=Auditor
+Sistema de verificación que garantiza que todos los valores de índice respeten el formato de entrada/salida.
+NAME=Cara
+Una página tiene dos caras: un anverso y un reverso. En las páginas de una sola cara, el reverso está en blanco.
+NAME=Configuración de página
+Selección de valores de configuración del software que permiten digitalizar, eliminar automáticamente, dividir y fusionar imágenes dentro de un lote. Puede guardar estos valores y aplicarlos a lotes futuros.
+NAME=Configuración de trabajo
+Selección de valores de configuración del software que controlan la captura, el procesamiento de imágenes, la indexación y la salida de imágenes de documentos en uno o varios lotes. El usuario puede crear una configuración de trabajo, almacenarla y utilizarla en lotes futuros.
+NAME=Código de parche
+Patrón de barras negras y espacios paralelos distribuidos alternativamente que se imprime en un documento.
+NAME=Delimitador
+Acción mediante la cual se han establecido límites.
+NAME=Digitalización simultánea
+Capacidad del escáner de generar tanto imágenes en color/escala de grises como en blanco y negro de forma simultánea sin que sea necesario ningún procesamiento adicional por parte del equipo host.
+NAME=Dirección de imagen
+Opción del escáner que permite crear contadores que proporcionan un código numérico exclusivo para cada imagen digitalizada. Este código se compone de un valor fijo, como un nombre o una fecha, y los números de lote, documento y páginas concretos. Estos códigos de dirección de imagen se pueden integrar en los archivos de salida o se pueden imprimir físicamente en los documentos.
+NAME=Documento
+Un documento en papel es una colección de páginas, mientras que un documento electrónico es una colección de imágenes. Un documento que contiene diversas páginas se denomina documento de varias páginas (p. ej., una carpeta de archivos o un artículo). Un documento que contiene solo una página se denomina documento de una sola página (p. ej., un cheque). Al principio, todos los documentos están en papel y cambian a formato electrónico tras digitalizarlos; el software asigna a cada documento un número de documento electrónico exclusivo. Este número de documento es una referencia cruzada con los datos de índice que se pueden cargar en cualquier sistema de gestión de documentos.
+NAME=Escala de grises
+Gama de tonos de gris que cubre todo el espectro de luz visible desde el blanco al negro.
+NAME=Formato de entrada
+Expresión de cadena de texto que se utiliza para limitar la entrada de datos de índice de un campo concreto por parte del usuario. Su objetivo es evitar la entrada de metadatos corruptos en el software sin detección.
+NAME=Formato de salida
+Expresión de cadena de texto que se utiliza para dar formato de salida a los datos de índice de un campo concreto.
+NAME=Formato de salida de lote
+Expresión de cadena de texto que se utiliza para dar formato de salida a los datos de índice de un campo concreto. Determina el formato de imagen (p. ej., TIFF, PDF o JPEG) y el destino de salida de un lote procesado. Se incluyen el nombre y la estructura del directorio de salida para los archivos de imagen y de índice.
+NAME=HVCS
+Usuarios de High Volume Capture Software.
+NAME=Imagen
+El escáner convierte las caras en imágenes. Cada imagen pertenece a un documento con un número de documento único. El software asigna un número secuencial a cada imagen en el documento. Un documento puede contener hasta 999 999 999 imágenes. El software distingue las imágenes procedentes del anverso o el reverso de una página. Esto permite que el software lleve a cabo un procesamiento específico de las caras (p. ej., eliminación de los reversos en blanco) cuando sea necesario. El software también distingue entre imágenes en color, escala de grises y blanco y negro, y puede realizar un procesamiento diferente entre color/escala de grises y blanco y negro. Ejemplo: El documento 250 contiene dos páginas a doble cara y genera un documento electrónico con el número 250, que contiene cuatro imágenes (1-4).
+NAME=JPEG
+(Joint Photographic Experts Group, grupo de expertos en fotografía): un conocido estándar para la compresión de imágenes fijas en color.
+NAME=Lote
+Conjunto de documentos o imágenes que se indexan de forma exclusiva. Una configuración de trabajo puede contener varios lotes, con hasta 999 999 999 documentos cada uno. El procesamiento de un lote implica su conversión a un formato de salida específico (p. ej., TIFF de una sola página, PDF o LaserFiche) y su envío a una carpeta o subdirectorio de destino de lotes. Los lotes se pueden procesar juntos o por separado.
+NAME=Memoria caché de digitalización
+Ubicación en la que se almacenan las imágenes después de digitalizarlas en un lote y antes de que se procese el lote. De forma predeterminada, la memoria caché de digitalización está ubicada en la unidad de disco duro local (p. ej., C:\) del equipo que realiza la digitalización.
+NAME=OCR
+(Optical Character Recognition, reconocimiento óptico de caracteres): proceso de reconocimiento de caracteres impresos mediante una aplicación de software.
+NAME=Página
+Una página siempre está en formato de papel y forma parte de un documento de papel. Tras la digitalización, una página puede generar una imagen (página de una sola cara), dos imágenes (página a doble cara) o cuatro imágenes (tanto en color como en blanco y negro).
+NAME=Subcadena
+Subconjunto de una variable o campo alfanumérico.
+NAME=Suma de comprobación
+Carácter colocado en un código de barras (normalmente, el último carácter de la cadena) que se utiliza para comprobar la precisión de lectura del código de barras. El carácter de suma de comprobación está basado generalmente en un algoritmo sencillo que verifica los números del código de barras.
+NAME=TIFF
+(Tagged Image File Format, formato de archivo de imágenes con etiquetas): formato de archivo gráfico de mapa de bits que se puede utilizar para imágenes en color, escala de grises y blanco y negro.
+NAME=Unir
+Opción que combina todas las imágenes de un documento en un archivo de salida.
+NAME=Zona de código de barras
+Imagen de código de barras que el software reconoce como separador entre lotes o documentos en las imágenes que se están digitalizando. Antes de poder utilizar una imagen de código de barras como separador, el usuario debe definirla como una zona de código de barras en la pestaña Captura del cuadro de diálogo Configuración de trabajo.
+NAME=Zona de OCR
+Segmento de texto OCR que el software reconoce como separador entre lotes o documentos en las imágenes que se están digitalizando. Antes de poder utilizar un segmento de texto OCR como separador, el usuario debe definirlo como una zona de OCR en la pestaña Captura del cuadro de diálogo Configuración de trabajo.
+NAME=Índice de documento
+El índice de documento establece un vínculo entre los campos de búsqueda (hasta un máximo de 10) y el número de documento de cada documento. El índice de documento se puede generar manual o automáticamente con códigos de barras o valores predeterminados.

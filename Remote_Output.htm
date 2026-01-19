@@ -1,0 +1,33 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 2015">
+<title>Salida remota</title>
+<link rel="StyleSheet" href="default.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { line-height:150%; }
+span.hcp2 { font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script type="text/javascript" src="ehlpdhtm.js" language="JavaScript1.2"></script>
+
+<h4>Salida remota</h4>
+<p>La salida remota (solo para Network Edition) permite transferir lotes a un servidor de salida remota para su procesamiento. Es muy útil para procesar trabajos de alta intensidad que, de otro modo, podrían ralentizar las operaciones de capturas, como los trabajos que generan archivos PDF con capacidad de búsqueda. La configuración del servidor de salida remota se incluye en una asignación de servidor que se configura como parte de la instalación del software.</p>
+<p>Puede haber uno o varios servidores de salida remota opcionales en una configuración de Network Edition.</p>
+<p class="hcp1">Se puede establecer una configuración de trabajo para que siempre envíe los lotes a un servidor de salida en particular (selección manual) o distribuya los trabajos por turnos entre varios servidores de salida (selección automática).</p>
+<ul style="font-size: 10pt; list-style: url(smallred.gif);">
+<li>
+<p class="hcp1"><span>Si se selecciona la opción</span> <span class="hcp2">Selección automática</span><span>, los lotes se asignarán mediante rotación a los servidores de salida disponibles. No se llevará a cabo un equilibrio de la carga.</span></p>
+</li>
+<li>
+<p class="hcp1"><span>Si se selecciona la opción</span> <span class="hcp2">Selección manual</span><span>, y el servidor está "caído", se devolverá un error a la aplicación y el usuario tendrá que seleccionar manualmente otro servidor o cambiar la configuración de trabajo a Selección automática.</span></p>
+</li>
+</ul>
+<p style="line-height: Normal;">Cuando seleccione servidores de salida remota, es importante tener en cuenta que los servidores se deben configurar adecuadamente para procesar cualquier trabajo que se les envíe. La instalación de Network Edition no abarca la configuración de servidor. Por ejemplo, si un trabajo utiliza la opción Invocar otro programa, el programa invocado deberá estar instalado y configurado en el servidor de salida. Esto se aplica a todos los tipos de salida, incluidos los que dependen de bases de datos externas u otros destinos de salida del sistema.</p>
+</body>
+</html>
